@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:36:02.161Z",
+  "updatedAt": "2026-11-30T20:35:36.626Z",
   "market": "ES",
   "language": "es-ES",
   "totalGames": 812,
@@ -63,7 +63,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 77,
+      "ratingCount": 78,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -918,7 +918,7 @@
       "hasDiscount": true,
       "discountPercent": 65,
       "rating": 4.6,
-      "ratingCount": 101,
+      "ratingCount": 102,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -2422,8 +2422,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.7,
-      "ratingCount": 3,
+      "rating": 3.4,
+      "ratingCount": 5,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -2796,7 +2796,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21198,
+      "ratingCount": 21199,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -5152,7 +5152,7 @@
       "hasDiscount": true,
       "discountPercent": 75,
       "rating": 4.3,
-      "ratingCount": 142,
+      "ratingCount": 143,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -5365,7 +5365,7 @@
       "hasDiscount": true,
       "discountPercent": 85,
       "rating": 4.5,
-      "ratingCount": 440,
+      "ratingCount": 441,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -5728,7 +5728,7 @@
       "hasDiscount": true,
       "discountPercent": 67,
       "rating": 3.5,
-      "ratingCount": 254,
+      "ratingCount": 255,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -9724,7 +9724,7 @@
           "recommended": "x64"
         },
         {
-          "title": "Gráficos",
+          "title": "Gr��ficos",
           "minimum": "GTX 1060",
           "recommended": ""
         },
@@ -11189,7 +11189,7 @@
           "recommended": "Mouse integrado"
         }
       ],
-      "maxInstallSize": 30120656896,
+      "maxInstallSize": 30120144896,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/corsair-cove/9PHS0189K408"
     },
@@ -12249,7 +12249,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 22534164480,
+      "maxInstallSize": 22531657728,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/dayz/BSR9NLHVF1KL"
     },
@@ -16240,7 +16240,7 @@
       "hasDiscount": true,
       "discountPercent": 30,
       "rating": 3.2,
-      "ratingCount": 56,
+      "ratingCount": 57,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -17269,7 +17269,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.8,
-      "ratingCount": 85,
+      "ratingCount": 86,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -18735,7 +18735,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 121694842880,
+      "maxInstallSize": 124050407424,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/fallout-76/BS6WJ2L56B10"
     },
@@ -18831,7 +18831,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 120449323008,
+      "maxInstallSize": 124297023488,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/fallout-76-pc/9NKGNMNK3K3Z"
     },
@@ -21008,8 +21008,8 @@
       "currency": "EUR",
       "hasDiscount": true,
       "discountPercent": 80,
-      "rating": 4.4,
-      "ratingCount": 71,
+      "rating": 4.3,
+      "ratingCount": 72,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -21954,7 +21954,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4632,
+      "ratingCount": 4637,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -22208,7 +22208,7 @@
       "hasDiscount": true,
       "discountPercent": 60,
       "rating": 3.6,
-      "ratingCount": 1874,
+      "ratingCount": 1875,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -23073,7 +23073,7 @@
       "hasDiscount": true,
       "discountPercent": 30,
       "rating": 4.4,
-      "ratingCount": 517,
+      "ratingCount": 516,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -23439,7 +23439,7 @@
       "hasDiscount": true,
       "discountPercent": 75,
       "rating": 3.1,
-      "ratingCount": 389,
+      "ratingCount": 390,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -25288,7 +25288,7 @@
       "hasDiscount": true,
       "discountPercent": 67,
       "rating": 4,
-      "ratingCount": 1189,
+      "ratingCount": 1190,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -26072,7 +26072,7 @@
       "hasDiscount": true,
       "discountPercent": 85,
       "rating": 4.5,
-      "ratingCount": 101,
+      "ratingCount": 102,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -26175,7 +26175,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 916,
+      "ratingCount": 917,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -27169,7 +27169,7 @@
       "hasDiscount": true,
       "discountPercent": 90,
       "rating": 4.3,
-      "ratingCount": 246,
+      "ratingCount": 247,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -27459,7 +27459,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.4,
-      "ratingCount": 16,
+      "ratingCount": 17,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -28685,7 +28685,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 66271113216,
+      "maxInstallSize": 67326689280,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/john-carpenter-s-toxic-commando/9MTGCZ84M503"
     },
@@ -28773,8 +28773,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 4.4,
-      "ratingCount": 18,
+      "rating": 4.5,
+      "ratingCount": 19,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -31458,7 +31458,7 @@
       "hasDiscount": true,
       "discountPercent": 75,
       "rating": 4.9,
-      "ratingCount": 153,
+      "ratingCount": 154,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -31601,7 +31601,7 @@
       "hasDiscount": true,
       "discountPercent": 85,
       "rating": 4.8,
-      "ratingCount": 165,
+      "ratingCount": 166,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -32622,7 +32622,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.6,
-      "ratingCount": 30,
+      "ratingCount": 31,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32741,7 +32741,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52095,
+      "ratingCount": 52107,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -33051,7 +33051,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 11120513024,
+      "maxInstallSize": 11121213440,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/minecraft-dungeons-ii/9PM3J18QM4Q3"
     },
@@ -33260,7 +33260,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 16070,
+      "ratingCount": 16074,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33455,7 +33455,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 61785,
+      "ratingCount": 61790,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33708,7 +33708,9 @@
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -34331,7 +34333,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 2164842496,
+      "maxInstallSize": 2166988800,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/monsters-are-coming/9PJBKF27C16M"
     },
@@ -34474,7 +34476,7 @@
       "hasDiscount": true,
       "discountPercent": 85,
       "rating": 3.6,
-      "ratingCount": 100,
+      "ratingCount": 101,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -35307,7 +35309,7 @@
       "hasDiscount": true,
       "discountPercent": 90,
       "rating": 2.8,
-      "ratingCount": 178,
+      "ratingCount": 179,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -37441,7 +37443,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.6,
-      "ratingCount": 928,
+      "ratingCount": 929,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -39081,8 +39083,8 @@
       "currency": "EUR",
       "hasDiscount": true,
       "discountPercent": 45,
-      "rating": 3.3,
-      "ratingCount": 10,
+      "rating": 3.5,
+      "ratingCount": 11,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -42849,7 +42851,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 1449,
+      "ratingCount": 1450,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -43431,7 +43433,7 @@
       "hasDiscount": true,
       "discountPercent": 35,
       "rating": 4.9,
-      "ratingCount": 8,
+      "ratingCount": 9,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -45922,7 +45924,7 @@
           "recommended": "16 GB"
         }
       ],
-      "maxInstallSize": 6737068032,
+      "maxInstallSize": 6828658688,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/star-trucker/9MT19Q3CRMQZ"
     },
@@ -45955,7 +45957,7 @@
       "hasDiscount": true,
       "discountPercent": 80,
       "rating": 4.3,
-      "ratingCount": 364,
+      "ratingCount": 365,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -46013,7 +46015,7 @@
       "hasDiscount": true,
       "discountPercent": 85,
       "rating": 4.3,
-      "ratingCount": 240,
+      "ratingCount": 241,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -47263,7 +47265,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 30049296384,
+      "maxInstallSize": 30080761856,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/steep/C350VBGGCL6P"
     },
@@ -48900,7 +48902,7 @@
         },
         {
           "title": "Gráficos",
-          "minimum": "NVIDIA® GeForce® GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
+          "minimum": "NVIDIA® GeForce�� GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
           "recommended": "NVIDIA® GeForce® RTX 2080 / AMD Radeon™ RX 6800XT"
         },
         {
@@ -50363,7 +50365,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 425,
+      "ratingCount": 426,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -50424,7 +50426,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.4,
-      "ratingCount": 287,
+      "ratingCount": 288,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -52743,7 +52745,7 @@
       "hasDiscount": true,
       "discountPercent": 80,
       "rating": 4.6,
-      "ratingCount": 368,
+      "ratingCount": 369,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -52917,7 +52919,7 @@
       "hasDiscount": true,
       "discountPercent": 80,
       "rating": 4.2,
-      "ratingCount": 241,
+      "ratingCount": 242,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -55520,7 +55522,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.9,
-      "ratingCount": 79,
+      "ratingCount": 80,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -57797,7 +57799,8 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador en línea  (2-4)",
         "Un jugador",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -59520,7 +59523,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 82148331520,
+      "maxInstallSize": 83798216704,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/world-of-tanks-modern-armor/C57L9GR0HHB7"
     },
