@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-30T20:35:36.626Z",
+  "updatedAt": "2026-12-02T05:05:40.356Z",
   "market": "ES",
   "language": "es-ES",
-  "totalGames": 812,
+  "totalGames": 806,
   "counts": {
     "essential": 133,
-    "premium": 562,
-    "pc": 472,
-    "ultimate": 715,
-    "total": 812
+    "premium": 560,
+    "pc": 467,
+    "ultimate": 709,
+    "total": 806
   },
   "categories": [
     "Acción y aventura",
@@ -937,7 +937,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 104899915776,
+      "maxInstallSize": 104900784128,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/age-of-empires-iv-edici-n-aniversario/9PHH1ZWRSZ41"
     },
@@ -1035,7 +1035,7 @@
           "recommended": "4 GB"
         }
       ],
-      "maxInstallSize": 103533932544,
+      "maxInstallSize": 103534755840,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/age-of-empires-iv-edici-n-aniversario/9N94NCGM1Q2N"
     },
@@ -1282,149 +1282,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/alice-madness-returns/BSNZHRCKC13J"
     },
     {
-      "id": "9MX7DMHK13SC",
-      "title": "Aliens: Dark Descent",
-      "description": "En Aliens: Dark Descent, dirigirás un escuadrón de endurecidos marines coloniales para detener un terrorífico brote de xenomorfos en la Luna Lethe. Lidera a tus soldados en combates en tiempo real contra los icónicos xenomorfos, los agentes rebeldes de la insaciable Corporación Weyland-Yutani y toda una nueva serie de horrendas criaturas en la franquicia Alien. \r\n\r\nEres el comandante. Ellos son tu arma.\r\n\r\nInfíltrate en grandes niveles abiertos y aniquila a los enemigos con tu escuadrón, enviando órdenes de forma estratégica e intuitiva con solo pulsar un botón. Pero ten cuidado, ya que tus enemigos adaptarán sus tácticas a tus acciones mientras te persiguen, y la muerte es permanente. Busca formas exclusivas de sobrevivir, descubre atajos, crea zonas seguras y pon en marcha los rastreadores de movimiento en un mundo persistente donde tus acciones tienen un efecto duradero en los niveles.\r\n\r\nPersonaliza tu escuadrón con una selección de distintas clases. Sube de nivel y especializa a tus soldados con habilidades exclusivas y un arsenal de armas, blindajes y ventajas, para misiones de alto riesgo en un territorio traicionero. Desarrolla tu base para investigar nuevas tecnologías y mejorar aún más tu escuadrón.\r\n\r\nGestiona bien tus recursos y toma riesgos calculados para ser más astuto que la criatura más letal a la que se haya enfrentado la humanidad. ¿Podréis tú y tu escuadrón detener el brote antes de que sea demasiado tarde?\r\n\r\n•\tDescubre una apasionante historia original de Alien mientras luchas contra las icónicas criaturas xenomorfas, que van desde los facehuggers hasta los pretorianos, reinas aliens y muchos enemigos más, incluidos comandos humanos rebeldes y una nueva amenaza exclusiva de esta historia de Alien.\r\n•\tDirige estratégicamente y cambia las tácticas del escuadrón de una misión a otra, gestionando con cuidado la salud, los recursos y la cordura de tus soldados, a fin de evitar pérdidas permanentes en el equipo y crisis nerviosas.\r\n•\tBusca formas exclusivas de sobrevivir en un mundo persistente, descubre atajos, crea zonas seguras y pon en marcha los rastreadores de movimiento para estar un paso por delante de esas criaturas.\r\n•\tCrea y sube de nivel escuadrones compuestos por 5 clases iniciales de marines, con docenas de especializaciones, habilidades exclusivas y armas.",
-      "shortDescription": "Sumérgete en el apasionante viaje de Aliens: Dark Descent, un juego de acción para un jugador basado en escuadrones de la icónica franquicia Alien. Dirige a tus soldados en tiempo real para detener un nuevo brote de xenomorfos en la Luna Lethe.",
-      "developer": "Tindalos Interactive",
-      "publisher": "Focus Entertainment",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.37081.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.2891184a-7e25-4946-ad9a-004537f8d7c1",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.35715.13895334412764328.78937a18-5101-4f74-9c6f-7816d99d7adc.e9cffc34-ca1f-409f-aa8b-6d837d3d197e",
-        "https://store-images.s-microsoft.com/image/apps.58212.13895334412764328.78937a18-5101-4f74-9c6f-7816d99d7adc.b2d8bb6b-88ea-4fe6-99e0-883759628ff0",
-        "https://store-images.s-microsoft.com/image/apps.55259.13895334412764328.78937a18-5101-4f74-9c6f-7816d99d7adc.51b9e217-816c-4600-b3c5-acdf64c407fb",
-        "https://store-images.s-microsoft.com/image/apps.20857.13895334412764328.78937a18-5101-4f74-9c6f-7816d99d7adc.185bc988-37fa-4857-a348-989136c2b73d"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/63ea6c2e-b141-463c-a1a9-6b8ae0ad5e11-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Aliens: Dark Descent - World Premiere Reveal Trailer",
-      "releaseDate": "2023-06-20",
-      "categories": [
-        "Estrategia"
-      ],
-      "tiers": [
-        "premium",
-        "ultimate"
-      ],
-      "platform": "console",
-      "price": 11.99,
-      "msrp": 39.99,
-      "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 70,
-      "rating": 4,
-      "ratingCount": 103,
-      "ageRating": 16,
-      "pegiRating": "PEGI 16",
-      "pegiDescription": "Apropiado a partir de 16 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Un jugador",
-        "Optimizado para Xbox Series X|S",
-        "Entrega inteligente",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
-      ],
-      "systemRequirements": [
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 34900172800,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/aliens-dark-descent/9MX7DMHK13SC"
-    },
-    {
-      "id": "9N1M64W9XZQ7",
-      "title": "Aliens: Dark Descent (Windows)",
-      "description": "En Aliens: Dark Descent, dirigirás un escuadrón de endurecidos marines coloniales para detener un terrorífico brote de xenomorfos en la Luna Lethe. Lidera a tus soldados en combates en tiempo real contra los icónicos xenomorfos, los agentes rebeldes de la insaciable Corporación Weyland-Yutani y toda una nueva serie de horrendas criaturas en la franquicia Alien. \r\n\r\nEres el comandante. Ellos son tu arma.\r\n\r\nInfíltrate en grandes niveles abiertos y aniquila a los enemigos con tu escuadrón, enviando órdenes de forma estratégica e intuitiva con solo pulsar un botón. Pero ten cuidado, ya que tus enemigos adaptarán sus tácticas a tus acciones mientras te persiguen, y la muerte es permanente. Busca formas exclusivas de sobrevivir, descubre atajos, crea zonas seguras y pon en marcha los rastreadores de movimiento en un mundo persistente donde tus acciones tienen un efecto duradero en los niveles.\r\n\r\nPersonaliza tu escuadrón con una selección de distintas clases. Sube de nivel y especializa a tus soldados con habilidades exclusivas y un arsenal de armas, blindajes y ventajas, para misiones de alto riesgo en un territorio traicionero. Desarrolla tu base para investigar nuevas tecnologías y mejorar aún más tu escuadrón.\r\n\r\nGestiona bien tus recursos y toma riesgos calculados para ser más astuto que la criatura más letal a la que se haya enfrentado la humanidad. ¿Podréis tú y tu escuadrón detener el brote antes de que sea demasiado tarde?\r\n\r\n•\tDescubre una apasionante historia original de Alien mientras luchas contra las icónicas criaturas xenomorfas, que van desde los facehuggers hasta los pretorianos, reinas aliens y muchos enemigos más, incluidos comandos humanos rebeldes y una nueva amenaza exclusiva de esta historia de Alien.\r\n•\tDirige estratégicamente y cambia las tácticas del escuadrón de una misión a otra, gestionando con cuidado la salud, los recursos y la cordura de tus soldados, a fin de evitar pérdidas permanentes en el equipo y crisis nerviosas.\r\n•\tBusca formas exclusivas de sobrevivir en un mundo persistente, descubre atajos, crea zonas seguras y pon en marcha los rastreadores de movimiento para estar un paso por delante de esas criaturas.\r\n•\tCrea y sube de nivel escuadrones compuestos por 5 clases iniciales de marines, con docenas de especializaciones, habilidades exclusivas y armas.",
-      "shortDescription": "Sumérgete en el apasionante viaje de Aliens: Dark Descent, un juego de acción para un jugador basado en escuadrones de la icónica franquicia Alien. Dirige a tus soldados en tiempo real para detener un nuevo brote de xenomorfos en la Luna Lethe.",
-      "developer": "Tindalos Interactive",
-      "publisher": "Focus Entertainment",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.37081.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.2891184a-7e25-4946-ad9a-004537f8d7c1",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.8034.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.af7dec19-abb9-4738-84f7-a5f7191f6a3c",
-        "https://store-images.s-microsoft.com/image/apps.47113.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.6436afee-4c47-4460-980f-7c0326904405",
-        "https://store-images.s-microsoft.com/image/apps.8528.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.d49ed739-0add-48fe-b8f6-c18679a6f7bd",
-        "https://store-images.s-microsoft.com/image/apps.44757.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.5bc259af-92d1-4e17-aca6-586a49b5b777"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/b6a4655d-5730-4976-96bc-88e0a1270124-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Aliens: Dark Descent - World Premiere Reveal Trailer",
-      "releaseDate": "2024-11-27",
-      "categories": [
-        "Estrategia"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "pc",
-      "price": 11.99,
-      "msrp": 39.99,
-      "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 70,
-      "rating": 4.2,
-      "ratingCount": 26,
-      "ageRating": 16,
-      "pegiRating": "PEGI 16",
-      "pegiDescription": "Apropiado a partir de 16 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Un jugador",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "3 GB VRAM, AMD Radeon R9 380 / NVIDIA GeForce GTX 960",
-          "recommended": "6 GB VRAM, AMD Radeon RX 5600 XT / NVIDIA GeForce RTX 2060"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "AMD FX-6300 / Intel Core i3-6100",
-          "recommended": "AMD Ryzen 7 1800X / Intel Core i7-9700K"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "8 GB",
-          "recommended": "16 GB"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 59037593600,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/aliens-dark-descent-windows/9N1M64W9XZQ7"
-    },
-    {
       "id": "9NG07QJNK38J",
       "title": "Among Us",
       "description": "Un juego para 4 a 15 jugadores en línea o en modo local mediante wifi en el que debéis preparar vuestra nave espacial para el despegue. Pero, cuidado: ¡uno o más jugadores elegidos al azar entre la tripulación son impostores dispuestos a matar al resto! \r\n\r\nAl haber sido ideado originalmente como un juego de socialización, se recomienda jugar entre amigos en una red local o en línea usando un chat de voz. Disfruta de este juego multiplataforma entre dispositivos móviles y PC.\r\n",
@@ -1515,7 +1372,7 @@
           "recommended": "1 GB"
         }
       ],
-      "maxInstallSize": 1546186752,
+      "maxInstallSize": 1568595968,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/among-us/9NG07QJNK38J"
     },
@@ -2475,7 +2332,7 @@
           "recommended": "12 GB"
         }
       ],
-      "maxInstallSize": 23139700736,
+      "maxInstallSize": 23139684352,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/arkheron-game-preview/9NFZHXPSB473"
     },
@@ -5118,112 +4975,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/ball-x-pit/9MWXF3SRD7QN"
     },
     {
-      "id": "9NKFS43DLFFL",
-      "title": "Banishers: Ghosts of New Eden",
-      "description": "\"New Eden, 1695. Antea Duarte y Red mac Raith son amantes y desterradores, cazadores de fantasmas que juraron proteger a los vivos de la amenaza de los fantasmas y espectros persistentes. Tras una última misión desastrosa, Antea es herida de muerte y se convierte en uno de los espíritus que tanto detesta. En la selva embrujada de Norteamérica, la pareja busca desesperadamente una forma de liberar a Antea de su nueva situación.\r\n\r\nSumérgete en una historia hermosa, íntima y poderosa entre dos amantes predestinados. Entra en la vida de las comunidades de New Eden como desterrador y resuelve casos de presencias en un mundo místico y rico en historias plagado de criaturas sobrenaturales y secretos antiguos. Usa tu ingenio o combina los poderes espirituales de Antea y el arsenal de Red para derrotar y desterrar a las almas que atormentan a los vivos.\r\n\r\nSe te plantearán decisiones desafiantes que afectarán drásticamente a tu historia y al destino de los habitantes de New Eden, ya sean personas vivas o almas errantes. ¿Hasta qué punto comprometerás tu promesa de cazar fantasmas por el bien de tu amante, convertida en uno de esos espíritus?\r\n\r\n• Juega como Antea y como Red y enfréntate a las fuerzas sobrenaturales con magia, armas y poderes espirituales\r\n• Desbloquea equipamiento y habilidades para desatar el poder de los desterradores\r\n• Descubre los secretos antiguos y los misterios ocultos de un mundo místico lleno de historias\r\n• Como es característico del reconocido estudio DON'T NOD, toma decisiones significativas y moralmente ambiguas que afectan a la historia, al mundo y al destino de todos los personajes, vivos o muertos\"",
-      "shortDescription": "Caza fantasmas como dos personajes en un juego RPG de acción donde tus decisiones tienen consecuencias dramáticas. Resuelve casos de presencias y lucha contra fuerzas sobrenaturales combinando los poderes espirituales de Antea y el arsenal de Red.",
-      "developer": "DON'T NOD",
-      "publisher": "Focus Entertainment",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.37841.13657630976058747.9ef5e6b7-85d8-4766-8d40-394c59f5ad8f.fdc9e117-c9db-4f9e-8394-06693e430745",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.30245.13657630976058747.9ef5e6b7-85d8-4766-8d40-394c59f5ad8f.6df523d3-4efb-4bf1-9ba4-befd15baff92",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.5675.13657630976058747.cdd6f0b7-ef3a-4346-b7a9-ded407690c3e.4e710be4-46f1-4f22-9b06-281316aac8c2",
-        "https://store-images.s-microsoft.com/image/apps.32715.13657630976058747.cdd6f0b7-ef3a-4346-b7a9-ded407690c3e.d9a72c80-e616-4059-afaa-ac3490a40703",
-        "https://store-images.s-microsoft.com/image/apps.16196.13657630976058747.cdd6f0b7-ef3a-4346-b7a9-ded407690c3e.8a7dbaae-59ec-4e95-a0b1-12da499aa7b0",
-        "https://store-images.s-microsoft.com/image/apps.61481.13657630976058747.cdd6f0b7-ef3a-4346-b7a9-ded407690c3e.f516bcb7-f763-4f62-bb8d-2af7f6aa0a8a"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/f82dd208-5ba2-4709-b6c7-75025e39093c-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Banishers: Ghosts of New Eden - Death to the Dead Trailer",
-      "releaseDate": "2024-02-13",
-      "categories": [
-        "Acción y aventura",
-        "Juegos de rol",
-        "Otros"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 14.99,
-      "msrp": 59.99,
-      "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 75,
-      "rating": 4.3,
-      "ratingCount": 143,
-      "ageRating": 16,
-      "pegiRating": "PEGI 16",
-      "pegiDescription": "Apropiado a partir de 16 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "4K Ultra HD",
-        "Un jugador",
-        "Frecuencia de actualización variable",
-        "60 fps +",
-        "Optimizado para Xbox Series X|S",
-        "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "Nvidia GeForce GTX 1050 Ti / AMD Radeon RX 580",
-          "recommended": "Nvidia GeForce RTX 2060 / AMD Radeon RX 6700 XT"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "Intel Core i3-8300 / AMD Ryzen 3 2200G",
-          "recommended": "Intel Core i5-10600K / AMD Ryzen 5 5600X"
-        },
-        {
-          "title": "Teclado",
-          "minimum": "Teclado integrado",
-          "recommended": ""
-        },
-        {
-          "title": "Mouse",
-          "minimum": "Mouse integrado",
-          "recommended": "Mouse integrado"
-        },
-        {
-          "title": "DirectX",
-          "minimum": "API de DirectX 12, nivel de característica de hardware 11",
-          "recommended": "API de DirectX 12, nivel de característica de hardware 11"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "8 GB",
-          "recommended": "16 GB"
-        },
-        {
-          "title": "Memoria de vídeo",
-          "minimum": "4 GB",
-          "recommended": "6 GB"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 60634906624,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/banishers-ghosts-of-new-eden/9NKFS43DLFFL"
-    },
-    {
       "id": "BSJG7TTSWVJ2",
       "title": "Banjo-Kazooie",
       "description": "Juego solamente en inglés. La primera excursión del oso y el pájaro en su versión completa. Toneladas de diversión y la reincorporación de la función Parar y Cambiar. Nunca volverás a ver un puzle de la misma manera. No hay reembolsos para este artículo. Para obtener más información, visita www.xbox.com/live/accounts.",
@@ -7315,12 +7066,12 @@
     {
       "id": "9NQVHHW88XW9",
       "title": "Bluey's Happy Snaps",
-      "description": "Explora el mundo de Bluey como nunca antes.\nJuega, explora y captura momentos con Bluey y Bingo en esta aventura fotográfica por lugares emblemáticos de la serie. Haz fotos en solitario o al lado de un segundo jugador, descubre animales de Australia y convierte los recuerdos del juego en momentos divertidos de la vida real.\n\n¡Pa-ta-ta!\nBluey y Bingo han encontrado la antigua cámara de su padre (de cuando era guay y eso). Recorre Brisbane, la ciudad de Bluey, con ella y saca fotos de los juegos, persigue a los ibis y descubre sorpresas. Cada instantánea se guarda en tu álbum de recuerdos, donde podrás ver tus momentos favoritos.\n\nDiversión para todo el mundo\nUn segundo jugador se podrá unir a ti para explorar y posar, aunque el jugador principal liderará tras la cámara. Pasa tiempo con Muffin, Chloe, Winton y otros amigos de Bluey allá donde vayas, jugando con montones de juguetes y participando en juegos de la serie, como Tierra a la sombra o Caldero mágico.\n\nJuega en la vida real\n¡Lleno de consejos que transforman el tiempo en el juego en momentos para jugar en la vida real! Descubre cómo jugar con objetos de tu entorno y crea tu nueva aventura con cajas de cartón y fuertes de cojines. Los niños pueden explorar, jugar y descubrir cosas nuevas para luego divertirse sin pantallas.\n\nHaz fotos, captura y colecciona\nCompleta tu álbum de recuerdos foto a foto. Cada instantánea desbloquea pegatinas inspiradas en los amigos, la fauna y los juegos con los que te encuentras. Ordena las pegatinas, colorea los álbumes como quieras y viste a Bluey y a Bingo con los disfraces que podrás desbloquear por el camino.\n\nBluey's Happy Snaps no incluye compras integradas ni la posibilidad de jugar en línea.\n\nVoces totalmente localizadas en los siguientes idiomas: español (España), español (Latinoamérica), francés, italiano, alemán, japonés, portugués (Brasil) y mandarín.",
+      "description": "Un juego con el que las familias se sienten a gusto\nBluey's Happy Snaps, el juego para preescolares basado en una serie de televisión mejor valorado en OpenCritic, es una aventura fotográfica que te permite explorar la ciudad natal de Bluey a solas o con un segundo jugador. ¡Toma fotos, juega a juegos de la serie y descubre ideas para jugar de forma creativa en la vida real!\n\nUno de los mejores juegos a los que jugué con mi peque - Console Creatures\n\nMás del 90% de la crítica recomienda Bluey's Happy Snaps en OpenCritic, y los estudios apuntan en la misma dirección. Una reseña del Centre of Excellence for the Digital Child, el primer centro de investigación colaborativo del mundo dedicado a crear experiencias digitales positivas para la infancia, concluyó que fomenta la imaginación y la expresión personal, y que los niños llevan sus ideas del juego al mundo real. ¡Padres, niños y familias tienen así un juego del que disfrutar juntos!\n\nExplora el mundo de Bluey en compañía\nLlama a un segundo jugador y exploren juntos la ciudad natal de Bluey. ¡Un jugador guía la aventura tras la cámara mientras el otro posa! Pueden tomar fotos, jugar juegos y descubrir lugares conocidos de la serie, como el mirador, Hammerbarn y el parque. Bluey's Happy Snaps es muy intuitivo para los niños, ¡y también para los mayores!\n\nDel juego a la vida real\nBluey's Happy Snaps está repleto de ideas para jugar en la vida real y te ayuda a descubrir nuevas formas de jugar con las cosas cotidianas que te rodean. Convierte los muebles de casa en un taxi, igual que en la serie, o monta un castillo de ensueño con cajas de cartón. ¡Lleva la diversión más allá de la pantalla y hazla realidad!\n\nToma fotos, captura y colecciona\n¡Cada foto que tomas tiene su sitio en tus álbumes de recuerdos! Puedes decorar las páginas con las fotos y calcomanías que consigas, además de un montón de páginas para colorear que podrás hacer tuyas. Completa las páginas de todos los lugares que visites ¡y crea tu propio álbum de recuerdos personal!\n\nBluey Posa y Sonríe: no se juega en línea y no contiene compras dentro del juego.",
       "shortDescription": "Explora el mundo de Bluey como nunca antes!\n\n",
       "developer": "Gameloft",
       "publisher": "Gameloft",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.35599.13762188493241252.c9eed3d4-2711-40bb-b507-e4c31d9fe3e1.010ff7ff-e206-4830-ad42-9734bafe87c8",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.33924.13762188493241252.c9eed3d4-2711-40bb-b507-e4c31d9fe3e1.48b479ff-0afe-4743-9195-5fd44001c447",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.60290.13762188493241252.c5fad7b1-3950-4a35-b449-aad92d0995f1.f90ded1a-4c5b-4954-9426-20117717fc70",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.56626.13762188493241252.c5fad7b1-3950-4a35-b449-aad92d0995f1.9d6bb163-ea6c-40e1-b766-89c9151b749d",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.48232.13762188493241252.7b79759f-466d-4751-9a51-0dd4eddb7ed6.e16147a4-410c-43bb-b7bd-632415686c5c",
         "https://store-images.s-microsoft.com/image/apps.27483.13762188493241252.cd93a720-804b-481e-9084-9d95c70ce2c6.c29cc7fb-6474-48cd-bf72-804bd638588e",
@@ -8522,7 +8273,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 170051567616,
+      "maxInstallSize": 170051575808,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/call-of-duty-black-ops-cold-war-lote-multigeneraci-n/9N863WLSHZGV"
     },
@@ -8580,7 +8331,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 262174318592,
+      "maxInstallSize": 262173908992,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/call-of-duty-black-ops-cold-war-windows/9N72SFQ24KW8"
     },
@@ -9231,7 +8982,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.7,
-      "ratingCount": 637,
+      "ratingCount": 638,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -10263,7 +10014,7 @@
           "recommended": "16 GB"
         }
       ],
-      "maxInstallSize": 83484229632,
+      "maxInstallSize": 85002924032,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/cities-skylines-ii-pc-edition/9PGZ346PSLN0"
     },
@@ -11277,7 +11028,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 96,
+      "ratingCount": 95,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -11617,6 +11368,7 @@
       ],
       "tiers": [
         "pc",
+        "premium",
         "ultimate"
       ],
       "platform": "both",
@@ -15945,99 +15697,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/dragon-age-the-veilguard/BSDX4FNNC0DK"
     },
     {
-      "id": "9NFQ1XMXDLN6",
-      "title": "DreamWorks La casa de muñecas de Gabby: Listos para la fiesta",
-      "description": "En esta aventura montarás un fiestón con Gabby y Pandy Patitas. \n\nEmpieza en el mundo de las manualidades con Mamá y Bebé Box y luego ve con Hadigata al jardín de los cuentos. Despega hacia Gaturno y bailotea con DJ Capucha. Prepárate algo rico con Muffin en la Montaña dulce, busca tesoros en Sirenilandia con Siregata y corre por la sala de juegos con Carlita.  \n\nHaz retos y minijuegos en solitario o con amigos en el cooperativo local y encuentra objetos para la fiesta y conjuntos para personalizar a Gabby.  \n\nAprende, juega y crea. ¡Todos están invitados!  ",
-      "shortDescription": "Monta una fiesta con Gabby y los gatos de Gabby. Explora mundos mágicos, diviértete con actividades, minijuegos y recompensas en solitario o con amigos. ",
-      "developer": "Infinigon Games",
-      "publisher": "Outright Games Ltd.",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.51832.13590480699430465.de074dfc-1014-4172-8fa7-28ca36b25c57.cc17e606-d400-444a-9ff1-06c365b68976",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.48699.13590480699430465.de074dfc-1014-4172-8fa7-28ca36b25c57.67279a81-ae29-4ef3-915a-2c61fc3fd688",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.59923.13590480699430465.bf80823d-98c4-4cf4-a4e8-53f2e0b893e7.f83aa912-0b1f-4a2c-a367-e02237b7a665",
-        "https://store-images.s-microsoft.com/image/apps.13846.13590480699430465.bf80823d-98c4-4cf4-a4e8-53f2e0b893e7.a75bbb48-04b2-43fe-8586-fbdc925a59f5",
-        "https://store-images.s-microsoft.com/image/apps.46583.13590480699430465.bf80823d-98c4-4cf4-a4e8-53f2e0b893e7.2bbb8a8c-b22d-40bd-8393-e365987ed081",
-        "https://store-images.s-microsoft.com/image/apps.796.13590480699430465.bf80823d-98c4-4cf4-a4e8-53f2e0b893e7.c1277813-7060-4e13-88e9-8bf7db867abd"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/7db5716a-c793-4bae-86aa-f8a50e4eddc4-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Tráiler de lanzamiento",
-      "releaseDate": "2025-09-18",
-      "categories": [
-        "Niños y familia",
-        "Acción y aventura",
-        "Plataformas"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 39.99,
-      "msrp": 39.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 4.3,
-      "ratingCount": 3,
-      "ageRating": 3,
-      "pegiRating": "PEGI 3",
-      "pegiDescription": "Apropiado a partir de 3 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Cooperación local de Xbox (2-2)",
-        "4K Ultra HD",
-        "Un jugador",
-        "Pantalla dividida o compartida",
-        "60 fps +",
-        "Optimizado para Xbox Series X|S",
-        "Entrega inteligente",
-        "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "AMD Radeon R9 280 / Nvidia GTX 960",
-          "recommended": "AMD Radeon R9 390x / Nvidia GTX 980"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "AMD Ryzen 5 2500X / Intel Core i5-8400",
-          "recommended": "AMD Ryzen 5 2600X / Intel Core i5 8600k"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "Controladora de Xbox",
-          "recommended": ""
-        },
-        {
-          "title": "DirectX",
-          "minimum": "Versión 11",
-          "recommended": "Versión 11"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "4 GB",
-          "recommended": "8 GB"
-        }
-      ],
-      "maxInstallSize": 2568036352,
-      "hasAddOns": false,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/dreamworks-la-casa-de-mu-ecas-de-gabby-listos-para-la-fiesta/9NFQ1XMXDLN6"
-    },
-    {
       "id": "9MSVVM5NS9L6",
       "title": "DREDGE",
       "description": "Ponte al mando de tu trainera de pesca y explora una colección de islas remotas y las profundidades que las rodean para ver qué yace allí debajo. Vende lo que pesques a los lugareños y completa misiones para saber más sobre el turbulento pasado de cada zona. Potencia tu barca con equipo mejorado y navega por tierras lejanas, pero ten en cuenta el tiempo: puede que no te guste lo que encuentres en la oscuridad...\r\nCaracterísticas del juego\r\n\r\n● Desvela un misterio: ponte al mando de tu trainera de pesca a través de una colección de islas remotas, cada una con sus propios habitantes que conocer, una vida salvaje que descubrir y sus propias historias que desenterrar\r\n\r\n● Ahonda en las profundidades: explora el mar en busca de tesoros ocultos y completa misiones para acceder a nuevas y extrañas habilidades.\r\n\r\n● Estudia tu embarcación: investiga el equipo especial y mejora las capacidades de tu barca para conseguir peces raros y valiosas curiosidades submarinas.\r\n\r\n● Pesca para sobrevivir: vende tus descubrimientos a los lugareños para aprender más sobre cada zona, mejorar tu barco y alcanzar ubicaciones todavía más apartadas.\r\n\r\n● Lucha contra lo inimaginable: fortalece tu mente y utiliza tus capacidades para sobrevivir a las incursiones fuera del agua cuando anochece.",
@@ -16208,12 +15867,12 @@
     {
       "id": "9PJ6FV3130QZ",
       "title": "Dune: Awakening",
-      "description": "Dune: Awakening es un juego de un jugador y multijugador de supervivencia en mundo abierto con elementos de RPG y aventura inmersivos. Explorad, construid, cread y descubrid una historia de Dune cinematográfica que os hará pasar de la supervivencia a la dominación en el planeta más legendario del universo.\n\nSolo recordad: el gusano siempre viene.\n\nExplorad un Dune enorme de mundo abierto\nDescubrid un Arrakis inmersivo y dinámico, desde las grandes dunas de arena del desierto profundo hasta las cuevas ocultas de los fremen, pasando por las bulliciosas calles de Arrakeen. Escalad montañas imponentes con la garra de hilo shiga y volad sobre arenas infestadas de gusanos de arena en vuestro propio ornitóptero. Escapad de la potencia destructiva de descomunales tormentas de arena que se alzarán sobre vosotros mientras barren el paisaje que os rodea. Y, luego, tomaos unos momentos en silencio para contemplar la belleza de Arrakis cuando se pone el sol.\n\nDescubrid una historia de Dune épica y cinematográfica\nEn Dune: Awakening entraréis en los libros y en las películas para experimentar de cerca uno de los mundos de ciencia ficción más increíbles. Uníos a los Atreides o a los Harkonnen y alzaos entre sus filas mientras exploráis sus historias únicas. Os encontraréis con personajes conocidos como el duque Leto y Feyd-Rautha, investigaréis la misteriosa desaparición de los fremen y descubriréis la verdad sobre vuestro pasado. Os abriréis paso por una historia de Dune cinematográfica que intenta responder a esta complicada pregunta: ¿Qué pasaría si Paul Atreides nunca hubiese nacido?\n\nConvertíos en maestros del combate y la supervivencia\nArrakis es una prueba a la que muy pocos sobreviven. Aquellos que lo hacen despiertan. Aprended a sobrevivir en el clima único de Arrakis, siguiendo la sombra y extrayendo fluidos de los cuerpos de vuestros enemigos para convertirlos en agua. Estudiad las enseñanzas de las Escuelas del Imperio para desbloquear un poderoso repertorio de habilidades, armas y herramientas. Blandid la potencia de fuego sin parangón del soldado, usad la Voz de la Bene Gesserit para controlar a vuestros enemigos, desplegad las trampas engañosas de los mentat o dominad el baile de la muerte único del maestro de armas.\n\nConstruid vuestra fortaleza, cread vuestro ornitóptero\nTallad un poco de Arrakis a vuestra voluntad y cread vuestra base de operaciones personal. Podréis construirlo todo pieza a pieza, desde pequeños puestos de avanzada hasta fortalezas imponentes, con el estilo de los Atreides, de los Harkonnen o de cualquiera de los otros estilos arquitectónicos disponibles, para luego decorarlo acorde a vuestra personalidad. Equipadlo con potentes máquinas de creación y refinerías de especia para ver cómo aumentan vuestro poder y vuestra fortuna. Cread cualquier cosa, desde artilugios útiles para sobrevivir en el desierto hasta medios de transporte como vehículos terrestres u ornitópteros.\n\nUn jugador, multijugador y dificultad ajustable\nJugad solos en el modo de un jugador, en multijugador con vuestros amigos en un servidor compartido o con cientos de jugadores más en un servidor público. El juego completo, con todas sus características, contenido e historia, estará disponible elijáis la opción que elijáis. Tanto los servidores de un jugador como los multijugador privados ofrecen una gran cantidad de opciones de personalización que os permitirán ajustar la dificultad y cambiar las opciones a vuestro gusto.",
-      "shortDescription": "Dune: Awakening es un juego de un jugador y multijugador de supervivencia en mundo abierto con elementos de RPG y aventura inmersivos. Explorad, construid, cread y descubrid una historia de Dune cinematográfica que os hará pasar de la supervivencia a la dominación en el planeta más legendario del universo. Solo recordad: el gusano siempre viene.",
+      "description": "Dune: Awakening es un épico juego de supervivencia en mundo abierto con mecánicas inmersivas de juego de aventuras y de rol, que os permitirá sumergiros por completo en uno de los mundos de ciencia ficción más icónicos.\n\n¡Ahora incluye la expansión Sangre y hielo GRATIS! La expansión forma parte del juego principal y no requiere una compra ni una descarga adicional.\n\nCARACTERÍSTICAS IMPORTANTES:\n\n• Entrad en el mundo de Dune y explorad un Arrakis inmersivo de mundo abierto, desde vastos desiertos donde moran gusanos de arena hasta la enorme ciudad de Arrakeen.\n\n• Descubrid ubicaciones y personajes conocidos del libro y las películas mientras desentrañáis una historia de Dune única y cinematográfica que plantea una pregunta intrigante: ¿qué pasaría si Paul Atreides no hubiese nacido?\n\n• Pasad de la hoja lenta a una potencia de fuego devastadora, entrenando y progresando como maestros de armas, Bene Gesserit, soldados o mentat y desbloqueando sus armas y habilidades características.\n\n• Pasad de la subsistencia a la gloria mientras mejoráis vuestro pedacito de Arrakis, de una base modesta a una fortaleza enorme, o conseguid una fortuna yendo a por explosiones de especia y creando vuestro propio negocio de refinado.\n\n• Jugad en el modo un jugador sin conexión y personalizad todos los aspectos de vuestra experiencia, o conectaos para uniros a vuestros amigos en servidores multijugador privados y públicos.",
+      "shortDescription": "Explorad la versión más inmersiva de Arrakis jamás creada en Dune: Awakening, una aventura épica de supervivencia en mundo abierto. Dominad la hoja lenta, huid del gusano de arena, cread un ornitóptero, construid un hogar y desentrañad una historia cinematográfica con amigos o en modo un jugador.",
       "developer": "Funcom",
       "publisher": "Funcom",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.58998.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.fcbce16e-22b4-4a1a-ae75-75fa207548b5",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.55432.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.f8cbde99-ce2b-4a5f-bf63-5779de668107",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.61886.14221973547534254.b1c68e4d-b4a8-426c-905c-9bdbb5f6b934.4d5cbac8-25cf-471b-9802-ecc35a98e5eb",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.45206.14221973547534254.b1c68e4d-b4a8-426c-905c-9bdbb5f6b934.2de9dfe6-61c6-4173-aa49-55eb849803ad",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.4760.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.7960bb1d-7dbf-4f4c-a195-f9a2b5015e74",
         "https://store-images.s-microsoft.com/image/apps.5221.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.ccbadb30-f4a6-4fb4-9076-d0afa54af41d",
@@ -16239,8 +15898,8 @@
       "currency": "EUR",
       "hasDiscount": true,
       "discountPercent": 30,
-      "rating": 3.2,
-      "ratingCount": 57,
+      "rating": 3.3,
+      "ratingCount": 58,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -16316,7 +15975,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 42852216832,
+      "maxInstallSize": 45203013632,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/dune-awakening/9PJ6FV3130QZ"
     },
@@ -16994,6 +16653,7 @@
       ],
       "tiers": [
         "pc",
+        "premium",
         "ultimate"
       ],
       "platform": "both",
@@ -17543,7 +17203,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 62094712832,
+      "maxInstallSize": 62095826944,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/enlisted/9NHKL695M9F2"
     },
@@ -17610,7 +17270,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 62095757312,
+      "maxInstallSize": 62096875520,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/enlisted-xbox-one/9PF432CVQBXT"
     },
@@ -18682,12 +18342,12 @@
     {
       "id": "BS6WJ2L56B10",
       "title": "Fallout 76",
-      "description": "Saludos desde Fallout 76 – ¡Vuelve pronto!\nDe Bethesda Game Studios, los galardonados creadores de The Elder Scrolls V: Skyrim y Fallout 4. Únete a millones de jugadores y explora, construye, completa misiones y triunfa en esta aventura multijugador en un enorme mundo abierto.\nDía de la Recuperación, año 2102: juega en solitario o en equipo junto con otros moradores del refugio mientras abandonáis la comodidad del refugio para conquistar la naturaleza salvaje de Virginia Occidental 25 años después de que la Gran Guerra cambiara el mundo para siempre.\n\nAños de actualizaciones GRATUITAS\nFallout 76 ha crecido durante todos estos años gracias a actualizaciones gratuitas, ampliaciones del mapa y un calendario cargado de eventos en el juego. Siempre hay algo nuevo que descubrir en esta Appalachia.\n\nForja a tu superviviente\nConfigura a tu superviviente con el icónico sistema S.P.E.C.I.A.L. de Fallout. Juega como un tanque bajo la protección de una servoarmadura, un sigiloso francotirador, un pistolero del Oeste, un matón con puños de acero... o crea tu propia configuración.\n\nConstruye un C.A.M.P.\n¡Crea tu propio asentamiento en el Yermo! Elige la ubicación y diseña el C.A.M.P. de tus sueños. Una fortaleza en la montaña, una finca en el bosque, un puesto avanzado de saqueador, un laboratorio... ¡Tienes un sinfín de posibilidades disponibles, así que deja volar tu imaginación!\n\nDescubre historias de Appalachia\nCompleta misiones y adéntrate en profundas historias con facciones rivales y decisiones que irán forjando tu aventura. Viaja desde densos bosques hasta la calurosa Burning Springs o el radiactivo pantano de Cranberry; descubre regiones llenas de historias, recompensas ocultas y críptidos legendarios. Caza al misterioso hombre polilla, al enorme Sheepsquatch o al legendario Bigfoot para no convertirte en su presa.\n\nEl Destripador\n¡Una serie de rituales y asesinatos están sembrando el miedo entre los habitantes de Appalachia! Destapa la verdad sobre el regreso del célebre Destripador buscando pistas, exterminando plagas de sectarios por todo el Yermo y enfrentándote a una nueva búsqueda de recompensas.\n\nhttps://eulas.bethesda.net/fallout-76",
+      "description": "Saludos desde Fallout 76 – ¡Vuelve pronto!\nDe Bethesda Game Studios, los galardonados creadores de The Elder Scrolls V: Skyrim y Fallout 4. Únete a millones de jugadores y explora, construye, completa misiones y triunfa en esta aventura multijugador en un enorme mundo abierto.\nDía de la Recuperación, año 2102: juega en solitario o en equipo junto con otros moradores del refugio mientras abandonáis la comodidad del refugio para conquistar la naturaleza salvaje de Virginia Occidental 25 años después de que la Gran Guerra cambiara el mundo para siempre.\n\nAños de actualizaciones GRATUITAS\nFallout 76 ha crecido durante todos estos años gracias a actualizaciones gratuitas, ampliaciones del mapa y un calendario cargado de eventos en el juego. Siempre hay algo nuevo que descubrir en esta Appalachia.\n\nForja a tu superviviente\nConfigura a tu superviviente con el icónico sistema S.P.E.C.I.A.L. de Fallout. Juega como un tanque bajo la protección de una servoarmadura, un sigiloso francotirador, un pistolero del Oeste, un matón con puños de acero... o crea tu propia configuración.\n\nConstruye un C.A.M.P.\n¡Crea tu propio asentamiento en el Yermo! Elige la ubicación y diseña el C.A.M.P. de tus sueños. Una fortaleza en la montaña, una finca en el bosque, un puesto avanzado de saqueador, un laboratorio... ¡Tienes un sinfín de posibilidades disponibles, así que deja volar tu imaginación!\n\nDescubre historias de Appalachia\nCompleta misiones y adéntrate en profundas historias con facciones rivales y decisiones que irán forjando tu aventura. Viaja desde densos bosques hasta la calurosa Burning Springs o el radiactivo pantano de Cranberry; descubre regiones llenas de historias, recompensas ocultas y críptidos legendarios. Caza al misterioso hombre polilla, al enorme Sheepsquatch o al legendario Bigfoot para no convertirte en su presa.\n\nMascotas por el mundo\nSe acabó eso de viajar en solitario. Elige a tu mascota, ponle un nombre y personaliza su atuendo para que te acompañe en tu aventura por el Yermo. Puedes elegir entre la lealtad de un perro o gato, la agresividad de un mutacerdo o la fuerza de un sanguinario. Selecciona varias acciones para tu nuevo compañero, como atacar o defender, súbelo de nivel y desbloquea extras exclusivos que complementan tu estilo de juego mientras forjas tu leyenda como morador del refugio.\n\nhttps://eulas.bethesda.net/fallout-76",
       "shortDescription": "Veinticinco años tras la caída de las bombas, saldrás junto a los demás compañeros moradores del refugio a los Estados Unidos posnucleares. Únete a millones de jugadores y explora, construye, completa misiones y triunfa en esta aventura multijugador en un enorme mundo abierto.  ",
       "developer": "Bethesda Game Studios",
       "publisher": "Bethesda Softworks",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.32675.70143269474194625.b0e8b744-cb24-48cd-9498-108cc064643f.8f726167-1f33-4d48-910a-2b00822b4ecc",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.42534.70143269474194625.b0e8b744-cb24-48cd-9498-108cc064643f.b481472f-b6b6-45e4-9b5d-c7c81aba695c",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.61680.70143269474194625.12854ae2-50de-4f3b-b004-b2d7fe840724.0cf73e38-e9f5-443f-b114-6cf9e514e4fe",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.44744.70143269474194625.12854ae2-50de-4f3b-b004-b2d7fe840724.3397b833-320b-4270-a380-79219190c0ba",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.54040.70143269474194625.1b4c1e17-a2f7-4a38-927e-ca62162592bd.2822a44f-4514-40aa-a97c-f843696ea582",
         "https://store-images.s-microsoft.com/image/apps.2766.70143269474194625.1b4c1e17-a2f7-4a38-927e-ca62162592bd.b06318b6-94b3-486b-9f4c-56266c90295c",
@@ -18706,11 +18366,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 39.99,
+      "price": 7.99,
       "msrp": 39.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 80,
       "rating": 3.3,
       "ratingCount": 276,
       "ageRating": 18,
@@ -18742,12 +18402,12 @@
     {
       "id": "9NKGNMNK3K3Z",
       "title": "Fallout 76 (PC)",
-      "description": "Saludos desde Fallout 76 – ¡Vuelve pronto!\nDe Bethesda Game Studios, los galardonados creadores de The Elder Scrolls V: Skyrim y Fallout 4. Únete a millones de jugadores y explora, construye, completa misiones y triunfa en esta aventura multijugador en un enorme mundo abierto.\nDía de la Recuperación, año 2102: juega en solitario o en equipo junto con otros moradores del refugio mientras abandonáis la comodidad del refugio para conquistar la naturaleza salvaje de Virginia Occidental 25 años después de que la Gran Guerra cambiara el mundo para siempre.\n\nAños de actualizaciones GRATUITAS\nFallout 76 ha crecido durante todos estos años gracias a actualizaciones gratuitas, ampliaciones del mapa y un calendario cargado de eventos en el juego. Siempre hay algo nuevo que descubrir en esta Appalachia.\n\nForja a tu superviviente\nConfigura a tu superviviente con el icónico sistema S.P.E.C.I.A.L. de Fallout. Juega como un tanque bajo la protección de una servoarmadura, un sigiloso francotirador, un pistolero del Oeste, un matón con puños de acero... o crea tu propia configuración.\n\nConstruye un C.A.M.P.\n¡Crea tu propio asentamiento en el Yermo! Elige la ubicación y diseña el C.A.M.P. de tus sueños. Una fortaleza en la montaña, una finca en el bosque, un puesto avanzado de saqueador, un laboratorio... ¡Tienes un sinfín de posibilidades disponibles, así que deja volar tu imaginación!\n\nDescubre historias de Appalachia\nCompleta misiones y adéntrate en profundas historias con facciones rivales y decisiones que irán forjando tu aventura. Viaja desde densos bosques hasta la calurosa Burning Springs o el radiactivo pantano de Cranberry; descubre regiones llenas de historias, recompensas ocultas y críptidos legendarios. Caza al misterioso hombre polilla, al enorme Sheepsquatch o al legendario Bigfoot para no convertirte en su presa.\n\nEl Destripador\n¡Una serie de rituales y asesinatos están sembrando el miedo entre los habitantes de Appalachia! Destapa la verdad sobre el regreso del célebre Destripador buscando pistas, exterminando plagas de sectarios por todo el Yermo y enfrentándote a una nueva búsqueda de recompensas.\n\nhttps://eulas.bethesda.net/fallout-76",
+      "description": "Saludos desde Fallout 76 – ¡Vuelve pronto!\nDe Bethesda Game Studios, los galardonados creadores de The Elder Scrolls V: Skyrim y Fallout 4. Únete a millones de jugadores y explora, construye, completa misiones y triunfa en esta aventura multijugador en un enorme mundo abierto.\nDía de la Recuperación, año 2102: juega en solitario o en equipo junto con otros moradores del refugio mientras abandonáis la comodidad del refugio para conquistar la naturaleza salvaje de Virginia Occidental 25 años después de que la Gran Guerra cambiara el mundo para siempre.\n\nAños de actualizaciones GRATUITAS\nFallout 76 ha crecido durante todos estos años gracias a actualizaciones gratuitas, ampliaciones del mapa y un calendario cargado de eventos en el juego. Siempre hay algo nuevo que descubrir en esta Appalachia.\n\nForja a tu superviviente\nConfigura a tu superviviente con el icónico sistema S.P.E.C.I.A.L. de Fallout. Juega como un tanque bajo la protección de una servoarmadura, un sigiloso francotirador, un pistolero del Oeste, un matón con puños de acero... o crea tu propia configuración.\n\nConstruye un C.A.M.P.\n¡Crea tu propio asentamiento en el Yermo! Elige la ubicación y diseña el C.A.M.P. de tus sueños. Una fortaleza en la montaña, una finca en el bosque, un puesto avanzado de saqueador, un laboratorio... ¡Tienes un sinfín de posibilidades disponibles, así que deja volar tu imaginación!\n\nDescubre historias de Appalachia\nCompleta misiones y adéntrate en profundas historias con facciones rivales y decisiones que irán forjando tu aventura. Viaja desde densos bosques hasta la calurosa Burning Springs o el radiactivo pantano de Cranberry; descubre regiones llenas de historias, recompensas ocultas y críptidos legendarios. Caza al misterioso hombre polilla, al enorme Sheepsquatch o al legendario Bigfoot para no convertirte en su presa.\n\nMascotas por el mundo\nSe acabó eso de viajar en solitario. Elige a tu mascota, ponle un nombre y personaliza su atuendo para que te acompañe en tu aventura por el Yermo. Puedes elegir entre la lealtad de un perro o gato, la agresividad de un mutacerdo o la fuerza de un sanguinario. Selecciona varias acciones para tu nuevo compañero, como atacar o defender, súbelo de nivel y desbloquea extras exclusivos que complementan tu estilo de juego mientras forjas tu leyenda como morador del refugio.\n\nhttps://eulas.bethesda.net/fallout-76",
       "shortDescription": "Veinticinco años tras la caída de las bombas, saldrás junto a los demás compañeros moradores del refugio a los Estados Unidos posnucleares. Únete a millones de jugadores y explora, construye, completa misiones y triunfa en esta aventura multijugador en un enorme mundo abierto.  ",
       "developer": "Bethesda Game Studios",
       "publisher": "Bethesda Softworks",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.32675.13657086471689364.8f674de7-1bef-4801-8dbc-109dbe27b897.6ce291f2-7d07-44e5-96ff-13d996b0c30c",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.42534.13657086471689364.8f674de7-1bef-4801-8dbc-109dbe27b897.d742c028-24cf-4a16-bcd7-d2a7eeb22f63",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.61680.13657086471689364.e0360782-acf3-4e4e-a4a8-f64c1c2abcea.741b388f-965d-412c-8200-3733d5cf5f73",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.44744.13657086471689364.e0360782-acf3-4e4e-a4a8-f64c1c2abcea.3afe97b7-6088-432c-87b8-2687a4c516ae",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.54040.13657086471689364.abe8cab9-c948-47c9-87e4-f5e6ed013966.904c31ed-02ad-45a8-ae78-e2a11b131222",
         "https://store-images.s-microsoft.com/image/apps.2766.13657086471689364.abe8cab9-c948-47c9-87e4-f5e6ed013966.074164dc-842a-44e6-9884-6b4581c2922c",
@@ -18767,11 +18427,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 39.99,
+      "price": 7.99,
       "msrp": 39.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 80,
       "rating": 2.8,
       "ratingCount": 851,
       "ageRating": 18,
@@ -19514,7 +19174,7 @@
       "hasDiscount": true,
       "discountPercent": 80,
       "rating": 4.3,
-      "ratingCount": 369,
+      "ratingCount": 370,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -21954,7 +21614,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4637,
+      "ratingCount": 4638,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -22208,7 +21868,7 @@
       "hasDiscount": true,
       "discountPercent": 60,
       "rating": 3.6,
-      "ratingCount": 1875,
+      "ratingCount": 1876,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -23073,7 +22733,7 @@
       "hasDiscount": true,
       "discountPercent": 30,
       "rating": 4.4,
-      "ratingCount": 516,
+      "ratingCount": 519,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -23582,89 +23242,6 @@
       "maxInstallSize": 31738765312,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/gears-tactics/9NN3HCKW5TPC"
-    },
-    {
-      "id": "C20WW4W29FQ1",
-      "title": "Generation Zero®",
-      "description": "Generation Zero está ambientado en el familiar pero hostil mundo abierto de Östertörn, Suecia. Lo que en su momento fue tu pacífico hogar ha sido invadido por misteriosas y letales máquinas enemigas. Deberás elegir sabiamente tus batallas contra estas fuerzas mecánicas en un combate de guerrilla lleno de adrenalina.\n\nExplora un mundo abierto y hostil\n\nExplora un enorme mapa inspirado en la época de la Guerra Fría sueca, donde el peligro acecha en cada calle, en cada bosque y en lo más profundo de cada búnker.\n\nLibra una guerra de guerrillas\n\nParticipa en tensas batallas contra sofisticadas y letales máquinas. Enfréntate a ellas en solitario o con hasta tres amigos. ¿Podrás ganar en astucia a un enemigo implacable diseñado para cazarte?\n\nHazte más fuerte\n\nHazte más fuerte a medida que ganas experiencia luchando contra las máquinas. Recoge las piezas de tus enemigos caídos y utilízalas para fabricar equipo, armas y munición. Construye y fortifica tus propias bases en la isla y empieza a recuperar tu hogar.\n\nDescubre el misterio detrás de las máquinas\n\nDescubre la verdad sobre lo que realmente ocurrió en la región de Östertörn.",
-      "shortDescription": "Generation Zero es un shooter de acción y sigilo en el que librarás una guerra de guerrillas contra letales enemigos mecánicos. Explora un vasto mundo abierto inspirado en la época de la Guerra Fría sueca, forma parte de la Resistencia en solitario o con hasta tres amigos en el cooperativo continuo.",
-      "developer": "Systemic Reaction",
-      "publisher": "Avalanche Studios",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.25529.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.10fd03c8-edbd-4389-964b-9b0a287945cc",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.18399.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.d4c19546-885f-4094-9e7b-35453dc31596",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.21038.65743914527603622.c1e9cb1f-651a-4556-9033-7aa1173649f4.cd51f0af-75ad-480f-9bda-cbd72f4370b3",
-        "https://store-images.s-microsoft.com/image/apps.30719.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.2bc18b03-7682-42dd-941f-426abe7ad2a6",
-        "https://store-images.s-microsoft.com/image/apps.9091.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.c6382084-953c-4c92-bf7f-afe7b0afce2d",
-        "https://store-images.s-microsoft.com/image/apps.60889.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.75226285-53f2-48f6-b49d-7381c69786b7"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/30abe587-f9ce-413d-9a77-e67721c6dafa-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Generation Zero ®",
-      "releaseDate": "2019-03-26",
-      "categories": [
-        "Acción y aventura",
-        "Shooter"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 29.99,
-      "msrp": 29.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 3.3,
-      "ratingCount": 139,
-      "ageRating": 12,
-      "pegiRating": "PEGI 12",
-      "pegiDescription": "Apropiado a partir de 12 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Cooperativo en línea  (2-4)",
-        "Multijugador en línea  (2-4)",
-        "Xbox One X mejorado",
-        "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "nVidia GTX 660 / ATI HD7870 - 2GB VRAM / Intel® Iris™ Pro Graphics 580",
-          "recommended": "nVidia GTX 960 / R9 280 - 4GB VRAM"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "Intel i5 Quad Core",
-          "recommended": "Intel i7 Quad Core"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "8 GB",
-          "recommended": "16 GB"
-        },
-        {
-          "title": "Memoria de vídeo",
-          "minimum": "2 GB",
-          "recommended": "4 GB"
-        }
-      ],
-      "maxInstallSize": 88945426432,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/generation-zero/C20WW4W29FQ1"
     },
     {
       "id": "9PHK9D8CLQCG",
@@ -25662,7 +25239,7 @@
       "hasDiscount": true,
       "discountPercent": 40,
       "rating": 3.8,
-      "ratingCount": 203,
+      "ratingCount": 204,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -25734,7 +25311,7 @@
       "hasDiscount": true,
       "discountPercent": 75,
       "rating": 4.4,
-      "ratingCount": 691,
+      "ratingCount": 692,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -26038,6 +25615,80 @@
       "maxInstallSize": 562421760,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/heavy-weapon/BZ910SG8ML8X"
+    },
+    {
+      "id": "9NMBDPRKK1XF",
+      "title": "Hela: of Mice & Magic",
+      "description": "Cuando lo antiguo ya no protege la tierra, los pequeños deben aprender a continuar su legado. \n\nHasta donde alcanza la memoria, una bruja buena ha cuidado del bosque y las criaturas que lo consideran su hogar. Pero ahora, cuando el mundo empieza a desequilibrarse, la bruja que siempre lo ha protegido cae enferma.\n\nSus familiares más pequeños deben aventurarse más allá de la seguridad del hogar y aprender a cargar con la responsabilidad de su maestra. Aunque no puede unirse a ellos, su magia siempre está cerca: una mano amable, lista para devolverlos a un lugar seguro.\n\nEn la piel de un intrépido ratón, te adentrarás en un mundo gigantesco inspirado en la belleza y el esplendor de la naturaleza de Suecia, ayudando a quienes encuentras y restaurando la armonía con actos de bondad. Por el camino, descubrirás historias conmovedoras arraigadas en las vidas de sus habitantes.\n\nHela: of Mice & Magic es una aventura emotiva en un mundo abierto en 3D sobre el cuidado, el valor y el descubrimiento de cuánto puede lograr incluso la criatura más pequeña. Explora en solitario o comparte el viaje con amigos en el cooperativo local y en línea.\n\nLLEVA SU BONDAD A LA NATURALEZA\n\nLa bruja ha dedicado su vida a cuidar del mundo que la rodea. Ahora, es tu turno de cuidarla a ella continuando el trabajo que ya no puede realizar sola.\n\nRecolecta ingredientes y elabora remedios mágicos cuyas propiedades te permitirán resolver puzles en el entorno. Echa una pata a los animales y comunidades repartidos por la tierra. Cada pequeño acto es un paso más hacia restaurar la armonía de la tierra y ayudar a la bruja que siempre ha cuidado de ti y de todos los habitantes del bosque.\n\nOBSERVA EL MUNDO CON OJOS PEQUEÑITOS\n\nViaja por un mundo creado con cariño e inspirado en los entornos del norte de Suecia, desde duras rutas de montaña y bosques mágicos hasta lagos apacibles y humedales llenos de niebla.\n\nPara un ratón, incluso los lugares conocidos son enormes. Los objetos cotidianos se convierten en obstáculos, herramientas útiles e invitaciones a jugar, mientras que los caminos ocultos y los fragmentos de la historia recompensan a quienes se detienen a escuchar y examinar las cosas de cerca.\n\nPlanea por el aire, asciende a nuevas alturas, experimenta con el entorno que te rodea y encuentra tu propio camino en una aventura cargada de maravillas sutiles.\n\nCOMPARTE EL VIAJE\n\nAlgunas aventuras están hechas para compartirlas. Vive la aventura al completo en solitario, con un amigo en pantalla partida o en línea con hasta cuatro jugadores.\n\nTrabajad juntos para explorar el entorno, superar desafíos y descubrir soluciones divertidas. Cuando juegas en solitario, el sistema de sombras te permite crear copias mágicas para ayudar en los puzles y las interacciones con el mundo, de forma que todas las opciones del viaje siguen abiertas.\n\nDESCUBRE LA RANA\n\nTu mochila de rana mágica es más que una herramienta útil: es una fiel compañera en el camino.\n\nUtilízala para saltar, balancearte, planear, recolectar recursos, interactuar con el entorno y resolver puzles. Mientras avanzas en tu viaje, descubrirás nuevas formas en las que puede ayudarte a llegar a lugares ocultos y explorar un mundo creado con la curiosidad en mente.",
+      "shortDescription": "Observa el mundo a través de los ojos de un valiente ratón en esta adorable aventura en 3D. Explora impresionantes paisajes inspirados en el norte de Suecia, resuelve puzles y haz el bien en una tierra que combina historias conmovedoras con el encanto de la naturaleza.",
+      "developer": "Windup",
+      "publisher": "Knights Peak",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.37680.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.3be8773f-10df-4d40-a088-e321a9b99f87",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.58119.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.b44a651e-a39f-4412-aea4-742fee2f2264",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.16866.13695455777746470.69970827-1794-4ae7-806d-dee6888e52e5.8702bfd3-31c2-43fb-b2fe-35e3c9f6b6bd",
+        "https://store-images.s-microsoft.com/image/apps.26989.13695455777746470.69970827-1794-4ae7-806d-dee6888e52e5.6d3c2bea-d61b-41d0-a334-ebfa6c12b64e",
+        "https://store-images.s-microsoft.com/image/apps.24600.13695455777746470.69970827-1794-4ae7-806d-dee6888e52e5.ec86b6c9-e1b3-404d-b381-9e676af527ce",
+        "https://store-images.s-microsoft.com/image/apps.36173.13695455777746470.69970827-1794-4ae7-806d-dee6888e52e5.eeebdf07-c81d-45ab-8fdf-84dcd1e552aa"
+      ],
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13695455777746470/2ba3798a-2064-4bbc-865e-3e1ef2a86158/manifest.m3u8",
+      "videoCaption": "Narrative trailer",
+      "releaseDate": "2026-12-01",
+      "categories": [
+        "Acción y aventura"
+      ],
+      "tiers": [
+        "pc",
+        "ultimate"
+      ],
+      "platform": "both",
+      "price": 25.49,
+      "msrp": 29.99,
+      "currency": "EUR",
+      "hasDiscount": true,
+      "discountPercent": 15,
+      "rating": 4.3,
+      "ratingCount": 3,
+      "ageRating": 3,
+      "pegiRating": "PEGI 3",
+      "pegiDescription": "Apropiado a partir de 3 años",
+      "interactiveDescriptions": [],
+      "capabilities": [
+        "Cooperación local de Xbox (2-2)",
+        "Cooperativo en línea  (2-4)",
+        "Multijugador multiplataforma de Xbox",
+        "4K Ultra HD",
+        "HDR10",
+        "Un jugador",
+        "Pantalla dividida o compartida",
+        "Cooperación multiplataforma de Xbox",
+        "60 fps +",
+        "Optimizado para Xbox Series X|S",
+        "Logros de Xbox",
+        "Presencia de Xbox",
+        "Cosas guardadas en la nube de Xbox",
+        "Xbox Play Anywhere"
+      ],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 18362.0 or higher",
+          "recommended": "Windows 10 version 18362.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        },
+        {
+          "title": "Controladora",
+          "minimum": "",
+          "recommended": "Controladora de Xbox"
+        }
+      ],
+      "maxInstallSize": 11773652992,
+      "hasAddOns": false,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/hela-of-mice-magic/9NMBDPRKK1XF"
     },
     {
       "id": "9N9097G0XZMB",
@@ -27370,7 +27021,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 484,
+      "ratingCount": 485,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -28221,6 +27872,7 @@
       ],
       "tiers": [
         "pc",
+        "premium",
         "ultimate"
       ],
       "platform": "both",
@@ -29309,89 +28961,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/kernel-hearts/9NXSNQR7CM1Q"
     },
     {
-      "id": "9MXHL3TT792F",
-      "title": "KILL IT WITH FIRE! 2",
-      "description": "Ponte el traje de exterminador y embárcate en una cruzada para eliminar a la horda arácnida que está haciéndose con el multiverso. Juega a solas o con amigos en un modo cooperativo en línea de hasta 4 jugadores. ¡También podéis jugar al modo JcJ de humanos contra arañas para pasároslo de miedo! \n\nPREPÁRATE PARA EL EXTERMINIO\nUsa las 45 armas y objetos dignos de un exterminador para acabar con esos monstruos de ocho patas. ¿Qué prefieres? ¿Un periódico, reducirlas a cenizas, una ametralladora, lanzarles un cohete o acabar con ellas con un sable láser?\n\nSALVA EL MULTIVERSO\nVisita los siete mundos en una caza arácnida sin precedentes. Acaba con la molesta plaga que asola una mansión misteriosa, libera un pueblo del viejo Oeste, explora el ciberespacio y baja hasta el mismísimo infierno arácnido. ¡Cada nivel es una batalla sin igual contra las arañas!\n\nCOMPLETA LOS DESAFÍOS\nCrea pociones mágicas en un caldero, destruye una megápolis mientras eres del tamaño de un kaiju, defiende una taberna regentada por cactus de las oleadas de arañas o gana una carrera de drones en realidad virtual. ¡Hay un montón!\n\nSÉ LA ARAÑA (SÍ, TAMBIÉN)\nSabemos que esto de cazar arañas suena superdivertido, pero ¿no te gustaría jugar como una de ellas? ¡Pues tenemos buenas noticias! Puedes ponerte en la piel de una en Caza arácnida, un modo JcJ en línea de hasta 8 personas. Se trata de un modo humanos contra arañas (¡controladas por humanos!).",
-      "shortDescription": "Adéntrate en una aventura cooperativa para cazar arañas: ¡KILL IT WITH FIRE!",
-      "developer": "Casey Donnellan Games LLC",
-      "publisher": "tinyBuild",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.30617.13889690924508162.9345444b-8806-473d-9690-5adb9e55317b.5183b21d-d24d-4cbe-9aa6-4c16e0033151",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.41825.13889690924508162.9345444b-8806-473d-9690-5adb9e55317b.a965deca-1172-4bb0-8704-730bdf29a09a",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.16985.13889690924508162.b0517af1-a00a-482f-8375-d4e56b813a9c.eefd4e71-1269-4427-8904-d06812a70752",
-        "https://store-images.s-microsoft.com/image/apps.60550.13889690924508162.b0517af1-a00a-482f-8375-d4e56b813a9c.dc9af52b-bbb2-4d51-8f72-9c3af6b2fc81",
-        "https://store-images.s-microsoft.com/image/apps.54571.13889690924508162.b0517af1-a00a-482f-8375-d4e56b813a9c.ad9455ad-61af-446a-bbb2-0a98fa777ece",
-        "https://store-images.s-microsoft.com/image/apps.27163.13889690924508162.b0517af1-a00a-482f-8375-d4e56b813a9c.bd93c2ad-2a47-4c56-873b-74c526bfe872"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/dff5be90-6562-4388-8aff-b3240efacb10-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Launch Trailer",
-      "releaseDate": "2025-11-25",
-      "categories": [
-        "Acción y aventura"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 14.99,
-      "msrp": 14.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 3.8,
-      "ratingCount": 10,
-      "ageRating": 7,
-      "pegiRating": "PEGI 7",
-      "pegiDescription": "Apropiado a partir de 7 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Cooperativo en línea  (2-4)",
-        "Multijugador en línea  (2-8)",
-        "Un jugador",
-        "Optimizado para Xbox Series X|S",
-        "Logros de Xbox",
-        "Clubs de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "GTX 760 or Equivalent",
-          "recommended": "GTX 1060 or Equivalent"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "2.4 GHz Dual Core",
-          "recommended": "2.4 GHz Quad Core"
-        },
-        {
-          "title": "DirectX",
-          "minimum": "Versión 11",
-          "recommended": ""
-        },
-        {
-          "title": "Memoria",
-          "minimum": "4 GB",
-          "recommended": "8 GB"
-        }
-      ],
-      "maxInstallSize": 4255465472,
-      "hasAddOns": false,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/kill-it-with-fire-2/9MXHL3TT792F"
-    },
-    {
       "id": "C2HDBXXNXT7R",
       "title": "Killer Instinct 2 Classic",
       "description": "Killer Instinct 2 Classic está incluido en la edición Ultra de la segunda temporada.  \r\n\r\nPara tener acceso, debes comprar la edición Ultra de la segunda temporada. \r\n\r\nKiller Instinct 2 Classic es la adaptación completa para Xbox del juego arcade original de 1996. Tras haber sido transportados 2000 años atrás en el tiempo por Ultratech, los combatientes que sobrevivieron al primer torneo, junto con nuevos contrincantes procedentes de otras épocas, deben luchar entre sí para ganarse el derecho a enfrentarse a Gargos y decidir el futuro del mundo. ¿Cuál de ellos contará con un verdadero instinto asesino? Esta versión mejorada para Xbox One cuenta con un modo competitivo multijugador a través de Xbox Live y un modo de entrenamiento y práctica, además de una serie de logros que se deben conseguir.\"",
@@ -30005,7 +29574,7 @@
           "recommended": "4 GB"
         }
       ],
-      "maxInstallSize": 3085770752,
+      "maxInstallSize": 3086569472,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/kingdom-two-crowns/BWT2GPVWCH2F"
     },
@@ -30987,6 +30556,7 @@
       ],
       "tiers": [
         "pc",
+        "premium",
         "ultimate"
       ],
       "platform": "both",
@@ -31657,7 +31227,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 237,
+      "ratingCount": 238,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -32441,7 +32011,7 @@
       "hasDiscount": true,
       "discountPercent": 65,
       "rating": 3,
-      "ratingCount": 1480,
+      "ratingCount": 1481,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32679,7 +32249,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 11368,
+      "ratingCount": 11367,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32741,7 +32311,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52107,
+      "ratingCount": 52117,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32875,7 +32445,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21136,
+      "ratingCount": 21137,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33260,7 +32830,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 16074,
+      "ratingCount": 16077,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33357,7 +32927,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 2168274944,
+      "maxInstallSize": 1743097856,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/minecraft-preview-for-windows/9P5X4QVLC2XR"
     },
@@ -33392,7 +32962,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 23,
+      "ratingCount": 24,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33418,7 +32988,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 2402316288,
+      "maxInstallSize": 2252881920,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/minecraft-preview-for-xbox/9NQ19C36R0VD"
     },
@@ -33455,7 +33025,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 61790,
+      "ratingCount": 61797,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -34476,7 +34046,7 @@
       "hasDiscount": true,
       "discountPercent": 85,
       "rating": 3.6,
-      "ratingCount": 101,
+      "ratingCount": 102,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -34716,117 +34286,6 @@
       "maxInstallSize": 3734417408,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/mouthwashing/9MVNCSJ14754"
-    },
-    {
-      "id": "9P88K6NQW12H",
-      "title": "Moving Out 2",
-      "description": "Moving Out 2 es la descabellada secuela del mundialmente famoso simulador de movimiento basado en la física. Puedes trabajar como F.A.R.T. individual o con hasta tres amigos: ¡enfúndate en el uniforme de Smoth Moves y ayuda a los habitantes de Packmore y de otros sitios a guardar todas sus cosas y trasladarlas!\r\n\r\nVECINO MULTIDIMENSIONAL Y MULTIJUGADOR EN LÍNEA\r\n¡Los amigos que se mudan juntos se divierten juntos! Tanto si te gusta la cooperación local como si prefieres una sesión de multijugador en línea, ¡lo tenemos todo recogido, guardado y listo para la entrega!\r\n\r\nNUEVA AVENTURA\r\nYa no estamos en Packmore... a través de los portales interdimensionales podrás explorar nuevos mundos repletos de desternillantes desafíos absurdos y de acción tronchante.\r\n\r\nNUEVOS PERSONAJES Y EL REGRESO DE TUS FAVORITOS\r\nMoving Out 2 presenta un elenco completamente nuevo de personajes adorables, porque Smooth Moves ha contratado nuevos F.A.R.T! Pero no te preocupes: Rye, Yu y Sidney siguen en nómina…\r\n\r\n¡ESTO ES PARA TODO EL MUNDO!\r\n¿Modo asistente? ¡Listo! ¿Gran variedad de opciones de accesibilidad? ¡Listo! ¿Un montón de personajes, atuendos que sientan como un guante y aspectos para los amantes de la moda? ¡Listo! ¡Listo! ¡Listo!",
-      "shortDescription": "¡Vuelve Moving Out más descabellado que nunca, ahora con JUEGO EN LÍNEA! Regresa a Packmore y utiliza tus habilidades de movimiento en dimensiones completamente nuevas y en tus antiguas favoritas. ¡Ayuda a reconstruir Smooth Moves y conviértete en el mejor F.A.R.T.",
-      "developer": "SMG Studio & DEVM Games",
-      "publisher": "Team17",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.52583.14092419520193072.64e53d99-3172-4ca7-856b-dd313b69b944.e83589b5-de0e-470f-80a6-21ea4709fe39",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.10050.14092419520193072.64e53d99-3172-4ca7-856b-dd313b69b944.b7fa8580-c451-49b3-bb65-f485d4d8e309",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.56869.14092419520193072.8ac3b20e-580e-4bee-86fa-ef42908bff7e.fcee465c-e183-4054-a3f2-365f829b88e3",
-        "https://store-images.s-microsoft.com/image/apps.50234.14092419520193072.8ac3b20e-580e-4bee-86fa-ef42908bff7e.80c6b124-0ae7-4cd1-a08b-2382f0ffcc97",
-        "https://store-images.s-microsoft.com/image/apps.23880.14092419520193072.8ac3b20e-580e-4bee-86fa-ef42908bff7e.45cb9d1e-a6cc-4baf-b979-909cb5db77bc",
-        "https://store-images.s-microsoft.com/image/apps.65114.14092419520193072.8ac3b20e-580e-4bee-86fa-ef42908bff7e.1e331978-0cf5-478e-bbd5-f163c2f39c69"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/bb682309-815b-4247-864e-7e52adb00393-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Moving Out 2 - Announce Trailer",
-      "releaseDate": "2023-08-14",
-      "categories": [
-        "Niños y familia",
-        "Estrategia"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 7.49,
-      "msrp": 29.99,
-      "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 75,
-      "rating": 3.4,
-      "ratingCount": 15,
-      "ageRating": 3,
-      "pegiRating": "PEGI 3",
-      "pegiDescription": "Apropiado a partir de 3 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Cooperación local de Xbox (2-4)",
-        "Cooperativo en línea  (2-4)",
-        "Multijugador multiplataforma de Xbox",
-        "4K Ultra HD",
-        "Un jugador",
-        "Cooperación multiplataforma de Xbox",
-        "Multijugador multgeneración de Xbox Live",
-        "Optimizado para Xbox Series X|S",
-        "Entrega inteligente",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "NVIDIA GeForce GTS 450, 1 GB or AMD Radeon HD 5770, 1 GB or Intel HD Graphics 630",
-          "recommended": "NVIDIA GeForce GTX 660, 2 GB or AMD Radeon HD 7850, 2 GB or Intel Arc A380, 6 GB"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "Intel Core i3-550 or AMD Phenom II X4 965",
-          "recommended": "Intel Core i5-2300 or AMD FX-6350"
-        },
-        {
-          "title": "Teclado",
-          "minimum": "Teclado integrado",
-          "recommended": ""
-        },
-        {
-          "title": "Mouse",
-          "minimum": "Mouse integrado",
-          "recommended": ""
-        },
-        {
-          "title": "DirectX",
-          "minimum": "Versión 11",
-          "recommended": "Versión 11"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "4 GB",
-          "recommended": "8 GB"
-        },
-        {
-          "title": "Memoria de vídeo",
-          "minimum": "1 GB",
-          "recommended": "2 GB"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 1936220160,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/moving-out-2/9P88K6NQW12H"
     },
     {
       "id": "9N74KFV7253H",
@@ -36809,7 +36268,7 @@
           "recommended": "Mouse integrado"
         }
       ],
-      "maxInstallSize": 123579781120,
+      "maxInstallSize": 122212823040,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/once-human/9N0QWXC09MPT"
     },
@@ -38667,7 +38126,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 1424023552,
+      "maxInstallSize": 1601200128,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/pit-of-goblin/9MW4MFG0192L"
     },
@@ -42653,7 +42112,7 @@
       "hasDiscount": true,
       "discountPercent": 90,
       "rating": 4.2,
-      "ratingCount": 233,
+      "ratingCount": 234,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -42851,7 +42310,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 1450,
+      "ratingCount": 1451,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -43733,7 +43192,7 @@
       "hasDiscount": true,
       "discountPercent": 65,
       "rating": 3.7,
-      "ratingCount": 2996,
+      "ratingCount": 2995,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -44928,7 +44387,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 31863816192,
+      "maxInstallSize": 32288575488,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/smite-2/9NV8W1KJSQLL"
     },
@@ -45845,88 +45304,6 @@
       "maxInstallSize": 1710510080,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/stacking/C042M8GWKS34"
-    },
-    {
-      "id": "9MT19Q3CRMQZ",
-      "title": "Star Trucker",
-      "description": "Sube de un salto al asiento del conductor de tu camión propulsado por cohetes, transporta mercancías, busca material recuperable y conoce a un elenco de camioneros espaciales de lo más variopinto en este viaje al más puro estilo americano por la carretera más larga de todas: ¡el espacio!\n\nTRANSPORTA CON ESTILO\n\nViaja por las hiperautopistas y acepta trabajos de todo tipo, desde viajes de larga distancia en los que no podrás quitar ojo al indicador de gasolina hasta transporte de mercancías peligrosas. Así podrás ganar dinero que te permita desbloquear contenido nuevo.\n\nY no te olvides de estar pendiente de la emisora para ver qué dicen los demás camioneros. Es una forma estupenda de descubrir trabajos secundarios y estar al día de lo que se cuece en la galaxia.\n\n\nNO DESCUIDES EL MANTENIMIENTO\n\nMantener el camión en marcha no siempre es fácil. Tendrás que procurar que tus sistemas básicos estén en buen estado, que el compensador de gravedad no falle y que no haya roturas en el casco para evitar que tu camión pierda combustible para pulmones.\n\nNo dejes de pasar por las tiendas para buscar los recambios adecuados antes de empezar un viaje largo y plantéate si te conviene mejorar el camión en el taller más cercano. Esas mejoras serán fundamentales para cruzar sectores complicados de forma segura y hacer las entregas a tiempo.\n\n\n¡Hipersalto!\n\nUsa el mapa galáctico para planear tu viaje y ver por cuántas puertas de salto tendrás que pasar, pero sin perder de vista tu nivel de combustible y batería.\n\nUna vez que hayas fijado el itinerario, relájate, enciende la radio del camión y déjate mecer por una selección de temas originales que incluyen blues potente como una supernova, rocanrol galáctico y música tradicional estadounidense de la era espacial. ¡La carretera te aguarda!\n\nHECHO POR UNOS MONSTRUOS\nStar Trucker el proyecto soñado de un equipo pequeño: Monster and Monster, un estudio independiente de dos personas, amantes de los simuladores y la ficción científica.\n\nCon la ayuda de unos cuantos amigos rebosantes de talento, han desarrollado una experiencia que no es de este mundo, llena de desafíos inesperados y sistemas complejos a los que enfrentarte. Así que ¡abróchate el cinturón y prepárate para un largo viaje junto a ellos!",
-      "shortDescription": "Transporta mercancías, haz trueque y ten a mano el traje espacial mientras buscas fama y fortuna en un juego que da un giro interestelar al género de simulación de camiones. ",
-      "developer": "Monster and Monster",
-      "publisher": "Raw Fury",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.44532.13821700683757810.93b2f721-fab5-4d3d-b441-a854a8efa421.7556908b-9456-422f-8836-10c24c5e5e2d",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.41920.13821700683757810.93b2f721-fab5-4d3d-b441-a854a8efa421.b8e20177-867b-4e6f-8eb0-5c6ed474cf75",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.27746.13821700683757810.4d45e362-b196-4106-875e-c324619ff192.de510102-338a-4e84-b9fa-18229eec3b6b",
-        "https://store-images.s-microsoft.com/image/apps.16212.13821700683757810.4d45e362-b196-4106-875e-c324619ff192.06d0c48e-5bdc-4f85-88f9-cfce7fbfe33f",
-        "https://store-images.s-microsoft.com/image/apps.35749.13821700683757810.4d45e362-b196-4106-875e-c324619ff192.a6673def-34ee-4dd7-b248-cb3c3e44e8c8",
-        "https://store-images.s-microsoft.com/image/apps.51990.13821700683757810.4d45e362-b196-4106-875e-c324619ff192.ffdf5ead-8cac-419c-aa6a-1d35163130c0"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/3a24536e-37f8-40a2-aefe-eeece50d4acd-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Launch Trailer",
-      "releaseDate": "2024-09-03",
-      "categories": [
-        "Simulación",
-        "Carreras y vuelo"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 24.99,
-      "msrp": 24.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 3.5,
-      "ratingCount": 53,
-      "ageRating": 12,
-      "pegiRating": "PEGI 12",
-      "pegiDescription": "Apropiado a partir de 12 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "4K Ultra HD",
-        "Un jugador",
-        "Optimizado para Xbox Series X|S",
-        "Logros de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "Nvidia 1650 / AMD Radeon RX 580 or equivalent",
-          "recommended": "Nvidia RTX 3060 / RX 6600 XT"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "i5 / Ryzen 5",
-          "recommended": "i7 / Ryzen 7"
-        },
-        {
-          "title": "DirectX",
-          "minimum": "API de DirectX 12, nivel de característica de hardware 11",
-          "recommended": "API de DirectX 12, nivel de característica de hardware 11"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "8 GB",
-          "recommended": "16 GB"
-        }
-      ],
-      "maxInstallSize": 6828658688,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/star-trucker/9MT19Q3CRMQZ"
     },
     {
       "id": "C2CSDTSCBZ0C",
@@ -47348,14 +46725,14 @@
       "description": "El juego está en proceso de desarrollo. De ahora en adelante y hasta la fecha de lanzamiento del producto final, el juego estará sometido a posibles cambios de contenido. Efectúen la compra solo tras comprender y aceptar que está incompleto.\n\nSubnautica 2 es un juego de supervivencia subacuática ambientado en un mundo alienígena completamente nuevo. Se trata del nuevo capítulo en el universo de Subnautica, desarrollado por Unknown Worlds. \n\nDesplazado de tu hogar por un conflicto interminable, Alterra te ofrece la oportunidad de una nueva vida. Pero algo inesperado ocurre mientras la nave colonia CIGARRA te transporta a ti y a los otros pioneros a su nuevo hogar. La IA de la nave insiste en continuar la misión. Varado y enfrentando retos implacables, debes hacer todo lo posible para sobrevivir. El futuro de la humanidad en este mundo está en tus manos.\n\nJUEGA POR TU CUENTA O CON AMIGOS \nSubnautica 2 está diseñado como una experiencia de un solo jugador, pero puedes elegir jugar en multijugador cooperativo en línea con hasta tres amigos. Puedes elegir cuatro personajes prediseñados, con planes para implementar más personajes y opciones de personalización a lo largo del acceso anticipado. Trabajen juntos para explorar ruinas abandonadas y aprender a adaptarse a un planeta que no parece quererlos aquí.\n\nADÁPTATE PARA SOBREVIVIR \nPara sobrevivir en las profundidades y convertir este planeta en tu hogar, deberás utilizar todas las herramientas a tu alcance. Atraviesa biomas deslumbrantes con tu submarino Tadpole. Diseña y personaliza bases a las que regresar cuando tus aventuras te lleven más allá de la seguridad de las aguas poco profundas. A medida que avanza el acceso anticipado, también también crecerá nuestra variedad de herramientas, equipo y vehículos. Las mejoras te ayudarán a superar tus límites y desbloquear los secretos de este mundo desconocido.\n\nEXPLORA LO DESCONOCIDO \nEscanea y estudia un mundo lleno de biodiversidad para comprender la vida de este sitio. Descubre todo, desde las más pequeñas criaturas a gigantescos leviatanes. Experimenta las maravillas, y en ocasiones el peligro, que acechan tras cada esquina. Cada viaje bajo el agua es una oportunidad para descubrir por qué la IA de la nave está tan determinada a continuar la misión y qué misterios se ocultan bajo la superficie de esta increíble nueva frontera.\n\nDISEÑADO PARA ACCESO ANTICIPADO \nSubnautica 2 es un título de acceso anticipado en fase de desarrollo. Durante esta travesía, seguiremos expandiendo el mundo con biomas adicionales, criaturas y objetos fabricables, al tiempo que desarrollamos la historia. Puede que te encuentres con fallas, funciones aún en desarrollo y problemas de desempeño. Tus comentarios son la base de nuestro proceso de desarrollo. Únetenos y ayuda a dar forma al siguiente capítulo del universo de Subnautica.\n\nCREADO POR UNKNOWN WORLDS \nSubnautica 2 es desarrollado por Unknown Worlds, el estudio responsable de los galardonados Subnautica y Subnautica: Below Zero. Nuestra travesía comenzó en 2003 con Natural Selection, el mod de Half-life, y hoy en día evolucionamos en un equipo completamente remoto distribuido por todo el mundo, desde los Estados Unidos hasta el Reino Unido, Francia, Australia y más allá. Definidos por una filosofía de desarrollo abierto y más de una década de innovación enfocada a la comunidad, te invitamos a sumergirte en las profundidades de un estudio dedicado a probar los límites del género de supervivencia.\n\nLes damos la bienvenida, pioneros.",
       "shortDescription": "Subnautica 2 de Unknown Worlds es un juego de supervivencia subacuático en un nuevo mundo alienígena. Juega por tu cuenta o coopera con hasta 3 amigos. Adáptate para sobrevivir, construye bases y fabrica herramientas. Explora lo desconocido para descubrir los misterios ocultos bajo las profundidades.",
       "developer": "Unknown Worlds Entertainment, Inc.",
-      "publisher": "Unknown Worlds Entertainment, Inc.",
+      "publisher": "Unknown Worlds Entertainment, Inc. & KRAFTON, Inc.",
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.10817.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.8942c710-7732-4c0c-b401-d76a9d802364",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.37224.14278055120361213.fcd10334-8789-40e3-9440-1aed2fc95eaf.93b72a52-70ce-4b63-82fa-df9a4dbfdd96",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.60872.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.aef74c91-1f39-4b25-87f4-ed3cf941a874",
-        "https://store-images.s-microsoft.com/image/apps.36932.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.3c4e88cb-0206-4bf7-9652-304c1d39e73b",
+        "https://store-images.s-microsoft.com/image/apps.51255.14278055120361213.e952b78f-89c1-46fb-8f3c-b6908576bc16.240e279e-c739-4782-a3b8-5a1f34eb9937",
+        "https://store-images.s-microsoft.com/image/apps.1049.14278055120361213.e952b78f-89c1-46fb-8f3c-b6908576bc16.cbfbc563-cb48-4480-9276-f35caf4900e7",
         "https://store-images.s-microsoft.com/image/apps.16784.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.3b3ecdcb-deb6-4c5c-8380-3e1d6af7d465",
-        "https://store-images.s-microsoft.com/image/apps.7076.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.2df62d93-38c4-4e69-b7e8-f68654ce8102"
+        "https://store-images.s-microsoft.com/image/apps.60872.14278055120361213.05cde7c1-588b-4c61-b9b1-c8bb00f314a2.aef74c91-1f39-4b25-87f4-ed3cf941a874"
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/ce369ff3-0446-484b-b5eb-8884ed250460-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "Subnautica 2 Early Access Gameplay Trailer",
@@ -48740,7 +48117,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 737869824,
+      "maxInstallSize": 737984512,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/terraria/BTNPS60N3114"
     },
@@ -48838,7 +48215,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 6342012928,
+      "maxInstallSize": 6127636480,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/terratech-legion/9NG66K0Z31LH"
     },
@@ -51344,6 +50721,7 @@
       ],
       "tiers": [
         "pc",
+        "premium",
         "ultimate"
       ],
       "platform": "both",
@@ -51375,7 +50753,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 85833207808,
+      "maxInstallSize": 85949317120,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-outer-worlds-2/9P8RMKXRML7D"
     },
@@ -51506,6 +50884,77 @@
       "maxInstallSize": 57131810816,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-outer-worlds-spacer-s-choice-edition/9NG2F1Q062VV"
+    },
+    {
+      "id": "9NR13RF1V2WV",
+      "title": "The Outlast Trials",
+      "description": "Red Barrels te invita a experimentar un terror alucinante, esta vez con amigos. Ya sea que pases por las pruebas solo o en equipos, si sobrevives lo suficiente y completas la terapia, Murkoff estará feliz de dejarte ir... pero ¿serás el mismo?",
+      "shortDescription": "Experimenta el horror alucinante de Outlast, esta vez con amigos.",
+      "developer": "Red Barrels",
+      "publisher": "Red Barrels - Montreal",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.39196.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.32da26ec-0ccb-4a9d-a041-1eb79584da9c",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.34155.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.12cd3da4-8928-4173-ac7d-38b01160ac41",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.59508.13759164993259851.2f42b5d8-829f-41c5-94c1-18ee13b8274c.b800732f-892d-483d-87be-fe89d93f2f02",
+        "https://store-images.s-microsoft.com/image/apps.40752.13759164993259851.2f42b5d8-829f-41c5-94c1-18ee13b8274c.fc16a333-b6c1-480e-b800-3803e3f440e5",
+        "https://store-images.s-microsoft.com/image/apps.45483.13759164993259851.2f42b5d8-829f-41c5-94c1-18ee13b8274c.b24bf1d5-d9ef-45a7-9c1f-dbd0ac42b5b3",
+        "https://store-images.s-microsoft.com/image/apps.5210.13759164993259851.2f42b5d8-829f-41c5-94c1-18ee13b8274c.f78a7618-8a13-46e5-927c-fddd3d567c29"
+      ],
+      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/a6952477-6399-40ee-bb28-1f3cb5a0c5bc-AVS.m3u8?packagedStreaming=true",
+      "videoCaption": "Villains Trailer",
+      "releaseDate": "2024-03-05",
+      "categories": [
+        "Acción y aventura",
+        "Otros"
+      ],
+      "tiers": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "platform": "both",
+      "price": 39.99,
+      "msrp": 39.99,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 4.9,
+      "ratingCount": 36,
+      "ageRating": 18,
+      "pegiRating": "PEGI 18",
+      "pegiDescription": "Apropiado a partir de 18 años",
+      "interactiveDescriptions": [
+        "Interacción de usuarios"
+      ],
+      "capabilities": [
+        "Cooperativo en línea  (2-4)",
+        "4K Ultra HD",
+        "HDR10",
+        "Cooperación multiplataforma de Xbox",
+        "Multijugador multgeneración de Xbox Live",
+        "60 fps +",
+        "Optimizado para Xbox Series X|S",
+        "Entrega inteligente",
+        "Logros de Xbox",
+        "Presencia de Xbox",
+        "Cosas guardadas en la nube de Xbox",
+        "Xbox Play Anywhere"
+      ],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 18362.0 or higher",
+          "recommended": "Windows 10 version 18362.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        }
+      ],
+      "maxInstallSize": 64951615488,
+      "hasAddOns": true,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/the-outlast-trials/9NR13RF1V2WV"
     },
     {
       "id": "9N072VV7MFK7",
@@ -52598,7 +52047,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.9,
-      "ratingCount": 14,
+      "ratingCount": 15,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -53119,13 +52568,13 @@
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.64537.14130689193256226.8d62f3e9-9ac5-4676-92a5-ea70272f517c.2d0b1811-f305-41e2-8cf2-970b5d66ccc3",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.9582.14130689193256226.8d62f3e9-9ac5-4676-92a5-ea70272f517c.79369f72-1e4c-4533-848c-e8b671e05f7a",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.20164.14130689193256226.63a2544c-8a2d-429d-806e-c25e4ef92921.1f4004c8-cedb-4e0f-b105-5aa91ee7b47c",
-        "https://store-images.s-microsoft.com/image/apps.53478.14130689193256226.63a2544c-8a2d-429d-806e-c25e4ef92921.8b6707a9-79d7-4225-a2c1-224de038f5fc",
-        "https://store-images.s-microsoft.com/image/apps.18720.14130689193256226.63a2544c-8a2d-429d-806e-c25e4ef92921.9a57f64c-b292-4a55-894e-7805a2542e1d",
-        "https://store-images.s-microsoft.com/image/apps.42760.14130689193256226.63a2544c-8a2d-429d-806e-c25e4ef92921.fc2528d7-7ea2-4572-b8ee-bc2db7da22cc"
+        "https://store-images.s-microsoft.com/image/apps.20348.14130689193256226.8d30d3b3-d490-489c-9555-67eabd0e0e1c.9dda5e81-5f20-4cd8-9dc7-ef45d171d051",
+        "https://store-images.s-microsoft.com/image/apps.36369.14130689193256226.8d30d3b3-d490-489c-9555-67eabd0e0e1c.5d8eaea7-e3ed-4991-ad09-c6cd78cb5e55",
+        "https://store-images.s-microsoft.com/image/apps.61940.14130689193256226.8d30d3b3-d490-489c-9555-67eabd0e0e1c.0f72ae2a-2e1a-478b-a241-e6a13c12ca6b",
+        "https://store-images.s-microsoft.com/image/apps.49908.14130689193256226.8d30d3b3-d490-489c-9555-67eabd0e0e1c.95a18a80-20cd-4eeb-9d33-3d2b5d577768"
       ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/d5f1f1e4-5548-41b2-bac9-b8ba442210ed-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Y11 Launch Trailer",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14130689193256226/f840e236-47d9-4e03-940d-3753d68ddac6/manifest.m3u8",
+      "videoCaption": "Launch Trailer",
       "releaseDate": "2025-06-10",
       "categories": [
         "Shooter"
@@ -53320,13 +52769,13 @@
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.64537.14130689193256226.8d62f3e9-9ac5-4676-92a5-ea70272f517c.2d0b1811-f305-41e2-8cf2-970b5d66ccc3",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.9582.14130689193256226.8d62f3e9-9ac5-4676-92a5-ea70272f517c.79369f72-1e4c-4533-848c-e8b671e05f7a",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.20164.13559165677453119.cce48911-9913-407f-8b78-c358a5e5c87e.1e20a7f5-06f2-449f-8aa5-96b8d1e134ec",
-        "https://store-images.s-microsoft.com/image/apps.53478.13559165677453119.cce48911-9913-407f-8b78-c358a5e5c87e.cddbfede-e26f-4892-ae77-6a0472620276",
-        "https://store-images.s-microsoft.com/image/apps.18720.13559165677453119.cce48911-9913-407f-8b78-c358a5e5c87e.48d9787e-3323-4980-85a0-57019a412f3b",
-        "https://store-images.s-microsoft.com/image/apps.42760.13559165677453119.cce48911-9913-407f-8b78-c358a5e5c87e.cf6f9862-c37b-4f8e-b56b-fb9de8f3ac9b"
+        "https://store-images.s-microsoft.com/image/apps.20348.13559165677453119.4b041048-a6f1-4a77-bc26-0beb2d84d69f.6b8edf24-8862-4b69-94af-afbbf2a4f247",
+        "https://store-images.s-microsoft.com/image/apps.36369.13559165677453119.4b041048-a6f1-4a77-bc26-0beb2d84d69f.38149f8b-9ce5-4ff4-817f-89e1f3dbefc4",
+        "https://store-images.s-microsoft.com/image/apps.61940.13559165677453119.4b041048-a6f1-4a77-bc26-0beb2d84d69f.76379979-5ae5-45ca-adf2-a068d50fccea",
+        "https://store-images.s-microsoft.com/image/apps.49908.13559165677453119.4b041048-a6f1-4a77-bc26-0beb2d84d69f.42217f71-a778-4cee-aab2-fc8251630dee"
       ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/fb072140-29b5-4642-877b-1b4d8b9a8260-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Y11 Launch Trailer",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13559165677453119/55dac0cc-f29b-4cb8-af92-8e1d2330b6e6/manifest.m3u8",
+      "videoCaption": "Launch Trailer",
       "releaseDate": "2025-12-01",
       "categories": [
         "Shooter"
@@ -53940,85 +53389,6 @@
       "maxInstallSize": 5443473408,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/totally-accurate-battle-simulator/9PC4RWP34M2D"
-    },
-    {
-      "id": "9NZG72SH3H4W",
-      "title": "Totally Reliable Delivery Service",
-      "description": "Abróchate el cinturón y arranca el camión de reparto, ¡es hora de entregar paquetes! Llama a tres amigos y trabajad como podáis en este mundo abierto interactivo. Nuestra filosofía: no te garantizamos que recibas el paquete, pero ¡prometemos intentarlo!\n\nINCLUYE:\n\nMultijugador en línea y local: Ve por tu cuenta para preservar la seguridad de tus entregas o únete a tus amigos y poned a prueba vuestra coordinación como equipo.\n\nCaos controlado: Combina las impredecibles físicas \"\"ragdoll\"\" con el plataformeo más desenfrenado. Corre, salta, sumérgete y agarra, pero ten cuidado: si chocas con algo, ¡te dejará inconsciente!\n\nUn mundo de distracciones: ¡Pasa de las entregas un rato y ponte a fisgonear! El mundo está lleno de juguetes, vehículos y máquinas que puedes usar para el ocio y el negocio.\n\nCurrantes con estilo: Personaliza a tus obreros y pisa a fondo; ¡empieza el reparto!",
-      "shortDescription": "Abróchate el cinturón y arranca el camión de reparto, ¡es hora de entregar paquetes! Llama a tres amigos y trabajad como podáis en este mundo abierto interactivo. Nuestra filosofía: no te garantizamos que recibas el paquete, pero ¡prometemos intentarlo!",
-      "developer": "We’re Five Games",
-      "publisher": "Infogrames, Atari",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.430.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.8b233a61-1f88-4fa2-9b47-4f02bebcd44c",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.56378.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.74cc5596-f1c5-4d33-8819-fc4fe7907982",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.65176.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.36ea9de0-39cf-4619-845a-13622d859916",
-        "https://store-images.s-microsoft.com/image/apps.52756.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.01c2ab0d-2d9a-47bf-8822-b2325fa60bb9",
-        "https://store-images.s-microsoft.com/image/apps.41930.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.652f4f41-0ad3-4cf0-a274-7f07682b4220",
-        "https://store-images.s-microsoft.com/image/apps.37172.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.ef908f12-68f2-4ebe-a30b-ad850a1f7403"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/b463c05e-837e-49f0-a476-e33f828a6056-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Totally Reliable Delivery Service trailer",
-      "releaseDate": "2020-04-01",
-      "categories": [
-        "Acción y aventura",
-        "Otros",
-        "Niños y familia",
-        "Simulación"
-      ],
-      "tiers": [
-        "essential",
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 14.99,
-      "msrp": 14.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 2.9,
-      "ratingCount": 49,
-      "ageRating": 3,
-      "pegiRating": "PEGI 3",
-      "pegiDescription": "Apropiado a partir de 3 años",
-      "interactiveDescriptions": [
-        "Incluye compras"
-      ],
-      "capabilities": [
-        "Cooperación local de Xbox (2-4)",
-        "Cooperativo en línea  (2-5)",
-        "Multijugador local de Xbox (2-4)",
-        "Multijugador en línea  (2-5)",
-        "Multijugador multiplataforma de Xbox",
-        "Un jugador",
-        "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox",
-        "Multijugador multgeneración de Xbox Live",
-        "Optimizado para Xbox Series X|S",
-        "Entrega inteligente",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        }
-      ],
-      "maxInstallSize": 5043159040,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/totally-reliable-delivery-service/9NZG72SH3H4W"
     },
     {
       "id": "9P7TLX79S7N7",
@@ -55634,7 +55004,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 50892525568,
+      "maxInstallSize": 51140382720,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/valorant/9N1NLJK9SKRN"
     },
@@ -58188,7 +57558,7 @@
       "hasDiscount": true,
       "discountPercent": 20,
       "rating": 4.8,
-      "ratingCount": 78,
+      "ratingCount": 79,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -59460,22 +58830,109 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/wolfenstein-ii-the-new-colossus/C4LLMHFQ1BXQ"
     },
     {
+      "id": "9MWBFDRGH1SW",
+      "title": "World of Tanks Blitz",
+      "description": "¡Únete a la legión de fans que forman la comunidad de este juego de blindados multijugador GRATUITO y disfruta de combates repletos de acción! ¡Explora la amplia gama de vehículos y mapas y los 11 modos disponibles para encontrar la combinación perfecta y tu tipo de batalla favorito!\n \nMEJORA TUS CARROS\nElige entre más de 600 vehículos, desde blindados de nivel I a máquinas sofisticadas de nivel X. ¡Mejora tus bestias de metal en el garaje y lleva tu experiencia de juego a otro nivel!\n \n¡TAMBIÉN HAY VEHÍCULOS DE PURA FANTASÍA!\nPrueba vehículos experimentales creados según los planos de ingenieros de renombre y disfruta de una historia alternativa a los hechos reales!\n\nUSA LAS VENTAJAS DE TUS CARROS EN BATALLA \nCada carro ofrece mecánicas de juego únicas en batalla. Los distintos cascos y torretas pueden desviar hasta los proyectiles más poderosos.\n \nGANA RECOMPENSAS\n¡Disfruta de eventos inspirados en monstruos emblemáticos, dinosaurios antiguos, animaciones llamativas, músicos increíbles y los universos de otros juegos! ¡Completa misiones especiales, recibe recompensas increíbles y mejora tus vehículos favoritos!\n \nLUCHA EN MÁS DE 30 ARENAS\n¡Los juegos de disparos siempre prometen diversión, y las batallas de blindados no son ninguna excepción! Rocía el blindaje enemigo con metal fundido en múltiples mapas. Recorre un desierto de arenas candentes, ponte a cubierto tras ruinas antiguas en el Mediterráneo o adéntrate en una base secreta, oscura y olvidada. ¡Y eso es solo el principio! Participa en refriegas de blindados en la Luna con poca gravedad o adopta un enfoque más siniestro y sorprende a tus enemigos con habilidades místicas, entre ellas, la capacidad de revivir a los muertos.\n\nJUEGA EN UN EQUIPO Y GANA TORNEOS\n¡Siempre jugarás en compañía! Únete a un clan y libra batallas multijugador con amigos. ¡Forma tu propio pelotón, lánzate a la batalla en equipo y compite por la gloria, los puestos más altos y los premios! WoT Blitz es un juego multiplataforma, por lo que puedes jugarlo en varios dispositivos.\n \nMANEJA VEHÍCULOS HISTÓRICOS\nPilota y mejora carros y cazacarros con precisión histórica de Alemania, Francia, Japón, Reino Unido, China, la URSS, EE. UU. y otras naciones. \n \nGFX OPTIMIZADO PARA CUALQUIER DISPOSITIVO\nEste juego de disparos JcJ se optimiza automáticamente para tu dispositivo. Pásalo en grande a los mandos de distintos modelos de carros, observa el estallido de espectacular de las torretas enemigas y recorre la arena de batalla con una explosión de fondo. Ve a ajustes para encontrar el equilibrio ideal entre unos gráficos fantásticos y una tasa alta de FPS.\n \nWorld of Tanks Blitz es un universo de blindados en constante evolución. ¡Prueba el juego ya! Puedes disfrutar de la acción en varios dispositivos, y el juego es apto para adultos y menores de más de 12 años. Más información en https://wotblitz.com/\n2026 Wargaming.net",
+      "shortDescription": "Líate a cañonazos en este título de disparos de carros 7 contra 7 en línea gratuito. Controla cientos de carros, desde clásicos de museo hasta modelos especiales, en batallas caóticas de 5 a 7 minutos. ¡Juega en solitario o con alguien más y disfruta de la acción incluso en dispositivos modestos!",
+      "developer": "Wargaming Group Limited",
+      "publisher": "Wargaming Group Limited",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.50769.13842422706067856.a2e4ff58-0c94-4089-9a21-85a92ec1ce34.b6b7fed1-8cc0-44be-9521-f8c163917684",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.56483.13842422706067856.e04b465c-87df-4ad2-bd48-ab36bf6c938e.ede74947-6e1a-450a-b708-61019cace4c4",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.22601.13842422706067856.a2e4ff58-0c94-4089-9a21-85a92ec1ce34.ce603082-a744-4239-a0e3-f4fed8b28f6d",
+        "https://store-images.s-microsoft.com/image/apps.32297.13842422706067856.a2e4ff58-0c94-4089-9a21-85a92ec1ce34.978fcfdb-74bb-4f7e-b72f-cd1c657e98cd",
+        "https://store-images.s-microsoft.com/image/apps.28245.13842422706067856.a2e4ff58-0c94-4089-9a21-85a92ec1ce34.9a41af9a-e500-4e84-93c0-1ad0dd1ec127",
+        "https://store-images.s-microsoft.com/image/apps.18342.13842422706067856.a2e4ff58-0c94-4089-9a21-85a92ec1ce34.a4f65df5-acfa-4e91-9ded-c41b3ba3ca11"
+      ],
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13842422706067856/8f0c7513-be42-47f1-940b-b30d214b7691/manifest.m3u8",
+      "videoCaption": "Lánzate a la batalla!",
+      "releaseDate": "2026-08-06",
+      "categories": [
+        "Estrategia",
+        "Shooter",
+        "Campo de batalla en línea para varios jugadores"
+      ],
+      "tiers": [
+        "essential",
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "platform": "pc",
+      "price": 0,
+      "msrp": 0,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 4.4,
+      "ratingCount": 7,
+      "ageRating": 16,
+      "pegiRating": "PEGI 16",
+      "pegiDescription": "Apropiado a partir de 16 años",
+      "interactiveDescriptions": [
+        "Interacción de usuarios",
+        "Compras en del juego (incluye artículos aleatorios)"
+      ],
+      "capabilities": [
+        "Cooperativo en línea  (2-2)",
+        "Multijugador multiplataforma de Xbox",
+        "Cooperación multiplataforma de Xbox",
+        "Mouse y teclado de la consola",
+        "Logros de Xbox"
+      ],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 18362.0 or higher",
+          "recommended": "Windows 10 version 18362.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        },
+        {
+          "title": "Teclado",
+          "minimum": "Teclado integrado",
+          "recommended": ""
+        },
+        {
+          "title": "Mouse",
+          "minimum": "Mouse integrado",
+          "recommended": ""
+        },
+        {
+          "title": "DirectX",
+          "minimum": "Versión 11",
+          "recommended": "Versión 11"
+        },
+        {
+          "title": "Memoria",
+          "minimum": "2 GB",
+          "recommended": "4 GB"
+        }
+      ],
+      "maxInstallSize": 22639824896,
+      "hasAddOns": true,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/world-of-tanks-blitz/9MWBFDRGH1SW"
+    },
+    {
       "id": "C57L9GR0HHB7",
       "title": "World of Tanks Modern Armor",
-      "description": "TEMPORAL: ASILO DE ACERO\nAdéntrate en la nueva temporada de World of Tanks Modern Armor, Asilo de acero, y enfréntate a la locura del campo de batalla. Descubre nuevos carros premium aterradores, un comandante 3D temible, desafíos especiales de Halloween, ofertas de Black Friday y una serie de eventos temporales que pondrán a prueba tu valor.\n\nEL CAMPO DE BATALLA TE RECLAMA \nWorld of Tanks Modern Armor te pone al mando de más de 1000 carros modernos y legendarios. Desafíate a ti mismo en estratégicas batallas por equipos de 15 contra 15. Selecciona las batallas de la Guerra Fría si buscas acción trepidante y moderna o elige las batallas de la Segunda Guerra Mundial si prefieres combates tácticos y pausados. Explora mapas detallados inspirados en escenarios de guerra auténticos.  \n\nCONOCE LAS MÁQUINAS MÁS TEMIBLES DE LA HISTORIA \nRevive la historia al mando de carros emblemáticos de la Segunda Guerra Mundial como el Sherman y bestias modernas como el M1 Abrams. Colecciona y mejora tus carros blindados, personalízalos con camuflajes y desbloquea vehículos más poderosos. Elige entre un amplio abanico de comandantes 3D que te guíen en el campo de batalla. \n\nENFRÉNTATE A JUGADORES DE TODO EL MUNDO \nJuega gratis y disfruta de actualizaciones de contenido semanales repletas de desafíos, recompensas, colaboraciones especiales y temporadas nuevas. Elige tu modo preferido: JcJ o JcE. Forma equipo con tus amigos, y uníos a World of Tanks Modern Armor para poner a prueba vuestras habilidades. \n\nTus carros te están esperando. ¡Nos vemos en el campo de batalla! \n\n¿Quieres más información? Pásate por WoTModernArmor.com.",
+      "description": "TIEMPO LIMITADO: FESTIVAL INVERNAL 2026\nVuelve el Festival invernal, lo que significa que se vienen montones de actividades y contenido navideños. Da igual si quieres lanzarte a tu batalla favorita de Carro de juguete y pelear bajo el árbol, ayudar a Mamá Noel o conseguir recompensas especiales de Steve Buscemi, ¡el Festival invernal tiene algo para ti!\n\nEL CAMPO DE BATALLA TE RECLAMA \nWorld of Tanks Modern Armor te pone al mando de más de 1000 carros modernos y legendarios. Desafíate a ti mismo en estratégicas batallas por equipos de 15 contra 15. Selecciona las batallas de la Guerra Fría si buscas acción trepidante y moderna o elige las batallas de la Segunda Guerra Mundial si prefieres combates tácticos y pausados. Explora mapas detallados inspirados en escenarios de guerra auténticos.  \n\nCONOCE LAS MÁQUINAS MÁS TEMIBLES DE LA HISTORIA \nRevive la historia al mando de carros emblemáticos de la Segunda Guerra Mundial como el Sherman y bestias modernas como el M1 Abrams. Colecciona y mejora tus carros blindados, personalízalos con camuflajes y desbloquea vehículos más poderosos. Elige entre un amplio abanico de comandantes 3D que te guíen en el campo de batalla. \n\nENFRÉNTATE A JUGADORES DE TODO EL MUNDO \nJuega gratis y disfruta de actualizaciones de contenido semanales repletas de desafíos, recompensas, colaboraciones especiales y temporadas nuevas. Elige tu modo preferido: JcJ o JcE. Forma equipo con tus amigos, y uníos a World of Tanks Modern Armor para poner a prueba vuestras habilidades. \n\nTus carros te están esperando. ¡Nos vemos en el campo de batalla! \n\n¿Quieres más información? Pásate por WoTModernArmor.com.",
       "shortDescription": "World of Tanks Modern Armor te pone al mando de más de 1000 carros modernos y legendarios. Desafíate a ti mismo en estratégicas batallas por equipos de 15 contra 15. Selecciona las batallas de la Guerra Fría si buscas acción trepidante y moderna o elige las batallas de la Segunda Guerra Mundial si prefieres combates tácticos y pausados.  ",
       "developer": "Wargaming.net",
       "publisher": "Wargaming.net",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.56441.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.e30bf06c-1657-4b9c-8c20-f83420c09d4e",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.8100.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.ae7b70f6-96c5-4f6d-9047-dda63a791596",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.19735.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.9a8ceeb2-ca49-478e-9a71-7328f22933a5",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.35509.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.04aa0aba-98b8-4c97-93ee-0161981105ad",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.42735.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.f099eb6f-00a3-4979-9a30-394543363f29",
-        "https://store-images.s-microsoft.com/image/apps.16357.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.9d45f905-f97e-4506-80f8-bad52193b7cd",
-        "https://store-images.s-microsoft.com/image/apps.12999.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.4ba9ed85-15dc-49e3-978e-8a9a5d1dd806",
-        "https://store-images.s-microsoft.com/image/apps.4744.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.53ea5d8b-6f93-46b2-8d56-92ab97f0ef5b"
+        "https://store-images.s-microsoft.com/image/apps.33087.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.a8379058-41ea-4168-9b30-e3d48b53b01a",
+        "https://store-images.s-microsoft.com/image/apps.21506.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.2b658db2-1f38-490b-8661-27bf421148d9",
+        "https://store-images.s-microsoft.com/image/apps.46045.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.ccc897eb-7c4d-45c2-b742-e4e9177dc531",
+        "https://store-images.s-microsoft.com/image/apps.32987.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.6a5f2675-86a3-484b-9480-3fc2ffe55046"
       ],
-      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/67082279703731056/32805793-5251-4c87-9ebd-539b7e2fe043/manifest.m3u8",
-      "videoCaption": "Steel Asylum",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/67082279703731056/adaac5b5-1181-45bd-b8a7-d6aaa1ef0f5c/manifest.m3u8",
+      "videoCaption": "WINTER FEST 2026",
       "releaseDate": "2015-07-28",
       "categories": [
         "Acción y aventura",
@@ -59534,13 +58991,13 @@
       "shortDescription": "World of Tanks: HEAT es un juego de disparos JcJ gratis con habilidades y combates explosivos en equipo. Maneja blindados personalizables, usa habilidades de agentes en batallas en línea que combinan táctica e intensidad al más puro estilo FPS.",
       "developer": "Wargaming.net",
       "publisher": "Wargaming.net",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.28387.13914660851585642.a21c2c87-a21a-4263-9436-669b54cfa894.7bd00d59-6fb9-4b0a-b3d2-eed534f2e0c1",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.15966.13914660851585642.410fbb84-b7a6-486d-bf6f-12ec7c6616cd.47365447-ef67-40f6-af23-87c39ff9031b",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.1633.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.345778d3-efb1-4381-bed7-e88d3ce0df31",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.20587.13914660851585642.898954d6-4ab6-4225-84bd-f41a1b0995dd.14f3ddd2-5d18-49e8-8bdc-ed01b1c7c4b9",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.48804.13914660851585642.fe38acd5-d659-41ed-9bbf-feab6fa3d9c7.1eab5927-aba9-4471-9b42-9c5b00a613e2",
         "https://store-images.s-microsoft.com/image/apps.8169.13914660851585642.fe38acd5-d659-41ed-9bbf-feab6fa3d9c7.094c5a9e-c0f8-44c5-9c94-0203d597e2e1",
         "https://store-images.s-microsoft.com/image/apps.56806.13914660851585642.fe38acd5-d659-41ed-9bbf-feab6fa3d9c7.0555699c-09a6-409b-95f9-8d4dd2154e3c",
-        "https://store-images.s-microsoft.com/image/apps.677.13914660851585642.fe38acd5-d659-41ed-9bbf-feab6fa3d9c7.56ba9ef5-740e-4053-9b04-7d87db3c1258"
+        "https://store-images.s-microsoft.com/image/apps.23256.13914660851585642.f8c5ba4d-158e-487c-852f-a22c6ed534bc.66f4e020-870a-44e0-be9c-b795f01b3341",
+        "https://store-images.s-microsoft.com/image/apps.61792.13914660851585642.f8c5ba4d-158e-487c-852f-a22c6ed534bc.3bccf327-3d93-498a-9daf-8b4c15add28c"
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/cbf0cf54-e4ab-4a43-8713-0ede40c564e2-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "HEAT IS LIVE!",
@@ -59646,8 +59103,8 @@
     {
       "id": "9NK9K07FDPJV",
       "title": "World of Warships",
-      "description": "¡Construye tu flota y domina los mares! \n\nCaracterísticas principales:\n• Más de 800 barcos históricos recreados con un nivel de detalle y realismo impresionante.\n• Cinco tipos de barcos diferentes: submarinos, destructores, cruceros, acorazados y portaaviones, cada uno con desafíos de jugabilidad únicos.\n• Árbol tecnológico con 13 naciones distintas y decenas de ramas para explorar.\n• Batallas navales multijugador épicas entre flotas enormes en multitud de mapas inmensos.\n• Opciones de personalización avanzadas que abarcan desde las habilidades de comandantes y los módulos de barcos hasta los camuflajes y los efectos de destrucción de enemigos.\n• Actualizaciones constantes y nuevos contenidos, incluyendo barcos, banderas conmemorativas, modos de juego especiales y misiones de combate para ganar recompensas valiosas en el juego.\n• Descarga gratuita y un sistema de progreso en el que puedes avanzar tan solo con jugar y acumular experiencia.\n\nSitio web: https://worldofwarships.com/\nYouTube: https://www.youtube.com/@WorldofWarshipsOfficialChannel\nFacebook: https://www.facebook.com/WorldOfWarships/\nInstagram: https://www.instagram.com/worldofwarships/\nX: https://x.com/WorldofWarships",
-      "shortDescription": "",
+      "description": "Ponte al mando de buques de guerra legendarios y guíalos en batallas navales a gran escala. World of Warships es un videojuego naval multijugador en línea gratuito.\n\nCOGE EL TIMÓN DE LA HISTORIA\nHay más de 800 navíos históricos de 13 naciones recreados con detalles fieles a la realidad, desde los primeros acorazados hasta gigantes de posguerra.\n\nELIGE TU ROL\nCaza con el sigilo de un destructor o un submarino, brinda apoyo a tu equipo con la versatilidad de un crucero, fija la línea a bordo de un acorazado o golpea desde los cielos con un portaaviones. Cada tipo de barco tiene un estilo de juego totalmente distinto.\n\nLUCHA A TU MANERA\nZambúllete en Batallas aleatorias, aprende los fundamentos en el modo Cooperativo contra la IA, escala posiciones en Batallas de clasificación o pelea con tu clan en Batallas de clanes y otros modos especiales rotatorios.\n\nNAVEGA CON AMIGOS\nForma equipo en divisiones, únete a un clan y coordina tu estrategia en un montón de mapas.\n\nPERSONALIZA TU BARCO\nPersonaliza cada barco con habilidades de comandante, módulos, camuflajes, banderas y efectos de destrucción.\n\nSIEMPRE HAY ALGO NUEVO\nLas constantes actualizaciones traen nuevos barcos, eventos, modos de juego, colaboraciones y misiones de combate con recompensas valiosas.",
+      "shortDescription": "World of Warships es un título de acción naval gratuito en el que te controlarás más de 800 buques de guerra históricos en batallas estratégicas por equipos. Elige tu tipo de barco, domina sus puntos fuertes y supera a tus rivales. ¡Monta una flota y controla los mares! ",
       "developer": "Wargaming Group Limited",
       "publisher": "Wargaming Group Limited",
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.24728.13660342589962425.83c35c19-74e3-4695-9f5e-d36d0fcd1705.d32f03d7-3c2e-4a7c-9399-971eb467f09f",
@@ -59662,9 +59119,9 @@
       "videoCaption": "¡Construye tu flota y domina los mares! \n",
       "releaseDate": "2017-11-03",
       "categories": [
-        "Campo de batalla en línea para varios jugadores",
         "Shooter",
-        "Simulación"
+        "Simulación",
+        "Estrategia"
       ],
       "tiers": [
         "essential",
@@ -59740,7 +59197,7 @@
           "recommended": "4 GB"
         }
       ],
-      "maxInstallSize": 93077651456,
+      "maxInstallSize": 95298256896,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/world-of-warships/9NK9K07FDPJV"
     },
@@ -60325,16 +59782,16 @@
       "shortDescription": "Emprende una aventura este universo postapocalíptico, explora las peligrosas Cavidades y descubre los secretos detrás del último bastión de la civilización.",
       "developer": "Shanghai JiaoZhai Technology Co.,Ltd.",
       "publisher": "COGNOSPHERE PTE. LTD.",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.62467.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.14b194b5-8632-4c40-bcf7-7082df3db95d",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.2092.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.78fe22d3-9d41-497f-b248-ae00b62ffbc2",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.23769.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.fb2839db-7448-4e09-9b0a-e71a2b055607",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.19766.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.774d9146-4bfc-4371-a274-c6f1ec9a58d7",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.51963.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.efdcccd5-67b3-4566-b28d-8c7ec76614a1",
-        "https://store-images.s-microsoft.com/image/apps.1981.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.6551b96f-b710-47e3-b9a5-0806ac6fd124",
-        "https://store-images.s-microsoft.com/image/apps.21016.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.00813cc0-1078-4920-a49d-38da0ccb2352",
-        "https://store-images.s-microsoft.com/image/apps.27990.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.e423da30-bf90-4a57-a904-c29bd7fe42fb"
+        "https://store-images.s-microsoft.com/image/apps.18634.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.e860f781-d0de-45d5-a2ea-92311dadcef0",
+        "https://store-images.s-microsoft.com/image/apps.41583.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.dd7dcf66-112d-4fda-bbbb-d71637a2c757",
+        "https://store-images.s-microsoft.com/image/apps.25846.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.c6e171b8-9764-4784-8c41-715dc3fcdaa7",
+        "https://store-images.s-microsoft.com/image/apps.16071.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.03b9a152-debb-4a71-9597-f41de275886b"
       ],
-      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13974579424110118/d7f512cb-28e9-455f-b9fe-a428ae443628/manifest.m3u8",
-      "videoCaption": "Viaje de regreso a los cielos",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13974579424110118/9d3e59b5-27a8-45bc-89f7-640f98b46456/manifest.m3u8",
+      "videoCaption": "¡La Dama del Albor ya está aquí oficialmente!",
       "releaseDate": "2025-06-05",
       "categories": [
         "Acción y aventura"
