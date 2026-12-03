@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:05:40.356Z",
+  "updatedAt": "2026-12-03T09:32:28.082Z",
   "market": "ES",
   "language": "es-ES",
   "totalGames": 806,
@@ -1120,7 +1120,7 @@
           "recommended": "4 GB"
         }
       ],
-      "maxInstallSize": 38363406336,
+      "maxInstallSize": 38363209728,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/age-of-mythology-retold/9NPKGVXPFRSX"
     },
@@ -2653,7 +2653,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21199,
+      "ratingCount": 21200,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -5385,7 +5385,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 55956312064,
+      "maxInstallSize": 55956377600,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/battlefield-2042-para-xbox-one/9PD5BFNZ4V7K"
     },
@@ -5446,7 +5446,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 118416433152,
+      "maxInstallSize": 118416506880,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/battlefield-2042-para-xbox-series-x-s/9P0T51BDDWVT"
     },
@@ -5841,7 +5841,7 @@
       "hasDiscount": true,
       "discountPercent": 25,
       "rating": 4.1,
-      "ratingCount": 146,
+      "ratingCount": 147,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -12203,11 +12203,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 49.99,
+      "price": 4.99,
       "msrp": 49.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 90,
       "rating": 4.3,
       "ratingCount": 251,
       "ageRating": 18,
@@ -13173,11 +13173,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 29.99,
+      "price": 16.49,
       "msrp": 29.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 45,
       "rating": 2.2,
       "ratingCount": 14,
       "ageRating": 3,
@@ -13596,7 +13596,7 @@
       "hasDiscount": true,
       "discountPercent": 40,
       "rating": 3.5,
-      "ratingCount": 284,
+      "ratingCount": 285,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -15488,7 +15488,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 119119679488,
+      "maxInstallSize": 119120384000,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/doom-the-dark-ages/9PH9X0760B0T"
     },
@@ -15875,9 +15875,9 @@
       "heroImage": "https://store-images.s-microsoft.com/image/apps.45206.14221973547534254.b1c68e4d-b4a8-426c-905c-9bdbb5f6b934.2de9dfe6-61c6-4173-aa49-55eb849803ad",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.4760.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.7960bb1d-7dbf-4f4c-a195-f9a2b5015e74",
-        "https://store-images.s-microsoft.com/image/apps.5221.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.ccbadb30-f4a6-4fb4-9076-d0afa54af41d",
-        "https://store-images.s-microsoft.com/image/apps.59490.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.ada16457-6dcc-4efe-848e-ea42e132a8e9",
-        "https://store-images.s-microsoft.com/image/apps.30859.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.02a1fd44-39a1-4d8e-9c8c-141ea85f32a2"
+        "https://store-images.s-microsoft.com/image/apps.61577.14221973547534254.7a7b46a0-3e57-4b75-8aa1-6ffcb8b12afe.7a6f16ae-52ab-446f-8830-0052da0fcb72",
+        "https://store-images.s-microsoft.com/image/apps.35141.14221973547534254.7a7b46a0-3e57-4b75-8aa1-6ffcb8b12afe.ecf65f1c-9fea-4a4b-8fd1-48b2c98616b2",
+        "https://store-images.s-microsoft.com/image/apps.38418.14221973547534254.7a7b46a0-3e57-4b75-8aa1-6ffcb8b12afe.93f11738-a253-40d2-86a8-a4995aa827cd"
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/2c7bf95a-37b7-4d7d-944d-cb41f19c2fa8-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "Story Cinematic (The Vision of Paul Atreides)",
@@ -20652,7 +20652,7 @@
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/3cbbe0d3-8301-48f0-b08c-4e880fffe67f-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "Announce Trailer",
-      "releaseDate": "2026-01-22",
+      "releaseDate": "2026-01-21",
       "categories": [
         "Juegos de rol",
         "Acción y aventura"
@@ -21147,8 +21147,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 1.8,
-      "ratingCount": 4,
+      "rating": 2.4,
+      "ratingCount": 5,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -21614,7 +21614,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4638,
+      "ratingCount": 4641,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -21681,7 +21681,7 @@
       "hasDiscount": true,
       "discountPercent": 60,
       "rating": 3.6,
-      "ratingCount": 2596,
+      "ratingCount": 2597,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -22022,7 +22022,7 @@
           "recommended": "6 GB"
         }
       ],
-      "maxInstallSize": 90548150272,
+      "maxInstallSize": 91041792000,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/fragpunk/9MW715J1P29D"
     },
@@ -22733,7 +22733,7 @@
       "hasDiscount": true,
       "discountPercent": 30,
       "rating": 4.4,
-      "ratingCount": 519,
+      "ratingCount": 522,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -23171,7 +23171,7 @@
       "hasDiscount": true,
       "discountPercent": 75,
       "rating": 4.7,
-      "ratingCount": 2910,
+      "ratingCount": 2911,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -25239,7 +25239,7 @@
       "hasDiscount": true,
       "discountPercent": 40,
       "rating": 3.8,
-      "ratingCount": 204,
+      "ratingCount": 205,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -25499,7 +25499,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 139,
+      "ratingCount": 138,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -25647,8 +25647,8 @@
       "currency": "EUR",
       "hasDiscount": true,
       "discountPercent": 15,
-      "rating": 4.3,
-      "ratingCount": 3,
+      "rating": 3.8,
+      "ratingCount": 5,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -27109,8 +27109,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2.4,
-      "ratingCount": 17,
+      "rating": 2.5,
+      "ratingCount": 18,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -29331,11 +29331,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 29.99,
+      "price": 4.49,
       "msrp": 29.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 85,
       "rating": 3.5,
       "ratingCount": 71,
       "ageRating": 18,
@@ -32249,7 +32249,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 11367,
+      "ratingCount": 11368,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32311,7 +32311,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52117,
+      "ratingCount": 52119,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32830,7 +32830,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 16077,
+      "ratingCount": 16078,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33025,7 +33025,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 61797,
+      "ratingCount": 61798,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33403,7 +33403,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 44895805440,
+      "maxInstallSize": 44897107968,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/mistfall-hunter/9P8X6TVW9ZW8"
     },
@@ -34456,7 +34456,8 @@
         "Dolby Atmos",
         "Optimizado para Xbox Series X|S",
         "Entrega inteligente",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -34475,7 +34476,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 111367024640,
+      "maxInstallSize": 111955910656,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/naraka-bladepoint/9P8SQQJ5T94B"
     },
@@ -35295,11 +35296,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 89.99,
+      "price": 13.49,
       "msrp": 89.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 85,
       "rating": 4.5,
       "ratingCount": 65,
       "ageRating": 12,
@@ -35391,11 +35392,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 49.99,
+      "price": 9.99,
       "msrp": 49.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 80,
       "rating": 4.1,
       "ratingCount": 130,
       "ageRating": 12,
@@ -36016,7 +36017,7 @@
       "hasDiscount": true,
       "discountPercent": 80,
       "rating": 4.6,
-      "ratingCount": 90,
+      "ratingCount": 91,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -36931,7 +36932,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 140427194368,
+      "maxInstallSize": 148950032384,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/overwatch/C1C4DZJPBC2V"
     },
@@ -38264,13 +38265,13 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 19.99,
+      "price": 12.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 35,
       "rating": 4.7,
-      "ratingCount": 37,
+      "ratingCount": 38,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -41503,7 +41504,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.3,
-      "ratingCount": 56,
+      "ratingCount": 57,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -41721,7 +41722,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 31287250944,
+      "maxInstallSize": 30959415296,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/riders-republic/9P1RPXHWZ1C7"
     },
@@ -41974,7 +41975,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 41413562368,
+      "maxInstallSize": 41370460160,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/roadcraft/9N4J937WLFPZ"
     },
@@ -44387,7 +44388,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 32288575488,
+      "maxInstallSize": 32288800768,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/smite-2/9NV8W1KJSQLL"
     },
@@ -46034,7 +46035,7 @@
       "hasDiscount": true,
       "discountPercent": 50,
       "rating": 3.8,
-      "ratingCount": 1850,
+      "ratingCount": 1851,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -47906,7 +47907,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 3955933184,
+      "maxInstallSize": 3989291008,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/tears-of-metal-versi-n-preliminar-del-juego/9PN8M16GG8M4"
     },
@@ -48250,8 +48251,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2.7,
-      "ratingCount": 33,
+      "rating": 2.8,
+      "ratingCount": 34,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -48279,7 +48280,7 @@
         },
         {
           "title": "Gráficos",
-          "minimum": "NVIDIA® GeForce�� GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
+          "minimum": "NVIDIA® GeForce® GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
           "recommended": "NVIDIA® GeForce® RTX 2080 / AMD Radeon™ RX 6800XT"
         },
         {
@@ -50731,7 +50732,7 @@
       "hasDiscount": true,
       "discountPercent": 60,
       "rating": 3.3,
-      "ratingCount": 162,
+      "ratingCount": 163,
       "ageRating": 18,
       "pegiRating": "PEGI 18 PROVISIONAL",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -51922,7 +51923,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 125243346944,
+      "maxInstallSize": 131615322112,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/thehunter-call-of-the-wild/BXBJQ1932138"
     },
@@ -52010,7 +52011,7 @@
           "recommended": "4 GB"
         }
       ],
-      "maxInstallSize": 126295097344,
+      "maxInstallSize": 132827783168,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/thehunter-call-of-the-wild/9NQV7C0G1040"
     },
@@ -52072,7 +52073,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 1865416704,
+      "maxInstallSize": 1865560064,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/thronefall/9NWWL1CBWFCG"
     },
@@ -55997,7 +55998,7 @@
           "recommended": "Mouse integrado"
         }
       ],
-      "maxInstallSize": 81416671232,
+      "maxInstallSize": 81437655040,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/war-thunder/BX1DTCBD1HXJ"
     },
@@ -56594,7 +56595,7 @@
           "recommended": ""
         }
       ],
-      "maxInstallSize": 1646813184,
+      "maxInstallSize": 1646817280,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-survivors/9MZZWGTF7V65"
     },
@@ -57702,7 +57703,7 @@
         "premium",
         "ultimate"
       ],
-      "platform": "console",
+      "platform": "both",
       "price": 0,
       "msrp": 0,
       "currency": "EUR",
@@ -58991,7 +58992,7 @@
       "shortDescription": "World of Tanks: HEAT es un juego de disparos JcJ gratis con habilidades y combates explosivos en equipo. Maneja blindados personalizables, usa habilidades de agentes en batallas en línea que combinan táctica e intensidad al más puro estilo FPS.",
       "developer": "Wargaming.net",
       "publisher": "Wargaming.net",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.1633.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.345778d3-efb1-4381-bed7-e88d3ce0df31",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.24293.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.32dbf72a-3ea2-414e-a89e-4025a2257295",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.20587.13914660851585642.898954d6-4ab6-4225-84bd-f41a1b0995dd.14f3ddd2-5d18-49e8-8bdc-ed01b1c7c4b9",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.8169.13914660851585642.fe38acd5-d659-41ed-9bbf-feab6fa3d9c7.094c5a9e-c0f8-44c5-9c94-0203d597e2e1",
@@ -59096,7 +59097,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 29131890688,
+      "maxInstallSize": 31310012416,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/world-of-tanks-heat/9N11JM7F5CXK"
     },
@@ -59107,8 +59108,8 @@
       "shortDescription": "World of Warships es un título de acción naval gratuito en el que te controlarás más de 800 buques de guerra históricos en batallas estratégicas por equipos. Elige tu tipo de barco, domina sus puntos fuertes y supera a tus rivales. ¡Monta una flota y controla los mares! ",
       "developer": "Wargaming Group Limited",
       "publisher": "Wargaming Group Limited",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.24728.13660342589962425.83c35c19-74e3-4695-9f5e-d36d0fcd1705.d32f03d7-3c2e-4a7c-9399-971eb467f09f",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.60668.13660342589962425.83c35c19-74e3-4695-9f5e-d36d0fcd1705.4af43d3b-ab05-4fce-88e9-c1e3a4774885",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.57774.13660342589962425.ce7012f1-fb7f-4d27-9e07-5d6fa6db6330.6b684dc4-027f-4466-9134-d4fde6a945fb",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.63581.13660342589962425.ce7012f1-fb7f-4d27-9e07-5d6fa6db6330.0ebe5d70-2fe0-4379-9fdf-9dd51ed64b4e",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.26265.13660342589962425.48781718-86cb-430e-93ad-8f104aed3fe9.ac21ea90-6435-452f-a6d7-271d494b5d7f",
         "https://store-images.s-microsoft.com/image/apps.3527.13660342589962425.16748a40-bd17-4436-9d80-541d3ed6a776.edd10f1f-ef71-4d16-aa20-f47c49de0a7c",
