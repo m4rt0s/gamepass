@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-04T16:30:43.150Z",
+  "updatedAt": "2026-12-05T16:41:16.741Z",
   "market": "ES",
   "language": "es-ES",
-  "totalGames": 810,
+  "totalGames": 809,
   "counts": {
     "essential": 133,
-    "premium": 561,
-    "pc": 471,
-    "ultimate": 713,
-    "total": 810
+    "premium": 560,
+    "pc": 470,
+    "ultimate": 712,
+    "total": 809
   },
   "categories": [
     "Acción y aventura",
@@ -344,8 +344,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 0,
-      "ratingCount": 0,
+      "rating": 1,
+      "ratingCount": 3,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -494,7 +494,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 55,
+      "ratingCount": 56,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -2092,7 +2092,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.5,
-      "ratingCount": 257,
+      "ratingCount": 258,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -5094,70 +5094,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/baldur-s-gate-and-baldur-s-gate-ii-enhanced-editions/9NCNBWZSHZR5"
     },
     {
-      "id": "9MWXF3SRD7QN",
-      "title": "BALL x PIT",
-      "description": "BALL x PIT es un trepidante roguelite de fantasía en el que tus héroes deberán encontrar las bolas para sumergirse en un foso de monstruos aparentemente sin fondo. Crea munición arcana y recursos para encontrar tesoros y recluta a héroes adicionales que te ayuden en tu peligrosa búsqueda.\n\nBolabilonia ha caído. Tras la aniquilación de la gran ciudad a causa de un fenómeno meteórico totalmente inesperado, lo único que queda es un siniestro y gigantesco foso. A la tumba de esta urbe acude toda clase de cazadores de tesoros en busca de fortunas, sondeando las profundidades en busca de las riquezas desperdigadas de Bolabilonia. Pero son pocos los que regresan.\n\nEl foso acoge a ejércitos de criaturas despiadadas, empeñadas en acabar con tu misión antes incluso de que comience. Ármate de un arsenal cada vez mayor de proyectiles mágicos y ábrete paso a través de múltiples niveles con obstáculos cada vez más desafiantes, con el fin de hacerte con los premios definitivos y reconstruir Nueva Bolabilonia.\n\nFusiona tus bolas\nEl sistema de fusión de bolas incita a que experimentes con más de 60 bolas aleatorias que podrás equipar y combinar a lo largo de tu aventura. Descubre combinaciones superpotentes y sinergias inesperadas entre cientos de resultados posibles.\n\nConstruye Nueva Bolabilonia\n¡Expande Nueva Bolabilonia con más de 70 edificios únicos que mejoran la jugabilidad y desbloquean otros potenciadores, nuevos personajes y mucho más! Conforme crezca tu comunidad, asigna tareas automatizadas a los héroes que se queden en la superficie para que sigan obteniendo recursos mientras tú te adentras en el pozo.\n\nDescubre nuevos confines\nEnfréntate a legiones de enemigos de lo más variopintas dentro del foso. Lucha en desiertos áridos, cavernas heladas, bosques salvajes y mucho más. Cada región presenta sus propios peligros, además de oleadas de enemigos cada vez más desafiantes y poderosos jefes que ocupan toda la pantalla.\n\nRecluta a otros cazadores\nA medida que explores el foso, encontrarás a otros cazadores de tesoros ávidos de aportar sus habilidades a tu expedición. Cada personaje tiene mecánicas únicas y mejorables que cambiarán por completo la jugabilidad. ¡La experimentación y la adaptación son cruciales para el triunfo de Nueva Bolabilonia!",
-      "shortDescription": "BALL x PIT es un roguelite de supervivencia en el que hay que romper ladrillos, fusionar bolas y construir bases. Vence a enemigos con bolas que rebotan y peina el foso para ampliar tu hogar, generar recursos y reclutar a héroes.",
-      "developer": "Kenny Sun",
-      "publisher": "Devolver Digital",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.41615.13835016463632115.a5cef575-d953-487b-9311-f25cca59bc7c.3fc8dbfb-f70e-4591-a04a-f75028587427",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.56018.13835016463632115.e71b68fd-01a3-4f56-bac2-9c7e69d8f4f9.a72aaf1f-9cf5-4aa7-9338-46a6b7943cf6",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.51.13835016463632115.e71b68fd-01a3-4f56-bac2-9c7e69d8f4f9.0c3755c9-b597-41bd-8305-8af446532e44",
-        "https://store-images.s-microsoft.com/image/apps.48916.13835016463632115.e71b68fd-01a3-4f56-bac2-9c7e69d8f4f9.49498df1-bcf6-476f-994c-f3d722f053b0",
-        "https://store-images.s-microsoft.com/image/apps.57257.13835016463632115.e71b68fd-01a3-4f56-bac2-9c7e69d8f4f9.3f6c9cbf-8f19-4c09-930c-b31d91c2cfa1",
-        "https://store-images.s-microsoft.com/image/apps.60520.13835016463632115.e71b68fd-01a3-4f56-bac2-9c7e69d8f4f9.de780a6b-f036-47e8-a7c7-81034a4660da"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/1d6c109b-de61-422a-8f2f-6ebf58ef7066-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "BALL x PIT - Launch Trailer",
-      "releaseDate": "2025-10-15",
-      "categories": [
-        "Acción y aventura",
-        "Shooter"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 14.99,
-      "msrp": 14.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 4.5,
-      "ratingCount": 92,
-      "ageRating": 7,
-      "pegiRating": "PEGI 7",
-      "pegiDescription": "Apropiado a partir de 7 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "4K Ultra HD",
-        "Un jugador",
-        "Optimizado para Xbox Series X|S",
-        "Entrega inteligente",
-        "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        }
-      ],
-      "maxInstallSize": 1119703040,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/ball-x-pit/9MWXF3SRD7QN"
-    },
-    {
       "id": "BSJG7TTSWVJ2",
       "title": "Banjo-Kazooie",
       "description": "Juego solamente en inglés. La primera excursión del oso y el pájaro en su versión completa. Toneladas de diversión y la reincorporación de la función Parar y Cambiar. Nunca volverás a ver un puzle de la misma manera. No hay reembolsos para este artículo. Para obtener más información, visita www.xbox.com/live/accounts.",
@@ -5508,7 +5444,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 79898091520,
+      "maxInstallSize": 79874854912,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/battlefield-1-revolution/BPL68T0XK96W"
     },
@@ -5689,7 +5625,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 197286772736,
+      "maxInstallSize": 199598698496,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/battlefield-6/9P2FF14JZLL3"
     },
@@ -9629,7 +9565,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 12,
+      "ratingCount": 13,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -9658,7 +9594,7 @@
           "recommended": "x64"
         },
         {
-          "title": "Gr��ficos",
+          "title": "Gráficos",
           "minimum": "GTX 1060",
           "recommended": ""
         },
@@ -12251,7 +12187,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 81370537984,
+      "maxInstallSize": 81481060352,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/dead-by-daylight/C0N22P73QZ60"
     },
@@ -12355,7 +12291,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 68673716224,
+      "maxInstallSize": 68765413376,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/dead-by-daylight-windows/9NMS4SFNBGBH"
     },
@@ -18514,7 +18450,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 1584,
+      "ratingCount": 1585,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -20915,7 +20851,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 72,
+      "ratingCount": 74,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -21860,7 +21796,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4642,
+      "ratingCount": 4645,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -22021,7 +21957,7 @@
       "hasDiscount": true,
       "discountPercent": 25,
       "rating": 4.1,
-      "ratingCount": 390,
+      "ratingCount": 391,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -22340,34 +22276,33 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/frog-sqwad/9N16RZ0S50V2"
     },
     {
-      "id": "9NL8MF491NRZ",
-      "title": "Fútbol Freestyle 2",
+      "id": "9N40V65R2R3R",
+      "title": "Fútbol Freestyle 2 Edición Standard",
       "description": "¡Una nueva revolución del fútbol comienza en la isla artificial de 'Rana'!\n\nFreestyle Football 2 es un trepidante juego deportivo de equipo en línea 5 contra 5 en el que 5 jugadores forman un equipo y cada uno controla a un personaje en tiempo real. Nacido en las estrechas calles y callejones de la utópica isla de Rana, Freestyle Football rompió con el tradicional formato de 11 contra 11 para crear un deporte nuevo, rápido y explosivo.\n\nDomina el terreno de juego con el control de 1 jugador, 1 personaje\nPonte en la piel de personajes únicos, cada uno con mecánicas híbridas de deporte y acción. La victoria se consigue con decisiones de pase instantáneas, defensa cooperativa y combinaciones tácticas de habilidades. Ejecuta regates fluidos, activa habilidades exclusivas de cada personaje y logra remontadas espectaculares junto a tu equipo.\n\nExpresa tu identidad y asciende en la clasificación\nLuce tu estilo único con opciones de personalización avanzadas, incluyendo skins exclusivas de personajes, atuendos callejeros y animaciones llamativas. Sumérgete en un modo historia por capítulos de 10 a 20 horas para descubrir los secretos de Rana, o pon a prueba tus límites en ligas competitivas y torneos de clubes diseñados para el auténtico espíritu de los esports.\n\n5 contra 5. Fútbol freestyle. ¿Te apuntas?",
-      "shortDescription": "FreeStyle Football 2 es un juego de fútbol multijugador en línea con partidos de 5v5 que presenta roles y habilidades de personajes únicos.",
+      "shortDescription": "",
       "developer": "WOORE",
       "publisher": "JOYCITY Corp.",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.64518.13716374112172288.1dc7c132-a683-426d-9071-58c8fbda35a9.faae214a-8165-4d58-ab37-899d9e309a96",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.8290.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.dd93d157-8915-4baf-a2d3-e51ddd0eb706",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.64518.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.c475188c-c6bc-49a8-8bcf-7806a42c6a05",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.8290.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.66426b86-5311-4fc0-ab08-96d8dfed4d7b",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.61648.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.a40e7638-35f3-4268-b1cf-71fe01c26c2a",
-        "https://store-images.s-microsoft.com/image/apps.23829.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.5292d3ef-aa01-453b-8775-6ecc7a6e909f",
-        "https://store-images.s-microsoft.com/image/apps.55169.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.c9efe3c8-4134-4bca-91aa-0cb417d98f65",
-        "https://store-images.s-microsoft.com/image/apps.1449.13716374112172288.54dec129-d2e6-4bba-8bca-81aa6353558e.f2f4db5e-473e-4bd3-84f8-29959946283f"
+        "https://store-images.s-microsoft.com/image/apps.64075.13997035844336362.b56c0e78-680b-416d-91ec-74f85ae0b7c0.46b3db5f-248e-43e6-ad08-72c006c50d5f",
+        "https://store-images.s-microsoft.com/image/apps.36484.13997035844336362.b56c0e78-680b-416d-91ec-74f85ae0b7c0.9c60f3f9-aca4-4282-8a59-9eb0dd8f3ae5",
+        "https://store-images.s-microsoft.com/image/apps.22160.13997035844336362.b791ec6d-04cb-44ea-8b3e-1ab39fe9f506.ae2c1de3-5c29-46d3-863f-9dd831ab0540",
+        "https://store-images.s-microsoft.com/image/apps.40953.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.c58a3164-9aea-4d01-a7aa-dbc8896fcea0"
       ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/1d1fcada-b8f9-4139-baaa-baff3ebc77ee-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "FreeStyle Football 2 - Gameplay",
-      "releaseDate": "",
+      "videoUrl": "",
+      "videoCaption": "",
+      "releaseDate": "2026-12-03",
       "categories": [
-        "Deportes",
-        "Acción y aventura"
+        "Deportes"
       ],
       "tiers": [
         "pc",
         "ultimate"
       ],
       "platform": "both",
-      "price": 0,
-      "msrp": 0,
+      "price": 35.99,
+      "msrp": 35.99,
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
@@ -22378,12 +22313,10 @@
       "pegiDescription": "Apropiado a partir de 3 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "4K Ultra HD",
-        "60 fps +",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
+        "Multijugador multiplataforma de Xbox",
+        "Un jugador",
+        "Pantalla dividida o compartida",
+        "Cooperación multiplataforma de Xbox"
       ],
       "systemRequirements": [
         {
@@ -22404,7 +22337,7 @@
       ],
       "maxInstallSize": 14165430272,
       "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/f-tbol-freestyle-2/9NL8MF491NRZ"
+      "storeUrl": "https://www.xbox.com/es-es/games/store/f-tbol-freestyle-2-edici-n-standard/9N40V65R2R3R"
     },
     {
       "id": "C2P985H1H42H",
@@ -23046,7 +22979,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 523,
+      "ratingCount": 527,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -29453,7 +29386,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 585,
+      "ratingCount": 584,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -32428,7 +32361,7 @@
       "hasDiscount": true,
       "discountPercent": 30,
       "rating": 2.1,
-      "ratingCount": 709,
+      "ratingCount": 710,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32624,7 +32557,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52123,
+      "ratingCount": 52129,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -33143,7 +33076,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 16077,
+      "ratingCount": 16079,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33338,7 +33271,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 61797,
+      "ratingCount": 61803,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -43084,7 +43017,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 1312,
+      "ratingCount": 1313,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -45322,7 +45255,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 84,
+      "ratingCount": 86,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -45815,7 +45748,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.9,
-      "ratingCount": 179,
+      "ratingCount": 180,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -48593,7 +48526,7 @@
         },
         {
           "title": "Gráficos",
-          "minimum": "NVIDIA® GeForce�� GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
+          "minimum": "NVIDIA® GeForce® GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
           "recommended": "NVIDIA® GeForce® RTX 2080 / AMD Radeon™ RX 6800XT"
         },
         {
@@ -51964,8 +51897,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 4.4,
-      "ratingCount": 72,
+      "rating": 4.8,
+      "ratingCount": 24,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -52475,7 +52408,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 1799282688,
+      "maxInstallSize": 1989574656,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/tiny-bookshop/9ND19JDMBS3R"
     },
