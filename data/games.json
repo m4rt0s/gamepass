@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:42:11.409Z",
+  "updatedAt": "2026-12-07T21:07:15.503Z",
   "market": "ES",
   "language": "es-ES",
   "totalGames": 810,
@@ -566,7 +566,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 5841498112,
+      "maxInstallSize": 5894324224,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/abiotic-factor/9P4NV23Q6QC2"
     },
@@ -967,7 +967,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 905,
+      "ratingCount": 906,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -2092,7 +2092,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.5,
-      "ratingCount": 258,
+      "ratingCount": 261,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -2142,7 +2142,7 @@
           "recommended": "16 GB"
         }
       ],
-      "maxInstallSize": 67110178816,
+      "maxInstallSize": 59942305792,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/arc-raiders/9NDF1F263RZ4"
     },
@@ -2295,7 +2295,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 1281,
+      "ratingCount": 1282,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -2836,7 +2836,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21200,
+      "ratingCount": 21202,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -8217,8 +8217,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2.1,
-      "ratingCount": 43,
+      "rating": 2.2,
+      "ratingCount": 44,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -8285,8 +8285,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2.2,
-      "ratingCount": 48,
+      "rating": 2.3,
+      "ratingCount": 49,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -8826,7 +8826,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.4,
-      "ratingCount": 134,
+      "ratingCount": 135,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -8891,7 +8891,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.3,
-      "ratingCount": 131,
+      "ratingCount": 132,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -19907,7 +19907,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 42860326912,
+      "maxInstallSize": 42921086976,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/farming-simulator-25/9NMCDQ6RCJKH"
     },
@@ -19996,7 +19996,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 42911776768,
+      "maxInstallSize": 42971893760,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/farming-simulator-25-pc/9PM709J61828"
     },
@@ -20915,7 +20915,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 74,
+      "ratingCount": 75,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -21657,8 +21657,8 @@
         "https://store-images.s-microsoft.com/image/apps.2895.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.a66bfadd-c7a8-479d-aef8-9fc6ca041d6a",
         "https://store-images.s-microsoft.com/image/apps.61609.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.4ebc2d40-a4a2-40ca-a1b1-6bcee9fe9c54"
       ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/8b07aa84-fdf8-4551-a797-75231646465d-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "For The King Launch Trailer ",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14401580739712929/c7162e20-b91c-485c-805e-37f0c9293865/manifest.m3u8",
+      "videoCaption": "Out Now Trailer",
       "releaseDate": "2024-12-12",
       "categories": [
         "Juegos de rol",
@@ -21860,7 +21860,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4660,
+      "ratingCount": 4663,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -22021,7 +22021,7 @@
       "hasDiscount": true,
       "discountPercent": 25,
       "rating": 4.1,
-      "ratingCount": 391,
+      "ratingCount": 393,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -22935,7 +22935,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 4669,
+      "ratingCount": 4670,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -23043,7 +23043,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 529,
+      "ratingCount": 531,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -25690,7 +25690,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.7,
-      "ratingCount": 597,
+      "ratingCount": 596,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -25957,8 +25957,8 @@
       "currency": "EUR",
       "hasDiscount": true,
       "discountPercent": 15,
-      "rating": 3.9,
-      "ratingCount": 7,
+      "rating": 4,
+      "ratingCount": 8,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -27331,7 +27331,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 485,
+      "ratingCount": 486,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -28908,7 +28908,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 26864553984,
+      "maxInstallSize": 29703528448,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/jurassic-world-evolution-3/9NX7HCWL13Z9"
     },
@@ -29094,7 +29094,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 171,
+      "ratingCount": 172,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -32303,7 +32303,7 @@
         "https://store-images.s-microsoft.com/image/apps.42495.14293123921570736.739af26b-0b56-4d3a-8d57-149d26c2cc05.75ba0b29-52ab-4ea1-9938-fb8801ee1c2d",
         "https://store-images.s-microsoft.com/image/apps.28241.14293123921570736.739af26b-0b56-4d3a-8d57-149d26c2cc05.d2a576ea-23ac-49e5-8785-46c76a191bf2"
       ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/8c1d8d54-aa62-4143-b160-c64860266e9f-AVS.m3u8?packagedStreaming=true",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14293123921570736/0bb9df2a-e4a0-4a76-978a-b47865dfd75b/manifest.m3u8",
       "videoCaption": "40th anniversary",
       "releaseDate": "2022-11-11",
       "categories": [
@@ -32621,7 +32621,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52133,
+      "ratingCount": 52141,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32786,7 +32786,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 2308988928,
+      "maxInstallSize": 2324606976,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/minecraft/9MVXMVT8ZKWC"
     },
@@ -33140,7 +33140,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 16081,
+      "ratingCount": 16083,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33335,7 +33335,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 61806,
+      "ratingCount": 61812,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33349,7 +33349,7 @@
         "Un jugador"
       ],
       "systemRequirements": [],
-      "maxInstallSize": 2087256064,
+      "maxInstallSize": 2079842304,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/minecraft-java-bedrock-edition-for-pc/9NXP44L49SHJ"
     },
@@ -40060,7 +40060,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.9,
-      "ratingCount": 187,
+      "ratingCount": 188,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -41057,7 +41057,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 12898553856,
+      "maxInstallSize": 12985122816,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/rematch/9N5K7HWXL4Q6"
     },
@@ -41184,7 +41184,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 7068872704,
+      "maxInstallSize": 7090028544,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/replaced/9NV3L234VGXD"
     },
@@ -41221,7 +41221,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 494,
+      "ratingCount": 495,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -43045,7 +43045,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 3390054400,
+      "maxInstallSize": 3390124032,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/rv-there-yet/9MW79BJVF3QX"
     },
@@ -43503,7 +43503,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.7,
-      "ratingCount": 2995,
+      "ratingCount": 2996,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -44698,7 +44698,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 32291504128,
+      "maxInstallSize": 32291487744,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/smite-2/9NV8W1KJSQLL"
     },
@@ -44769,7 +44769,7 @@
           "recommended": ""
         }
       ],
-      "maxInstallSize": 27554361344,
+      "maxInstallSize": 27554263040,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/sniper-ghost-warrior-contracts-2/9NV8BWGH15GN"
     },
@@ -47992,9 +47992,9 @@
       "discountPercent": 0,
       "rating": 4,
       "ratingCount": 3,
-      "ageRating": 3,
-      "pegiRating": "PEGI 3",
-      "pegiDescription": "Apropiado a partir de 3 años",
+      "ageRating": 7,
+      "pegiRating": "PEGI 7",
+      "pegiDescription": "Apropiado a partir de 7 años",
       "interactiveDescriptions": [],
       "capabilities": [
         "Un jugador",
@@ -52194,8 +52194,8 @@
         "https://store-images.s-microsoft.com/image/apps.25205.63553167684393025.c783dd19-2313-4055-849d-5ae039aef931.f54f25aa-95a8-4646-887e-4e30249b5399",
         "https://store-images.s-microsoft.com/image/apps.56224.63553167684393025.c783dd19-2313-4055-849d-5ae039aef931.76413211-c4be-4703-8a08-4710cb05cca0"
       ],
-      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/63553167684393025/3f99962d-62ef-4052-87ef-c1693a15087f/manifest.m3u8",
-      "videoCaption": "theHunter: Call of the Wild™ ",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/63553167684393025/0bb1d05b-e70c-4218-861d-4ac2e8621412/manifest.m3u8",
+      "videoCaption": "theHunter: Call of the Wild™",
       "releaseDate": "2017-10-02",
       "categories": [
         "Acción y aventura",
@@ -52901,7 +52901,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 581,
+      "ratingCount": 582,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -52960,7 +52960,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.7,
-      "ratingCount": 85,
+      "ratingCount": 86,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -55203,7 +55203,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.9,
-      "ratingCount": 81,
+      "ratingCount": 82,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -55289,7 +55289,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.8,
-      "ratingCount": 272,
+      "ratingCount": 273,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -56631,7 +56631,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 107976011776,
+      "maxInstallSize": 112363962368,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-40-000-darktide/9NT3WC6RKBVQ"
     },
@@ -56756,7 +56756,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 268,
+      "ratingCount": 269,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -56867,9 +56867,9 @@
       "discountPercent": 0,
       "rating": 4.1,
       "ratingCount": 25,
-      "ageRating": 7,
-      "pegiRating": "PEGI 7",
-      "pegiDescription": "Apropiado a partir de 7 años",
+      "ageRating": 12,
+      "pegiRating": "PEGI 12",
+      "pegiDescription": "Apropiado a partir de 12 años",
       "interactiveDescriptions": [],
       "capabilities": [
         "Un jugador",
@@ -58019,8 +58019,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.8,
-      "ratingCount": 50,
+      "rating": 3.7,
+      "ratingCount": 51,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -59519,13 +59519,13 @@
       "shortDescription": "¡Experimenta la acción naval más épica en World of Warships: Legends, un juego en línea free-to-play global multijugador en el que puedes dominar los mares desde la cubierta de los buques militares más prominentes de la historia! Recluta comandantes legendarios, mejora tus barcos y sienta las bases de tu imperio naval junto a jugadores de todo el mundo y frente a ellos.\n",
       "developer": "Wargaming Group Limited",
       "publisher": "Wargaming.net",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.58624.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.ebfac970-41f8-4252-a1ae-17d5e1993994",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.20840.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.c9aad403-0d6e-4bd1-830e-b8c5141d55d5",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.41247.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.2ae53890-4caa-4e11-865b-b317ed40f6d4",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.8200.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.13a768fd-4bd5-4f8c-9016-4315fc546c6e",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.26096.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.f996fbf9-7462-4218-ac8e-5e6a36c04fdb",
-        "https://store-images.s-microsoft.com/image/apps.16493.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.6d4b251c-6130-46a0-b04b-4ecb22261cce",
-        "https://store-images.s-microsoft.com/image/apps.56371.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.d39a6254-b413-418e-8bde-a04b128ef611",
-        "https://store-images.s-microsoft.com/image/apps.2448.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.7f270b26-2f68-4ca7-9957-9380737885b2"
+        "https://store-images.s-microsoft.com/image/apps.524.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.5461fd15-d65d-4777-9495-ee56feb5d55b",
+        "https://store-images.s-microsoft.com/image/apps.1308.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.8a90dfb9-e387-4a45-9678-2ca161a80dae",
+        "https://store-images.s-microsoft.com/image/apps.52878.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.104d6818-c363-4e8c-8ea9-48fc906e680d",
+        "https://store-images.s-microsoft.com/image/apps.12214.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.8488c8e0-99ac-4259-ad26-af901608f402"
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/bd4651f0-d3f9-4dff-a674-eb9b8337f6d5-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "World of Warships: Legends",
@@ -60120,7 +60120,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 89,
+      "ratingCount": 90,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -60432,7 +60432,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 683,
+      "ratingCount": 684,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
