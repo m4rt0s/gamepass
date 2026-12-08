@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T21:07:15.503Z",
+  "updatedAt": "2026-12-08T19:52:40.358Z",
   "market": "ES",
   "language": "es-ES",
-  "totalGames": 810,
+  "totalGames": 812,
   "counts": {
     "essential": 133,
-    "premium": 561,
-    "pc": 471,
-    "ultimate": 713,
-    "total": 810
+    "premium": 563,
+    "pc": 480,
+    "ultimate": 715,
+    "total": 812
   },
   "categories": [
     "Acción y aventura",
@@ -122,7 +122,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 7407136768,
+      "maxInstallSize": 7503360000,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/33-immortals/9P8LR42PTRGJ"
     },
@@ -344,8 +344,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2,
-      "ratingCount": 4,
+      "rating": 1.7,
+      "ratingCount": 6,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -404,7 +404,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 1265532928,
+      "maxInstallSize": 1265754112,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/a-game-about-digging-a-hole-together/9NB9DVK9HXVF"
     },
@@ -1032,7 +1032,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 104900784128,
+      "maxInstallSize": 104900767744,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/age-of-empires-iv-edici-n-aniversario/9PHH1ZWRSZ41"
     },
@@ -1130,7 +1130,7 @@
           "recommended": "4 GB"
         }
       ],
-      "maxInstallSize": 103534755840,
+      "maxInstallSize": 103534780416,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/age-of-empires-iv-edici-n-aniversario/9N94NCGM1Q2N"
     },
@@ -1569,8 +1569,8 @@
       "shortDescription": "",
       "developer": "Pawprint Studio",
       "publisher": "Pawprint Studio",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.24411.14271146495264987.389490b9-697a-4878-87fc-ab69dd3499a6.7f065786-fc9f-4285-a789-0813a431232e",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.28723.14271146495264987.389490b9-697a-4878-87fc-ab69dd3499a6.cd524728-6ea1-46b1-ad9c-9742af3072d3",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.20974.14271146495264987.a6aae5b4-332e-4c45-a94d-ee68e5bf2f03.850698e7-ed97-4da1-86a5-973a551c06c9",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.3048.14271146495264987.a6aae5b4-332e-4c45-a94d-ee68e5bf2f03.d8a9ccd7-b5a6-4427-8884-1ed633de2443",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.61655.14271146495264987.c32913b7-6895-4338-ad19-54121ee5a1e9.38478a06-a998-4dc9-9b20-fb1b0287cae8",
         "https://store-images.s-microsoft.com/image/apps.51840.14271146495264987.c32913b7-6895-4338-ad19-54121ee5a1e9.9f9dc7c0-895b-42bd-a7a1-51073edc1520",
@@ -2054,7 +2054,7 @@
           "recommended": "16 GB"
         }
       ],
-      "maxInstallSize": 37349081088,
+      "maxInstallSize": 37206282240,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/ara-history-untold-anniversary-edition/9PDDRVKPF6KG"
     },
@@ -2836,7 +2836,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21202,
+      "ratingCount": 21200,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -3252,6 +3252,7 @@
         "Acción y aventura"
       ],
       "tiers": [
+        "pc",
         "ultimate"
       ],
       "platform": "pc",
@@ -5644,9 +5645,9 @@
       "heroImage": "https://store-images.s-microsoft.com/image/apps.19705.14559138935406168.e7f01a08-ebf9-41d8-88ba-39fb1a148711.b82a3392-b045-405c-9153-6ce42c05865a",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.1122.14559138935406168.40871830-a143-4187-beff-d90748b2cc2e.d6bce15f-6187-4a20-8e14-c28f357835cc",
-        "https://store-images.s-microsoft.com/image/apps.65331.14559138935406168.a552728d-ea9c-4436-9368-acd4e635f067.5fe93851-3519-4f59-a3fe-628b6936d886",
-        "https://store-images.s-microsoft.com/image/apps.49602.14559138935406168.a552728d-ea9c-4436-9368-acd4e635f067.9ae7f9cb-04dd-4811-a81f-59cd3172ddbc",
-        "https://store-images.s-microsoft.com/image/apps.3059.14559138935406168.a552728d-ea9c-4436-9368-acd4e635f067.febea1db-671c-4fee-8403-a6fa8f0f9dc2"
+        "https://store-images.s-microsoft.com/image/apps.60101.14559138935406168.8ce58450-dacb-4f48-b436-44dbe3687996.5d1d4572-a410-4835-9ec0-9cdc5e307099",
+        "https://store-images.s-microsoft.com/image/apps.17420.14559138935406168.8ce58450-dacb-4f48-b436-44dbe3687996.e5ba4bf1-ed53-4e83-bd2a-791c32aa1234",
+        "https://store-images.s-microsoft.com/image/apps.23505.14559138935406168.8ce58450-dacb-4f48-b436-44dbe3687996.b9c35af6-2b07-413e-a05a-6191c95426c8"
       ],
       "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14559138935406168/bd8eafe1-193d-4b1d-a33d-979f8d4b23cb/manifest.m3u8",
       "videoCaption": "Battlefield 6 Season 5 Las Vegas Gameplay Trailer",
@@ -5793,7 +5794,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 87562727424,
+      "maxInstallSize": 87890014208,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/battlefield-v/BZ2N7TQ0XCF2"
     },
@@ -6024,7 +6025,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 147,
+      "ratingCount": 148,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -8217,8 +8218,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2.2,
-      "ratingCount": 44,
+      "rating": 2,
+      "ratingCount": 43,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -8285,8 +8286,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2.3,
-      "ratingCount": 49,
+      "rating": 2.1,
+      "ratingCount": 48,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -8685,7 +8686,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.6,
-      "ratingCount": 110,
+      "ratingCount": 109,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -8753,7 +8754,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.7,
-      "ratingCount": 113,
+      "ratingCount": 112,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -8826,7 +8827,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.4,
-      "ratingCount": 135,
+      "ratingCount": 134,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -8891,7 +8892,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.3,
-      "ratingCount": 132,
+      "ratingCount": 131,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -9658,7 +9659,7 @@
           "recommended": "x64"
         },
         {
-          "title": "Gr��ficos",
+          "title": "Gráficos",
           "minimum": "GTX 1060",
           "recommended": ""
         },
@@ -10307,7 +10308,7 @@
           "recommended": "2 GB"
         }
       ],
-      "maxInstallSize": 2512740352,
+      "maxInstallSize": 2512785408,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/clone-drone-in-the-danger-zone/9NKHKBQJSSC3"
     },
@@ -10472,7 +10473,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.6,
-      "ratingCount": 61,
+      "ratingCount": 60,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -12392,7 +12393,7 @@
       "hasDiscount": true,
       "discountPercent": 90,
       "rating": 4.3,
-      "ratingCount": 251,
+      "ratingCount": 252,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -13356,11 +13357,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 16.49,
+      "price": 29.99,
       "msrp": 29.99,
       "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 45,
+      "hasDiscount": false,
+      "discountPercent": 0,
       "rating": 2.2,
       "ratingCount": 14,
       "ageRating": 3,
@@ -15161,7 +15162,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 58,
+      "ratingCount": 59,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -16255,7 +16256,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.2,
-      "ratingCount": 63,
+      "ratingCount": 64,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -16698,11 +16699,11 @@
       ],
       "tiers": [],
       "platform": "console",
-      "price": 79.99,
+      "price": 7.99,
       "msrp": 79.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 90,
       "rating": 2.3,
       "ratingCount": 37,
       "ageRating": 3,
@@ -18975,6 +18976,7 @@
         "Shooter"
       ],
       "tiers": [
+        "pc",
         "ultimate"
       ],
       "platform": "pc",
@@ -19354,6 +19356,7 @@
         "Acción y aventura"
       ],
       "tiers": [
+        "pc",
         "ultimate"
       ],
       "platform": "pc",
@@ -19882,8 +19885,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.4,
-      "ratingCount": 23,
+      "rating": 3.3,
+      "ratingCount": 24,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -20915,7 +20918,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 75,
+      "ratingCount": 74,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -21715,7 +21718,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 11081797632,
+      "maxInstallSize": 11083902976,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/for-the-king-ii/9NVC9KWJVLT0"
     },
@@ -21860,7 +21863,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4663,
+      "ratingCount": 4666,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -22114,7 +22117,7 @@
       "hasDiscount": true,
       "discountPercent": 60,
       "rating": 3.6,
-      "ratingCount": 1877,
+      "ratingCount": 1878,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -22437,7 +22440,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 19,
+      "ratingCount": 18,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -22494,7 +22497,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 2578186240,
+      "maxInstallSize": 2599215104,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/fuzion-frenzy/C2P985H1H42H"
     },
@@ -22629,7 +22632,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.6,
-      "ratingCount": 11285,
+      "ratingCount": 11284,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -23925,8 +23928,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2,
-      "ratingCount": 69,
+      "rating": 1.9,
+      "ratingCount": 70,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -26027,13 +26030,13 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 8.99,
+      "price": 59.99,
       "msrp": 59.99,
       "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 85,
+      "hasDiscount": false,
+      "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 103,
+      "ratingCount": 104,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -26392,7 +26395,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 58,
+      "ratingCount": 59,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -27331,7 +27334,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 486,
+      "ratingCount": 487,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -27484,7 +27487,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 15447388160,
+      "maxInstallSize": 15497306112,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/hope-in-the-city/9P1S707BPW6W"
     },
@@ -29746,7 +29749,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 294,
+      "ratingCount": 295,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -32621,7 +32624,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52141,
+      "ratingCount": 52144,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32700,7 +32703,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 5355,
+      "ratingCount": 5356,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32755,7 +32758,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21138,
+      "ratingCount": 21137,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33140,7 +33143,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 16083,
+      "ratingCount": 16085,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33237,7 +33240,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 1743097856,
+      "maxInstallSize": 1746616320,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/minecraft-preview-for-windows/9P5X4QVLC2XR"
     },
@@ -33298,7 +33301,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 2252881920,
+      "maxInstallSize": 2256334848,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/minecraft-preview-for-xbox/9NQ19C36R0VD"
     },
@@ -33335,7 +33338,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 61812,
+      "ratingCount": 61816,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -34213,7 +34216,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 2166988800,
+      "maxInstallSize": 2167013376,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/monsters-are-coming/9PJBKF27C16M"
     },
@@ -35291,6 +35294,7 @@
         "Juegos de mesa"
       ],
       "tiers": [
+        "pc",
         "ultimate"
       ],
       "platform": "pc",
@@ -36155,7 +36159,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 53,
+      "ratingCount": 54,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -37183,12 +37187,12 @@
     {
       "id": "C1C4DZJPBC2V",
       "title": "Overwatch®",
-      "description": "Overwatch es un shooter por equipos de héroes gratuito siempre activo y en constante evolución que está ambientado en un futuro optimista en el que todas las partidas ofrecen contiendas definitivas 5c5 o 6c6. ¡Disfruta de héroes y mapas nuevos, diferentes formas de jugar y cosméticos únicos! Ponte en la piel de uno de los más de 40 héroes de Overwatch y lidera la carga, embosca a los enemigos o ayuda a tus aliados. Únete a tus amigos y salta al campo de batalla en más de 25 mapas futuristas inspirados en ubicaciones del mundo real y domina modos de juego únicos.\n\nReinado de Talon - Temporada 5: Doctrine sombrío\n\nSacia tu hambre\n\nHinca el diente a la nueva y espeluznante temporada en la que Doctrine escapa de Grimsvotn, el caos sale de su tumba por Halloween y concluye el Reinado de Talon.\n\nAlgo maligno se aproxima... ¡La espera ha terminado! Doctrine emerge de los gélidos confines de Grimsvotn y pasa a formar parte de la plantilla de apoyo para aportar una nueva visión de la vida, la muerte y todo lo que merece la pena arrebatar entre ambas. Sigue su rastro de destrucción por la prisión volcánica donde Doomfist lo liberó en el primer mapa de escolta nuevo desde el lanzamiento de Overwatch 2. Durante su huida, el Reinado de Talon llegará a su emocionante desenlace, tras años de preparación.\nDespués, desata el infierno en la tierra por Halloween con Locura misteriosa: Juegos del cementerio, donde cada partida será un nuevo y caótico experimento. Y te aguardan más sorpresas en la oscuridad, como el regreso de Sombra con un montón de trucos nuevos como apoyo o una actualización para Roadhog. Resucita pases de batalla antiguos con los pases recuperados, explora el sobrenatural poder de un aspecto mítico para Wuyang y sube a tope el volumen con la primera arma mítica de Lúcio, que incluye sonidos y efectos exclusivos.\nAbre bien los ojos, no te vayas a perder el capítulo final.",
+      "description": "Overwatch es un shooter por equipos de héroes gratuito siempre activo y en constante evolución que está ambientado en un futuro optimista en el que todas las partidas ofrecen contiendas definitivas 5c5 o 6c6. ¡Disfruta de héroes y mapas nuevos, diferentes formas de jugar y cosméticos únicos! Ponte en la piel de uno de los más de 40 héroes de Overwatch y lidera la carga, embosca a los enemigos o ayuda a tus aliados. Únete a tus amigos y salta al campo de batalla en más de 25 mapas futuristas inspirados en ubicaciones del mundo real y domina modos de juego únicos.\n\nTemporada 6: Persiguiendo sombras\n\nCaso abierto\n\nDeambula por calles nevadas con Hudson, descubre una temporada repleta de misterios, ábrete paso a través de una minitemporada competitiva con una cola por función 6c6, explora el rediseño de Blizzard World, celebra la ocasión con Inverlandia y consigue nuevas recompensas.\n\nUn misterio sale a la luz en la temporada 6 de Overwatch. Investiga a fondo con Hudson, un nuevo héroe de daño con mucha movilidad y un detective ómnico diseñado para acortar distancias y mantenerse en movimiento. No permitas que se enfríe el rastro durante una minitemporada competitiva con una cola por función 6c6, explora el mapa rediseñado de Blizzard World y descubre sorpresas y pistas durante la temporada. Inverlandia regresará con la caza de atrezo y un evento que girará en torno a Hudson. Por último, un nuevo aspecto mítico para Ashe, un arma mítica de Zarya, los cosméticos de temporada y demás te darán montones de razones para seguir investigando. Presta atención, pues cualquier hallazgo podría ser una pista que revele lo que está por venir.",
       "shortDescription": "Overwatch, ¡UN FUTURO POR EL QUE VALE LA PENA LUCHAR!\n\nOverwatch es un juego de acción por equipos, gratuito, siempre activo y en constante evolución que está ambientado en un futuro optimista en el que todas las partidas ofrecen contiendas definitivas 5c5 o 6c6. ",
       "developer": "Blizzard Entertainment",
       "publisher": "Blizzard Entertainment",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.1998.14548245473193065.3d2dbc10-d879-4882-a2bb-cf42a6790f66.4d665574-275b-45ec-9674-3485cf253a8c",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.63715.14548245473193065.3d2dbc10-d879-4882-a2bb-cf42a6790f66.1fc5e5e9-e181-4c4d-88cf-24ec01d38722",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.52667.64800374430761253.3b08ed79-06c3-413d-b3c8-dff76dd6b7a1.25bb88f5-b943-4198-a9d6-60a734d1e570",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.61830.64800374430761253.3b08ed79-06c3-413d-b3c8-dff76dd6b7a1.b3c66d68-21ab-424f-8f4f-91f2432e7cc9",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.20236.64800374430761253.40710270-b54a-4aa0-8da0-dba524848906.c365871e-8bc0-4eef-8e96-494e298bd514",
         "https://store-images.s-microsoft.com/image/apps.32150.64800374430761253.40710270-b54a-4aa0-8da0-dba524848906.6d31f8db-ae43-4be5-9dff-80a05dc3b3d7",
@@ -37249,12 +37253,12 @@
     {
       "id": "9P36DQX6W9CS",
       "title": "Overwatch® PC",
-      "description": "Overwatch es un shooter por equipos de héroes gratuito siempre activo y en constante evolución que está ambientado en un futuro optimista en el que todas las partidas ofrecen contiendas definitivas 5c5 o 6c6. ¡Disfruta de héroes y mapas nuevos, diferentes formas de jugar y cosméticos únicos! Ponte en la piel de uno de los más de 40 héroes de Overwatch y lidera la carga, embosca a los enemigos o ayuda a tus aliados. Únete a tus amigos y salta al campo de batalla en más de 25 mapas futuristas inspirados en ubicaciones del mundo real y domina modos de juego únicos.\n\nReinado de Talon - Temporada 5: Doctrine sombrío\n\nSacia tu hambre\n\nHinca el diente a la nueva y espeluznante temporada en la que Doctrine escapa de Grimsvotn, el caos sale de su tumba por Halloween y concluye el Reinado de Talon.\n\nAlgo maligno se aproxima... ¡La espera ha terminado! Doctrine emerge de los gélidos confines de Grimsvotn y pasa a formar parte de la plantilla de apoyo para aportar una nueva visión de la vida, la muerte y todo lo que merece la pena arrebatar entre ambas. Sigue su rastro de destrucción por la prisión volcánica donde Doomfist lo liberó en el primer mapa de escolta nuevo desde el lanzamiento de Overwatch 2. Durante su huida, el Reinado de Talon llegará a su emocionante desenlace, tras años de preparación.\nDespués, desata el infierno en la tierra por Halloween con Locura misteriosa: Juegos del cementerio, donde cada partida será un nuevo y caótico experimento. Y te aguardan más sorpresas en la oscuridad, como el regreso de Sombra con un montón de trucos nuevos como apoyo o una actualización para Roadhog. Resucita pases de batalla antiguos con los pases recuperados, explora el sobrenatural poder de un aspecto mítico para Wuyang y sube a tope el volumen con la primera arma mítica de Lúcio, que incluye sonidos y efectos exclusivos.\nAbre bien los ojos, no te vayas a perder el capítulo final.",
+      "description": "Overwatch es un shooter por equipos de héroes gratuito siempre activo y en constante evolución que está ambientado en un futuro optimista en el que todas las partidas ofrecen contiendas definitivas 5c5 o 6c6. ¡Disfruta de héroes y mapas nuevos, diferentes formas de jugar y cosméticos únicos! Ponte en la piel de uno de los más de 40 héroes de Overwatch y lidera la carga, embosca a los enemigos o ayuda a tus aliados. Únete a tus amigos y salta al campo de batalla en más de 25 mapas futuristas inspirados en ubicaciones del mundo real y domina modos de juego únicos.\n\nTemporada 6: Persiguiendo sombras\n\nCaso abierto\n\nDeambula por calles nevadas con Hudson, descubre una temporada repleta de misterios, ábrete paso a través de una minitemporada competitiva con una cola por función 6c6, explora el rediseño de Blizzard World, celebra la ocasión con Inverlandia y consigue nuevas recompensas.\n\nUn misterio sale a la luz en la temporada 6 de Overwatch. Investiga a fondo con Hudson, un nuevo héroe de daño con mucha movilidad y un detective ómnico diseñado para acortar distancias y mantenerse en movimiento. No permitas que se enfríe el rastro durante una minitemporada competitiva con una cola por función 6c6, explora el mapa rediseñado de Blizzard World y descubre sorpresas y pistas durante la temporada. Inverlandia regresará con la caza de atrezo y un evento que girará en torno a Hudson. Por último, un nuevo aspecto mítico para Ashe, un arma mítica de Zarya, los cosméticos de temporada y demás te darán montones de razones para seguir investigando. Presta atención, pues cualquier hallazgo podría ser una pista que revele lo que está por venir.",
       "shortDescription": "Overwatch, ¡UN FUTURO POR EL QUE VALE LA PENA LUCHAR!\n\nOverwatch es un juego de acción por equipos, gratuito, siempre activo y en constante evolución que está ambientado en un futuro optimista en el que todas las partidas ofrecen contiendas definitivas 5c5 o 6c6. ",
       "developer": "Blizzard Entertainment",
       "publisher": "Blizzard Entertainment",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.1998.14548245473193065.3d2dbc10-d879-4882-a2bb-cf42a6790f66.4d665574-275b-45ec-9674-3485cf253a8c",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.63715.14548245473193065.3d2dbc10-d879-4882-a2bb-cf42a6790f66.1fc5e5e9-e181-4c4d-88cf-24ec01d38722",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.52667.64800374430761253.3b08ed79-06c3-413d-b3c8-dff76dd6b7a1.25bb88f5-b943-4198-a9d6-60a734d1e570",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.61830.64800374430761253.3b08ed79-06c3-413d-b3c8-dff76dd6b7a1.b3c66d68-21ab-424f-8f4f-91f2432e7cc9",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.20236.64800374430761253.40710270-b54a-4aa0-8da0-dba524848906.c365871e-8bc0-4eef-8e96-494e298bd514",
         "https://store-images.s-microsoft.com/image/apps.32150.64800374430761253.40710270-b54a-4aa0-8da0-dba524848906.6d31f8db-ae43-4be5-9dff-80a05dc3b3d7",
@@ -37961,7 +37965,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 418,
+      "ratingCount": 419,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -38543,7 +38547,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 40106688512,
+      "maxInstallSize": 40969023488,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/planet-coaster-2/9PK5WS0HXQKQ"
     },
@@ -38853,8 +38857,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.5,
-      "ratingCount": 11,
+      "rating": 3.3,
+      "ratingCount": 10,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -39309,6 +39313,7 @@
         "Acción y aventura"
       ],
       "tiers": [
+        "pc",
         "ultimate"
       ],
       "platform": "pc",
@@ -41331,7 +41336,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 42,
+      "ratingCount": 43,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -41655,7 +41660,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 234,
+      "ratingCount": 235,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -41715,7 +41720,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 362,
+      "ratingCount": 363,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -42417,11 +42422,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 3.99,
+      "price": 39.99,
       "msrp": 39.99,
       "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 90,
+      "hasDiscount": false,
+      "discountPercent": 0,
       "rating": 4.2,
       "ratingCount": 234,
       "ageRating": 18,
@@ -42725,13 +42730,13 @@
       "shortDescription": "En Ashenfall, un continente olvidado de RuneScape, los dragones han despertado. Reúne, construye, mejora y crea en esta aventura cooperativa de supervivencia. Solo dominando las técnicas de supervivencia y revelando antiguos secretos podrás enfrentarte a la feroz Reina Dragona.",
       "developer": "Jagex: The RuneScape Company",
       "publisher": "Jagex: The RuneScape Company",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.19279.14598963835318421.d3340a04-fc78-4b06-9abb-2849494504b3.db648883-647c-4b89-9427-69507858a55f",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.24113.14598963835318421.d3340a04-fc78-4b06-9abb-2849494504b3.9e4f7ee0-15fb-451f-8df8-b10941200e1b",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.63391.14598963835318421.9b24590d-59d7-47ce-bc1e-703c9acadce6.b482e0e3-958a-49ae-a7c5-8996111c329c",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.27037.14598963835318421.9b24590d-59d7-47ce-bc1e-703c9acadce6.ea595e27-6514-4eaf-a4b8-f0eb079bb80c",
       "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.8426.14598963835318421.9b24590d-59d7-47ce-bc1e-703c9acadce6.316e62e2-ddf7-47c6-a708-781fde383116",
+        "https://store-images.s-microsoft.com/image/apps.22327.14598963835318421.9b24590d-59d7-47ce-bc1e-703c9acadce6.3063d067-1efa-4bf0-beb1-ad59b72f4e18",
         "https://store-images.s-microsoft.com/image/apps.14096.14598963835318421.e0e2254f-b405-4763-ab10-360e1f155825.334aa67c-4fc2-420a-bdf6-1b2fa70184e6",
-        "https://store-images.s-microsoft.com/image/apps.20408.14598963835318421.e0e2254f-b405-4763-ab10-360e1f155825.05f67966-35b9-4227-9847-7db8a20d53e5",
-        "https://store-images.s-microsoft.com/image/apps.61251.14598963835318421.e0e2254f-b405-4763-ab10-360e1f155825.59b20935-e419-444d-9d02-21a20a588059",
-        "https://store-images.s-microsoft.com/image/apps.10874.14598963835318421.e0e2254f-b405-4763-ab10-360e1f155825.54d21f17-745a-4f52-9679-6dbc307ead1b"
+        "https://store-images.s-microsoft.com/image/apps.20408.14598963835318421.e0e2254f-b405-4763-ab10-360e1f155825.05f67966-35b9-4227-9847-7db8a20d53e5"
       ],
       "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14598963835318421/b7630ef7-c3c4-4bf2-8662-6bfd1eab7468/manifest.m3u8",
       "videoCaption": "1.0 Launch Trailer",
@@ -42830,7 +42835,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 43956555776,
+      "maxInstallSize": 56783519744,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/runescape-dragonwilds/9P402RWR63H4"
     },
@@ -44413,13 +44418,13 @@
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.4835.63081064281400272.9b0f0eaf-a998-4bb1-8993-58e590d94272.27c9e9e2-339f-40b4-9742-459a10d0da86",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.51950.63081064281400272.9b0f0eaf-a998-4bb1-8993-58e590d94272.aac9bf0f-efa1-4bb9-8b19-60c2cca7f902",
       "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.49200.63081064281400272.28f4b00d-29bb-4304-816c-f61b7aca137c.4cefa522-b7b7-446d-9173-e8e4c4a1dc8e",
         "https://store-images.s-microsoft.com/image/apps.50480.63081064281400272.4fc981be-857b-4efb-bc35-33ac8e469242.3fdb0404-1fc8-4cf4-879b-17a9ceb04356",
         "https://store-images.s-microsoft.com/image/apps.12814.63081064281400272.4fc981be-857b-4efb-bc35-33ac8e469242.8655e7cb-3929-44ba-8864-f5e72d5ec3f7",
-        "https://store-images.s-microsoft.com/image/apps.26828.63081064281400272.4fc981be-857b-4efb-bc35-33ac8e469242.342da66d-c3f3-4fc1-a98f-da1bd29b7342",
-        "https://store-images.s-microsoft.com/image/apps.61795.63081064281400272.4fc981be-857b-4efb-bc35-33ac8e469242.c3b6e2bc-1de6-40ac-80bd-690c37870e61"
+        "https://store-images.s-microsoft.com/image/apps.26828.63081064281400272.4fc981be-857b-4efb-bc35-33ac8e469242.342da66d-c3f3-4fc1-a98f-da1bd29b7342"
       ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/74c2637c-ce92-4e8d-896d-7a3504afea2f-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Year 3 Teaser Trailer",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/63081064281400272/8f2ac8bd-bcd1-44b4-b259-e7e0f7026645/manifest.m3u8",
+      "videoCaption": "Gameplay Trailer",
       "releaseDate": "2024-02-22",
       "categories": [
         "Acción y aventura"
@@ -44488,13 +44493,13 @@
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.4282.63081064281400272.22dc605b-57df-47ca-ae17-888c5e63e437.718dae96-63c6-4795-be26-ea0a395fdd73",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.25339.63081064281400272.22dc605b-57df-47ca-ae17-888c5e63e437.1cc6e3bd-f897-4a36-a20b-edb0b61b3aba",
       "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.49200.14194956007180410.46972f67-03f1-4e9f-b7aa-3f1afc79f89d.f81c399c-8ac8-460e-bb81-991bec015a57",
         "https://store-images.s-microsoft.com/image/apps.12354.14103239273711419.0bed8bc0-a665-467a-8759-c1c0bc50d054.81d2e533-842b-4bed-a42b-ce4e0c7e7509",
         "https://store-images.s-microsoft.com/image/apps.12354.63081064281400272.22dc605b-57df-47ca-ae17-888c5e63e437.8553b5d9-facb-43b8-a893-3503b38166ef",
-        "https://store-images.s-microsoft.com/image/apps.64679.14103239273711419.0bed8bc0-a665-467a-8759-c1c0bc50d054.9633068f-dfea-4e04-8f16-78b41c2cd690",
-        "https://store-images.s-microsoft.com/image/apps.64679.63081064281400272.22dc605b-57df-47ca-ae17-888c5e63e437.a87f696d-07c2-4650-a577-106eb8047237"
+        "https://store-images.s-microsoft.com/image/apps.64679.14103239273711419.0bed8bc0-a665-467a-8759-c1c0bc50d054.9633068f-dfea-4e04-8f16-78b41c2cd690"
       ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/55c4e63b-6cc2-4acb-ac7d-f89468ce4c2b-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Highlights Trailer",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14194956007180410/8c8ef4f6-f255-45d3-a1a1-551e4a377f61/manifest.m3u8",
+      "videoCaption": "Gameplay Trailer",
       "releaseDate": "2026-07-21",
       "categories": [
         "Acción y aventura"
@@ -45959,7 +45964,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 44635463680,
+      "maxInstallSize": 44685332480,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/star-wars-battlefront/BRXTM276DLPR"
     },
@@ -46014,7 +46019,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 85634859008,
+      "maxInstallSize": 85664251904,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/star-wars-battlefront-ii/C0GWTPD0S8S1"
     },
@@ -46979,6 +46984,7 @@
         "Carreras y vuelo"
       ],
       "tiers": [
+        "pc",
         "ultimate"
       ],
       "platform": "pc",
@@ -47531,11 +47537,11 @@
       ],
       "tiers": [],
       "platform": "console",
-      "price": 59.99,
+      "price": 5.99,
       "msrp": 59.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 90,
       "rating": 1.7,
       "ratingCount": 12,
       "ageRating": 3,
@@ -47681,7 +47687,7 @@
       "title": "Supermarket Simulator",
       "description": "Diseña tu tienda optimizando eficiencia y estética. Determina dónde se exhiben los productos, gestiona los pasillos y asegura una experiencia de compra fluida para tus clientes.\nHaz pedidos usando un ordenador dentro del juego. Desempaqueta los productos, organízalos en el almacén y colócalos en estanterías, frigoríficos y congeladores\nEscanea los productos, cobra en efectivo o tarjeta y asegúrate de que los clientes salgan satisfechos con su experiencia de compra y pago.\nNavega por las complejidades de un mercado en tiempo real. Compra productos cuando los precios bajen y establece los mejores precios de venta para equilibrar la satisfacción del cliente con el margen de beneficio.\nA medida que acumules beneficios, considera reinvertir. Amplía el espacio físico de tu tienda, mejora los interiores y adáptate continuamente a las demandas cambiantes del mundo minorista.\nPersonaliza tu tienda para hacerla única. Personaliza los suelos, pinta las paredes, coloca carteles de categorías y más.\nNo todos los clientes visitan tu tienda personalmente. Recibe pedidos en línea, prepara sus paquetes y entrégaselos en persona.\n¿Cansado de pagar gastos de envío o buscando precios con descuento? Visita los mercados locales para conseguir las mejores ofertas.\nHaz que tu tienda brille. Limpia el suelo, saca la basura y pule las ventanas para que tu tienda quede impecable.\nNo todos son clientes que pagan. Usa herramientas de seguridad como cámaras y alarmas o contrata guardias de seguridad para mantener tu tienda segura contra los ladrones.\n\"Supermarket Simulator\" es una simulación relajada en primera persona donde cada detalle de administrar un supermercado cobra vida.\nEn \"Supermarket Simulator\", cada decisión importa. ¿Estarás a la altura, transformando un establecimiento modesto en una potencia minorista, todo mientras equilibras la satisfacción del cliente y las finanzas?",
       "shortDescription": "¡Gestiona tu supermercado! Llena estantes, fija precios, cobra, contrata, expande, enfrenta robos, diseña el local y entrega pedidos. Compra online o en mercados locales y entrega personalmente.",
-      "developer": "Nokta Games",
+      "developer": "Nokta Games, NAISU",
       "publisher": "NAISU",
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.63656.13763814357241001.e01392b6-0898-4953-8acf-030f03590bbb.afb78fab-c656-4ed4-a4a4-3aca6f24fae0",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.59401.13763814357241001.e01392b6-0898-4953-8acf-030f03590bbb.0e986052-6c73-4732-88d8-431a7664fd69",
@@ -50663,6 +50669,102 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-first-descendant/9P8FBXKMCLWC"
     },
     {
+      "id": "9NH5JM5SM6Z9",
+      "title": "The Grinch 2: Saving Christmas",
+      "description": "Todos los Quién de Villaquién están de celebración. ¡Y el Grinch está deseando unirse a ellos! Con tres tallas más de corazón, quiere crear el mejor árbol de Navidad para demostrar que ha cambiado. \n\nJuega con el Grinch y recorre nevados mundos en 3D para recoger adornos y hacer brillar tu árbol. Supera desafiantes plataformas y domina grinchartefactos, como los patines a reacción o el marcador bola de nieve.  \n\nExplora el mundo en solitario o con Max en modo cooperativo, desde la Cueva del Grinch hasta Villaquién, burlando enemigos por el camino. \n\nDemuéstrales a los Quién tu espíritu navideño. ",
+      "shortDescription": "Juega con el Grinch, recoge adornos, usa artefactos y afronta desafíos festivos para crear el árbol de Navidad definitivo para los Quién. ",
+      "developer": "Casual Brothers",
+      "publisher": "Outright Games Ltd.",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.22253.13636474461247080.898fe3d5-5a7d-4e05-aaf8-bff065df33d5.05cc4db7-12fc-4bf7-989e-af73ad330b91",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.62271.13636474461247080.898fe3d5-5a7d-4e05-aaf8-bff065df33d5.e014cacf-3062-43a7-8f0b-baa4b6e46919",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.55650.13636474461247080.7d7d173c-017f-47cc-b322-83b0ef7f5c56.7230d3f4-101f-40d7-912d-5a9d8148f3fe",
+        "https://store-images.s-microsoft.com/image/apps.7832.13636474461247080.7d7d173c-017f-47cc-b322-83b0ef7f5c56.dfd64692-fc80-41c4-ab2d-f8f01f5ec5ce",
+        "https://store-images.s-microsoft.com/image/apps.56911.13636474461247080.7d7d173c-017f-47cc-b322-83b0ef7f5c56.64f54ed6-ed09-4cc0-9269-9c55f81a4e14",
+        "https://store-images.s-microsoft.com/image/apps.2259.13636474461247080.7d7d173c-017f-47cc-b322-83b0ef7f5c56.6305db96-865f-44c9-aa69-528471096833"
+      ],
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13636474461247080/09062fa6-2678-44f1-a6f9-5250808579e0/manifest.m3u8",
+      "videoCaption": "Tráiler de Gameplay",
+      "releaseDate": "2026-09-17",
+      "categories": [
+        "Plataformas",
+        "Niños y familia"
+      ],
+      "tiers": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "platform": "both",
+      "price": 39.99,
+      "msrp": 39.99,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 0,
+      "ratingCount": 0,
+      "ageRating": 3,
+      "pegiRating": "PEGI 3",
+      "pegiDescription": "Apropiado a partir de 3 años",
+      "interactiveDescriptions": [],
+      "capabilities": [
+        "Cooperación local de Xbox (2-2)",
+        "4K Ultra HD",
+        "Un jugador",
+        "60 fps +",
+        "Optimizado para Xbox Series X|S",
+        "Entrega inteligente",
+        "Logros de Xbox",
+        "Cosas guardadas en la nube de Xbox",
+        "Xbox Play Anywhere"
+      ],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 18362.0 or higher",
+          "recommended": "Windows 10 version 18362.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        },
+        {
+          "title": "Gráficos",
+          "minimum": "Radeon RX 550 4GB / Nvidia GTX 750, or equivalent",
+          "recommended": "AMD Radeon R9 280 / Nvidia GTX 960, or equivalent"
+        },
+        {
+          "title": "Procesador",
+          "minimum": "AMD Ryzen 3 1200 / Intel Core i3-7100, or equivalent",
+          "recommended": "AMD Ryzen 5 2500X / Intel Core i5-8400, or equivalent"
+        },
+        {
+          "title": "Teclado",
+          "minimum": "Teclado integrado",
+          "recommended": ""
+        },
+        {
+          "title": "DirectX",
+          "minimum": "Versión 11",
+          "recommended": "Versión 11"
+        },
+        {
+          "title": "Memoria",
+          "minimum": "8 GB",
+          "recommended": "8 GB"
+        },
+        {
+          "title": "Controladora",
+          "minimum": "",
+          "recommended": "Controladora de Xbox"
+        }
+      ],
+      "maxInstallSize": 5338710016,
+      "hasAddOns": false,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/the-grinch-2-saving-christmas/9NH5JM5SM6Z9"
+    },
+    {
       "id": "9P008L2LS87F",
       "title": "The Gunk",
       "description": "En The Gunk tenemos a Rani, parte de nuestro dúo de transportistas espaciales, que lucha por ganarse el pan cuando se topa con un planeta virgen que rebosa vida. Rani y su compi han venido en busca de recursos valiosos y parece que les ha tocado el premio gordo...\r\n\r\nMientras descubren los secretos latentes de una civilización rota, deberán luchar contra un parásito tóxico, el gunk, además de enfrentarse a una desconfianza que no hace más que crecer.\r\n\r\nUsa tu guante de poder para acabar con la corrupción, descubrir los secretos ancestrales y curar el planeta. Disfruta de la relación que va construyendo la tripulación conforme exploras este planeta único. Haz uso de tu ingenio y tus reflejos para superar los desafíos que te esperan. ¿Qué historias se ocultan en este misterioso mundo abandonado?\r\n\r\n¿Qué significa todo esto? ¿Qué papel tiene Rani en el destino de este evocador y deprimido planeta? A veces hay que tener fe ciega en lo que uno hace. \r\n\r\nDescubre el misterio, acaba con el gunk y salva el planeta. \r\n\r\nCARACTERÍSTICAS:\r\nExploración cautivadora: descubre un exuberante planeta repleto de selvas y cuevas húmedas, adéntrate hacia lo desconocido y descubre una sociedad desaparecida.\r\nCorrupción y resurgimiento: acaba con el gunk, restaura la naturaleza y transforma el mundo que te rodea. Haz uso de la vegetación que ha resucitado para indagar aún más en este extraño y maravilloso ecosistema.\r\nNarrativa íntima: la narrativa está estrechamente relacionada con la exploración, donde nuestros dos personajes principales se mantendrán en contacto por radio durante todo el juego. Fiona Nova pone voz al personaje principal, Rani, con un doblaje increíble.\r\nMúsica y ambiente: The Gunk te invita a que te tomes tu tiempo y disfrutes de su banda sonora. Una atmósfera que te invita a explorar gracias a su evocador estilo artístico. Relájate y disfruta de una aventura sin igual.",
@@ -51355,9 +51457,93 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 4622049280,
+      "maxInstallSize": 5082558464,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-planet-crafter/9N072VV7MFK7"
+    },
+    {
+      "id": "9MVJTC8JZ348",
+      "title": "The Precinct",
+      "description": "Eres el agente Nick Cordell Jr., un policía novato recién salido de la academia que está en la primera línea de defensa para los ciudadanos de Averno. Sumérgete en un mundo de emocionantes persecuciones en coche, crímenes generados procedimentalmente y una buena dosis de cine negro de los 80 mientras proteges a la población y resuelves el misterio del asesinato de tu padre en acto de servicio.\r\n\r\nToma las calles\r\n\r\nThe Precinct es una carta de amor a las películas policíacas clásicas que combina detalles de simulador policíaco con la espectacularidad de un sandbox de acción. Patrulla las calles y responde a los avisos para enfrentarte tanto a criminales poderosos como de poca monta y escoge tus propias tácticas en emocionantes persecuciones y tiroteos. Percibirás las cambiantes luchas por el poder entre las bandas de Averno en una animada ciudad con innumerables crímenes generados procedimentalmente, desde infracciones de aparcamiento a atracos a bancos, carreras callejeras y tráfico de drogas.\r\n\r\nPersecuciones al rojo vivo\r\n\r\nRecorre la ciudad a toda pastilla en trepidantes persecuciones en coche y helicóptero persiguiendo a tu objetivo por sinuosos callejones antes de ponerlo a disposición de la justicia. No tienes por qué ser un lobo solitario, ya que cuentas con Averno's Finest, con un completo sistema de apoyos que te permite llamar a coches patrulla, organizar controles de carretera, colocar bandas de pinchos y mucho más.\r\n\r\nUna ciudad que nunca duerme\r\n\r\nExplora los siempre cambiantes bajos fondos criminales de Averno City y planta cara a yuppies, vagabundos, vendedores ambulantes y taxistas furiosos desde las viviendas de protección oficial hasta el distrito financiero. Persigue a los delincuentes por callejones iluminados con luces de neón, calles empapadas por la lluvia y enormes parques en decadencia, todo ello con un ciclo día/noche y un clima dinámico. Esta es la costa este de los 80 en todo su esplendor neon-noir.\r\n\r\nPara jugar a este juego y acceder a todas sus funciones debes aceptar el Acuerdo de licencia de usuario final y la Política de privacidad de Kwalee, los cuales puedes leer aquí:\r\nwww.kwalee.com/eula-pcc/\r\nwww.kwalee.com/pp-pcc/",
+      "shortDescription": "Averno City, 1983. Las bandas mandan en las calles y tu padre se remueve en su tumba. Limpia la ciudad, descubre la verdad y embárcate en trepidantes persecuciones de vehículos a través de un entorno destructible en este sandbox policial de acción neon-noir.",
+      "developer": "Fallen Tree Games",
+      "publisher": "Kwalee",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.39581.13862545416472195.f9ea3a7d-9298-4be1-a93a-ff6bb4f323f3.92ae24fd-d51f-4006-8fc5-014b53253345",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.37000.13862545416472195.4adc64e0-2523-4d52-9d32-2d7cbfa7de25.fe9f7b9e-e8c5-4ea4-b985-a27df70259e8",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.24704.13862545416472195.ff92eeb3-99e4-4d92-a4ca-a1fe04146479.7da612a7-2637-4284-bcee-04c0c51f8196",
+        "https://store-images.s-microsoft.com/image/apps.2841.13862545416472195.ff92eeb3-99e4-4d92-a4ca-a1fe04146479.6cdff7ee-a3c2-47d9-b0d5-1203031943ff",
+        "https://store-images.s-microsoft.com/image/apps.28561.13862545416472195.ff92eeb3-99e4-4d92-a4ca-a1fe04146479.dbeab2b8-8b63-4cd0-9327-bbb053c37f0b",
+        "https://store-images.s-microsoft.com/image/apps.29780.13862545416472195.ff92eeb3-99e4-4d92-a4ca-a1fe04146479.92a7987e-f61a-405b-9a02-6c51a568817f"
+      ],
+      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/edb33d6a-56c5-4d9a-9c53-614d248b2bb6-AVS.m3u8?packagedStreaming=true",
+      "videoCaption": "The Precinct Release Date Trailer",
+      "releaseDate": "2025-05-13",
+      "categories": [
+        "Acción y aventura",
+        "Simulación",
+        "Carreras y vuelo",
+        "Otros"
+      ],
+      "tiers": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "platform": "both",
+      "price": 29.99,
+      "msrp": 29.99,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 4.1,
+      "ratingCount": 17,
+      "ageRating": 18,
+      "pegiRating": "PEGI 18",
+      "pegiDescription": "Apropiado a partir de 18 años",
+      "interactiveDescriptions": [],
+      "capabilities": [
+        "4K Ultra HD",
+        "Un jugador",
+        "Optimizado para Xbox Series X|S",
+        "Logros de Xbox",
+        "Cosas guardadas en la nube de Xbox"
+      ],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 18362.0 or higher",
+          "recommended": "Windows 10 version 18362.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        },
+        {
+          "title": "Gráficos",
+          "minimum": "Nvidia GeForce GTX 660Ti / AMD Radeon R7 370",
+          "recommended": "Nvidia GeForce RTX 2060 / AMD Radeon RX 6600 XT"
+        },
+        {
+          "title": "Procesador",
+          "minimum": "Intel Core i5-7600K / AMD Ryzen 3 1200",
+          "recommended": "Intel Core i5-10400F / AMD Ryzen 5 5600X"
+        },
+        {
+          "title": "DirectX",
+          "minimum": "Versión 11",
+          "recommended": "Versión 11"
+        },
+        {
+          "title": "Memoria",
+          "minimum": "8 GB",
+          "recommended": "16 GB"
+        }
+      ],
+      "maxInstallSize": 7488987136,
+      "hasAddOns": false,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/the-precinct/9MVJTC8JZ348"
     },
     {
       "id": "9P7M1VCXKQVD",
@@ -51638,7 +51824,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 4366073856,
+      "maxInstallSize": 4366237696,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-s-ance-of-blake-manor/9PNRLJNDPP4G"
     },
@@ -52811,6 +52997,7 @@
         "Shooter"
       ],
       "tiers": [
+        "pc",
         "ultimate"
       ],
       "platform": "pc",
@@ -55106,8 +55293,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 4.6,
-      "ratingCount": 337,
+      "rating": 4.7,
+      "ratingCount": 338,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -55203,7 +55390,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.9,
-      "ratingCount": 82,
+      "ratingCount": 83,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -55289,7 +55476,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.8,
-      "ratingCount": 273,
+      "ratingCount": 274,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -56631,7 +56818,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 112363962368,
+      "maxInstallSize": 112363970560,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-40-000-darktide/9NT3WC6RKBVQ"
     },
@@ -56718,7 +56905,7 @@
           "recommended": "16 GB"
         }
       ],
-      "maxInstallSize": 35132211200,
+      "maxInstallSize": 36428021760,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-40-000-rogue-trader/9P30BFHZ1BKN"
     },
@@ -56739,7 +56926,7 @@
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/845dd622-9f51-42cf-bebb-d9b7d9fea8f0-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "Space Marine 2 - Year 2 Trailer",
-      "releaseDate": "2024-09-09",
+      "releaseDate": "2024-09-08",
       "categories": [
         "Acción y aventura",
         "Shooter"
@@ -56830,7 +57017,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 101088878592,
+      "maxInstallSize": 101063462912,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-40-000-space-marine-2/9N9PCZWHVP2L"
     },
@@ -56865,8 +57052,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 4.1,
-      "ratingCount": 25,
+      "rating": 4,
+      "ratingCount": 24,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
