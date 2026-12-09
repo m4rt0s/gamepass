@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T19:52:40.358Z",
+  "updatedAt": "2026-12-09T22:50:52.594Z",
   "market": "ES",
   "language": "es-ES",
-  "totalGames": 812,
+  "totalGames": 813,
   "counts": {
     "essential": 133,
     "premium": 563,
-    "pc": 480,
-    "ultimate": 715,
-    "total": 812
+    "pc": 481,
+    "ultimate": 716,
+    "total": 813
   },
   "categories": [
     "Acción y aventura",
@@ -122,7 +122,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 7503360000,
+      "maxInstallSize": 7503421440,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/33-immortals/9P8LR42PTRGJ"
     },
@@ -566,7 +566,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 5894324224,
+      "maxInstallSize": 5865734144,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/abiotic-factor/9P4NV23Q6QC2"
     },
@@ -967,7 +967,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 906,
+      "ratingCount": 907,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -1254,7 +1254,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.3,
-      "ratingCount": 37,
+      "ratingCount": 38,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -2364,7 +2364,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.9,
-      "ratingCount": 655,
+      "ratingCount": 656,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -2462,8 +2462,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.4,
-      "ratingCount": 5,
+      "rating": 3.3,
+      "ratingCount": 6,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -2515,7 +2515,7 @@
           "recommended": "12 GB"
         }
       ],
-      "maxInstallSize": 23139684352,
+      "maxInstallSize": 25042161664,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/arkheron-game-preview/9NFZHXPSB473"
     },
@@ -2836,7 +2836,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21200,
+      "ratingCount": 21202,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -2892,7 +2892,7 @@
           "recommended": "12 GB"
         }
       ],
-      "maxInstallSize": 10640482304,
+      "maxInstallSize": 10657820672,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/asphalt-legends/9NZQPT0MWTD0"
     },
@@ -7526,10 +7526,10 @@
       "shortDescription": "Brawlhalla es un juego gratuito de lucha y plataformas. Únete a partidas amistosas gratuitas, participa en clasificatorias o crea tus propias salas con tus amigos. Millones de jugadores. Actualizaciones constantes. Más de cuarenta personajes únicos. ¡Ven a luchar por la gloria en los salones del Valhalla!",
       "developer": "Blue Mammoth Games",
       "publisher": "Ubisoft",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.40855.65958767407690020.98622844-3c98-4c9a-8967-6c15ee09f981.3dd74b10-70e4-419f-a91f-4c72fb9dd2af",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.44479.65958767407690020.c0f7064f-3dc4-44c1-9837-958c058c8066.9bf68a73-e86c-4f88-88f7-412730dfa372",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.39724.13891464908023063.a041e1c7-f56f-4ac1-ab92-18f9ca74105a.08fa5ea8-3157-4314-8e90-04ff3dce38ed",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.35562.13891464908023063.386fe8ed-178a-455b-922e-7fa375e97b1a.3525ea43-0649-4e23-8430-124717655ac3",
+        "https://store-images.s-microsoft.com/image/apps.42326.65958767407690020.c0f7064f-3dc4-44c1-9837-958c058c8066.65dd608f-25db-47b4-84ec-54437e2a2845",
         "https://store-images.s-microsoft.com/image/apps.46828.13891464908023063.386fe8ed-178a-455b-922e-7fa375e97b1a.cd80fe26-cfac-4526-a180-9ea5a3e8eb0e",
         "https://store-images.s-microsoft.com/image/apps.1966.13891464908023063.386fe8ed-178a-455b-922e-7fa375e97b1a.f6e96abe-99f0-4043-baaa-5cc445549cf3",
         "https://store-images.s-microsoft.com/image/apps.18504.13891464908023063.386fe8ed-178a-455b-922e-7fa375e97b1a.d860d881-4f34-43e2-bb2e-aa2191b791b8"
@@ -7578,7 +7578,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 2428956672,
+      "maxInstallSize": 2467987456,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/brawlhalla/C3B1V55CDL0C"
     },
@@ -9659,7 +9659,7 @@
           "recommended": "x64"
         },
         {
-          "title": "Gráficos",
+          "title": "Gr��ficos",
           "minimum": "GTX 1060",
           "recommended": ""
         },
@@ -11774,7 +11774,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 106513444864,
+      "maxInstallSize": 106978693120,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/cricket-26-the-official-game-of-the-ashes/9N6JF50HZFW9"
     },
@@ -11822,6 +11822,7 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Xbox One X mejorado",
+        "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
@@ -11869,7 +11870,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 5016309760,
+      "maxInstallSize": 5018042368,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/crimson-skies-high-road-to-revenge/C4B8XR1LCXR5"
     },
@@ -14756,7 +14757,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 29669052416,
+      "maxInstallSize": 30245998592,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/disney-dreamlight-valley/9NSF0BGH8D86"
     },
@@ -16107,7 +16108,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 3320717312,
+      "maxInstallSize": 3321004032,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/dumpster-gang/9NT0WK0QG9P2"
     },
@@ -16705,7 +16706,7 @@
       "hasDiscount": true,
       "discountPercent": 90,
       "rating": 2.3,
-      "ratingCount": 37,
+      "ratingCount": 38,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -17080,10 +17081,10 @@
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.34939.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.658675e4-0cc9-49d2-ad7e-36806273c18b",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.56482.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.48049bee-e944-4c07-b6b2-b54eb88bc72a",
       "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.59770.14482779342641040.02481d8b-86a1-4692-bd4d-b8ffc341a12b.581555ca-1519-4dba-b2df-6d0822bdd359",
         "https://store-images.s-microsoft.com/image/apps.63022.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.3473be1a-0fe5-4bdc-9a83-0215f7f349f2",
         "https://store-images.s-microsoft.com/image/apps.17562.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.d076cfc3-b386-420c-b960-1135506082c6",
-        "https://store-images.s-microsoft.com/image/apps.52694.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.988a735b-a865-4cc4-89a0-118a52720132",
-        "https://store-images.s-microsoft.com/image/apps.52480.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.bb45112b-9419-4f08-9e89-e1c269dd8afc"
+        "https://store-images.s-microsoft.com/image/apps.52694.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.988a735b-a865-4cc4-89a0-118a52720132"
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/2aa6d5e0-bcef-426f-91b8-31c2361a32e6-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "Riders Republic Skate",
@@ -17450,7 +17451,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 62095826944,
+      "maxInstallSize": 62117367808,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/enlisted/9NHKL695M9F2"
     },
@@ -17517,7 +17518,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 62096875520,
+      "maxInstallSize": 62118408192,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/enlisted-xbox-one/9PF432CVQBXT"
     },
@@ -18515,7 +18516,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 1585,
+      "ratingCount": 1586,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -18642,7 +18643,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 124050407424,
+      "maxInstallSize": 124050198528,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/fallout-76/BS6WJ2L56B10"
     },
@@ -18738,7 +18739,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 124297023488,
+      "maxInstallSize": 124296900608,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/fallout-76-pc/9NKGNMNK3K3Z"
     },
@@ -19946,8 +19947,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.9,
-      "ratingCount": 24,
+      "rating": 4,
+      "ratingCount": 25,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -21360,7 +21361,7 @@
           "recommended": ""
         }
       ],
-      "maxInstallSize": 9144700928,
+      "maxInstallSize": 9173721088,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/football-manager-27/9N4NKMXDZCX6"
     },
@@ -21863,7 +21864,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4666,
+      "ratingCount": 4669,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -21893,7 +21894,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 96170196992,
+      "maxInstallSize": 96169943040,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/fortnite/BT5P2X999VH2"
     },
@@ -22024,7 +22025,7 @@
       "hasDiscount": true,
       "discountPercent": 25,
       "rating": 4.1,
-      "ratingCount": 393,
+      "ratingCount": 392,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -22373,17 +22374,20 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 5,
-      "ratingCount": 3,
+      "rating": 4.8,
+      "ratingCount": 4,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
       "interactiveDescriptions": [],
       "capabilities": [
         "Multijugador multiplataforma de Xbox",
+        "4K Ultra HD",
         "Un jugador",
         "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox"
+        "Cooperación multiplataforma de Xbox",
+        "Optimizado para Xbox Series X|S",
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -22402,7 +22406,7 @@
           "recommended": ""
         }
       ],
-      "maxInstallSize": 14165430272,
+      "maxInstallSize": 14165504000,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/f-tbol-freestyle-2-edici-n-standard/9N40V65R2R3R"
     },
@@ -22450,6 +22454,7 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Xbox One X mejorado",
+        "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
@@ -23355,7 +23360,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 589,
+      "ratingCount": 590,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -25588,7 +25593,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 74948816896,
+      "maxInstallSize": 79626670080,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/halo-campaign-evolved-standard-edition/9N6J4RNFPKKL"
     },
@@ -25960,8 +25965,8 @@
       "currency": "EUR",
       "hasDiscount": true,
       "discountPercent": 15,
-      "rating": 4,
-      "ratingCount": 8,
+      "rating": 4.1,
+      "ratingCount": 9,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -26295,7 +26300,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 356,
+      "ratingCount": 357,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -27334,7 +27339,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 487,
+      "ratingCount": 488,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -27487,7 +27492,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 15497306112,
+      "maxInstallSize": 15447388160,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/hope-in-the-city/9P1S707BPW6W"
     },
@@ -32624,7 +32629,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52144,
+      "ratingCount": 52150,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32703,7 +32708,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 5356,
+      "ratingCount": 5357,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -33143,7 +33148,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 16085,
+      "ratingCount": 16087,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33338,7 +33343,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 61816,
+      "ratingCount": 61820,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -34570,7 +34575,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 31,
+      "ratingCount": 32,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -37217,7 +37222,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.6,
-      "ratingCount": 929,
+      "ratingCount": 930,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -38585,7 +38590,7 @@
       "hasDiscount": true,
       "discountPercent": 35,
       "rating": 4.7,
-      "ratingCount": 38,
+      "ratingCount": 39,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -39743,7 +39748,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.7,
-      "ratingCount": 21,
+      "ratingCount": 22,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -39834,7 +39839,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 68,
+      "ratingCount": 69,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -41062,7 +41067,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 12985122816,
+      "maxInstallSize": 12984168448,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/rematch/9N5K7HWXL4Q6"
     },
@@ -41955,10 +41960,10 @@
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.34939.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.658675e4-0cc9-49d2-ad7e-36806273c18b",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.56482.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.48049bee-e944-4c07-b6b2-b54eb88bc72a",
       "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.59770.14501696194323418.dfb96fe6-eb1f-4049-897c-d67c4f4e7711.8028fafe-e946-4c5a-96f6-a30b07598485",
         "https://store-images.s-microsoft.com/image/apps.63022.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.3473be1a-0fe5-4bdc-9a83-0215f7f349f2",
         "https://store-images.s-microsoft.com/image/apps.17562.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.d076cfc3-b386-420c-b960-1135506082c6",
-        "https://store-images.s-microsoft.com/image/apps.52694.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.988a735b-a865-4cc4-89a0-118a52720132",
-        "https://store-images.s-microsoft.com/image/apps.52480.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.bb45112b-9419-4f08-9e89-e1c269dd8afc"
+        "https://store-images.s-microsoft.com/image/apps.52694.14501696194323418.a10bcd38-e545-4ad0-af0a-a77518bae589.988a735b-a865-4cc4-89a0-118a52720132"
       ],
       "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14501696194323418/86d5935c-8008-44ae-b3f5-ff4e17e74cf7/manifest.m3u8",
       "videoCaption": "Gameplay Trailer",
@@ -42835,7 +42840,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 56783519744,
+      "maxInstallSize": 57103044608,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/runescape-dragonwilds/9P402RWR63H4"
     },
@@ -43589,7 +43594,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 65647939584,
+      "maxInstallSize": 66163777536,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/sea-of-thieves-2026-edition/9P2N57MC619K"
     },
@@ -44739,8 +44744,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.4,
-      "ratingCount": 21,
+      "rating": 3.3,
+      "ratingCount": 22,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -44877,7 +44882,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.4,
-      "ratingCount": 79,
+      "ratingCount": 80,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -45411,7 +45416,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 2601619456,
+      "maxInstallSize": 2596651008,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/speedrunners-2-king-of-speed/9PPKR9N31BW6"
     },
@@ -46350,7 +46355,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 1851,
+      "ratingCount": 1852,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -46744,7 +46749,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 5171486720,
+      "maxInstallSize": 5349535744,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/starseeker-astroneer-expeditions-game-preview/9NTZH69PZSH0"
     },
@@ -46939,7 +46944,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 35,
+      "ratingCount": 36,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -47112,7 +47117,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 17222524928,
+      "maxInstallSize": 17222471680,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/subnautica-2-game-preview/9PJPCB188SVG"
     },
@@ -48223,7 +48228,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 3989291008,
+      "maxInstallSize": 3988979712,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/tears-of-metal-versi-n-preliminar-del-juego/9PN8M16GG8M4"
     },
@@ -49522,6 +49527,7 @@
       "capabilities": [
         "Un jugador",
         "Xbox One X mejorado",
+        "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
@@ -49569,7 +49575,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 1633636352,
+      "maxInstallSize": 1654775808,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-elder-scrolls-iii-morrowind/BXVCFBJBNS17"
     },
@@ -49614,6 +49620,7 @@
       "capabilities": [
         "Un jugador",
         "Xbox One X mejorado",
+        "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
@@ -49661,7 +49668,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 4354310144,
+      "maxInstallSize": 4375445504,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-elder-scrolls-iii-morrowind/BZ4WD43D8DTS"
     },
@@ -50586,7 +50593,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 89178165248,
+      "maxInstallSize": 79565979648,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-finals/9PGD71CMDS0Z"
     },
@@ -50701,8 +50708,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 0,
-      "ratingCount": 0,
+      "rating": 5,
+      "ratingCount": 1,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -51496,8 +51503,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 4.1,
-      "ratingCount": 17,
+      "rating": 3.9,
+      "ratingCount": 19,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -52512,6 +52519,110 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/thehunter-call-of-the-wild/9NQV7C0G1040"
     },
     {
+      "id": "9P3K1NZWSGFS",
+      "title": "There are No Ghosts at the Grand (Game Preview)",
+      "description": "Este juego es un trabajo en curso. Es posible que, con el tiempo, cambie o no cambie, o que no se lance como producto final. Compra este producto únicamente si estás satisfecho con el estado actual del juego no terminado.\n\nTe damos la bienvenida al Grand. There Are No Ghosts at the Grand es una aventura musical de reformas con tintes lovecraftianos. Restaura durante el día un hotel inglés venido a menos y enfréntate por la noche a los fantasmas que lo acechan.\n\nSomos un pequeño equipo independiente que está dando vida a esta ambiciosa historia, capítulo a capítulo. La versión Game Preview incluye las misiones iniciales del primer capítulo. Tenemos previsto añadir más misiones durante los próximos meses y publicar los dos capítulos finales en 2027.\n\nPuede que encuentres errores, funciones que siguen en desarrollo o problemas de rendimiento, como bajadas puntuales de la tasa de fotogramas. Trabajamos para mejorar el juego con cada actualización y nos encantaría que nos acompañaras en este viaje. Si disfrutas de tu estancia, deja una reseña y cuéntanos qué te ha parecido.\n\nHereda un hotel inglés en ruinas y restáuralo de día mientras combates fantasmas de noche. Con un gato sarcástico, una herramienta eléctrica parlante y una trama sobrenatural llena de giros, este misterio musical no se parece a ningún otro. ¿Lograrás mantenerlo todo en pie mientras todo a tu alrededor se viene abajo?\n\nVisita https://discord.com/invite/vkRUFjASfd para obtener detalles completos sobre el estado más reciente del juego, así como para proporcionar comentarios y notificar problemas.",
+      "shortDescription": "",
+      "developer": "Friday Sundae",
+      "publisher": "Friday Sundae",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.31723.14537078577457345.0fcf6a73-a662-4389-b78d-b9ae8f713f76.bb8f1ec4-72cd-44d1-b4c7-071eb58a8120",
+      "heroImage": "",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.26158.14537078577457345.1d2fcb46-63ab-49c6-91cb-f33ad3633df8.523e6b57-d8ba-464e-a7cf-024d1d558dba"
+      ],
+      "videoUrl": "",
+      "videoCaption": "",
+      "releaseDate": "9998-12-30",
+      "categories": [
+        "Simulación",
+        "Música",
+        "Acción y aventura",
+        "Niños y familia",
+        "Puzles y curiosidades",
+        "Otros",
+        "Herramientas"
+      ],
+      "tiers": [
+        "pc",
+        "ultimate"
+      ],
+      "platform": "pc",
+      "price": 23.99,
+      "msrp": 23.99,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 0,
+      "ratingCount": 0,
+      "ageRating": 12,
+      "pegiRating": "PEGI 12",
+      "pegiDescription": "Apropiado a partir de 12 años",
+      "interactiveDescriptions": [],
+      "capabilities": [
+        "HDR10",
+        "Un jugador",
+        "60 fps +",
+        "Sonido espacial",
+        "Mouse y teclado de la consola",
+        "Cosas guardadas en la nube de Xbox"
+      ],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 18362.0 or higher",
+          "recommended": "Windows 10 version 18362.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        },
+        {
+          "title": "Gráficos",
+          "minimum": "Nvidia GTX 2060, AMD Radeon RX 6600",
+          "recommended": "Nvidia RTX 3080, AMD Radeon RX 7700XT"
+        },
+        {
+          "title": "Procesador",
+          "minimum": "Intel i5 (8th gen), AMD Ryzen 5 3600",
+          "recommended": "Intel i7 (8th gen), AMD Ryzen 7 3700X"
+        },
+        {
+          "title": "DirectX",
+          "minimum": "API de DirectX 12, nivel de característica de hardware 11",
+          "recommended": "API de DirectX 12, nivel de característica de hardware 11"
+        },
+        {
+          "title": "Memoria",
+          "minimum": "12 GB",
+          "recommended": "16 GB"
+        },
+        {
+          "title": "Memoria de vídeo",
+          "minimum": "8 GB",
+          "recommended": "10 GB"
+        },
+        {
+          "title": "Teclado",
+          "minimum": "",
+          "recommended": "Teclado integrado"
+        },
+        {
+          "title": "Mouse",
+          "minimum": "",
+          "recommended": "Mouse integrado"
+        },
+        {
+          "title": "Controladora",
+          "minimum": "",
+          "recommended": "Controladora de Xbox"
+        }
+      ],
+      "maxInstallSize": 15719424000,
+      "hasAddOns": false,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/there-are-no-ghosts-at-the-grand-game-preview/9P3K1NZWSGFS"
+    },
+    {
       "id": "9NWWL1CBWFCG",
       "title": "Thronefall",
       "description": "Thronefall es un juego de estrategia minimalista en el que construyes un humilde reino de día y lo defiendes de noche. Equilibra economía y defensa fortificando murallas, reclutando tropas y cargando en persona a la batalla para proteger tu bastión ante incesantes oleadas de atacantes.\n\nPerfecto para sesiones rápidas o maratones de fortificación, sumérgete en un nuevo giro del género «tower defense» simplificado y de una rejugabilidad infinita.\n\nESTRATEGIA MINIMALISTA\n• 10 mapas. Desde las montañas de Nordfels hasta el vibrante Wildbach, progresa por una serie de mapas con distintos terrenos, meteorología, enemigos, edificios y desafíos.\n• 9 armas desbloqueables. En tu rol de rey guerrero, toma un arma para llevar al combate, desde el hacha de batalla hasta la varita de sangre.\n• Más de 50 ventajas desbloqueables. Elige hasta 5 ventajas que ofrecen ciertos beneficios, y modificadores opcionales para aumentar la dificultad.\n\nCONSTRUYE DE DÍA\n• Protege tu reino con murallas, barricadas, santuarios y torres.\n• Expande tu economía con casas, puentes, minas de oro, puertos, molinos y campos. Estos edificios te proporcionan oro cada mañana... si sobreviven.\n• Investiga mejoras con el centro del castillo, el herrero y la forja real.\n• Desarrolla tu ejército con cuarteles, campos de tiro con arco y cuarteles de héroes. Tus tropas incluyen caballeros, berserkers, ballesteros, arqueros de fuego y héroes especiales como gólems y magos.\n\nDEFIÉNDETE DE NOCHE\n• Cuando cae la noche, una sucesión de enemigos cada vez más poderosos amenaza con arrasar tu reino. El sol solo saldrá cuando hayan muerto.\n• Desde caballeros de barril de madera y magos voladores hasta ogros, babazas, avispas y catapultas, estas tierras están repletas de peligros.\n• Si el centro de tu castillo es destruido, pierdes.\n• Como rey que eres, lidera la vanguardia y defiende tu pequeño reino hasta que veas salir el sol.",
@@ -52658,7 +52769,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 1989574656,
+      "maxInstallSize": 1989570560,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/tiny-bookshop/9ND19JDMBS3R"
     },
@@ -54193,7 +54304,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 8602071040,
+      "maxInstallSize": 8636440576,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/trailmakers/9NSFGM8J6MBJ"
     },
@@ -55390,7 +55501,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.9,
-      "ratingCount": 83,
+      "ratingCount": 84,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -56290,7 +56401,7 @@
           "recommended": "6 GB"
         }
       ],
-      "maxInstallSize": 13798211584,
+      "maxInstallSize": 13798068224,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/void-breaker/9N9K5QP9G3GL"
     },
@@ -57052,8 +57163,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 4,
-      "ratingCount": 24,
+      "rating": 3.8,
+      "ratingCount": 28,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -57092,7 +57203,7 @@
           "recommended": ""
         }
       ],
-      "maxInstallSize": 1646817280,
+      "maxInstallSize": 1698795520,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-survivors/9MZZWGTF7V65"
     },
@@ -57156,7 +57267,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 104589955072,
+      "maxInstallSize": 104601698304,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-vermintide-2/BXZWT67JBZJH"
     },
@@ -58306,7 +58417,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 381966696448,
+      "maxInstallSize": 382035427328,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/where-winds-meet/9N76QGDS5GJR"
     },
