@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-09T22:50:52.594Z",
+  "updatedAt": "2026-12-11T00:49:11.860Z",
   "market": "ES",
   "language": "es-ES",
-  "totalGames": 813,
+  "totalGames": 817,
   "counts": {
     "essential": 133,
-    "premium": 563,
-    "pc": 481,
-    "ultimate": 716,
-    "total": 813
+    "premium": 567,
+    "pc": 485,
+    "ultimate": 720,
+    "total": 817
   },
   "categories": [
     "Acción y aventura",
@@ -256,8 +256,8 @@
       "currency": "EUR",
       "hasDiscount": true,
       "discountPercent": 50,
-      "rating": 3.6,
-      "ratingCount": 48,
+      "rating": 3.5,
+      "ratingCount": 49,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -1677,7 +1677,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 40107048960,
+      "maxInstallSize": 45475962880,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/aniimo/9PK8PHLCQDF6"
     },
@@ -2006,11 +2006,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 49.99,
+      "price": 19.99,
       "msrp": 49.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 60,
       "rating": 3.4,
       "ratingCount": 22,
       "ageRating": 12,
@@ -2065,8 +2065,8 @@
       "shortDescription": "ARC Raiders es un nuevo juego multijugador de aventura y extracción ambientado en un mortífero planeta Tierra del futuro devastado por una misteriosa amenaza mecánica llamada ARC.",
       "developer": "Embark Studios",
       "publisher": "Embark Studios",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.24046.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.5d411d7a-0d08-43d0-bb5d-84d1957f2cec",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.27334.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.830ae30a-ed62-4ff4-ab66-5ede4fdbc50c",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.40178.13550041517005289.7fadc0f3-d2fc-4247-87c6-e0770d2479e6.cd23d778-5a71-4b01-aabc-291325fd514d",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.43564.13550041517005289.7fadc0f3-d2fc-4247-87c6-e0770d2479e6.75d72fc9-112c-4792-9667-baf6cb208d8d",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.37568.13550041517005289.7f3b0841-0084-4cae-88f4-8996d95d574f.d469cf0c-42c3-4520-8f06-e296a73b5576",
         "https://store-images.s-microsoft.com/image/apps.24731.13550041517005289.7f3b0841-0084-4cae-88f4-8996d95d574f.9904ba64-d2ec-4c69-aa88-caaf3906a8f9",
@@ -2092,7 +2092,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.5,
-      "ratingCount": 261,
+      "ratingCount": 262,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -2175,11 +2175,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 44.99,
+      "price": 11.24,
       "msrp": 44.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 2.2,
       "ratingCount": 414,
       "ageRating": 16,
@@ -2624,11 +2624,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 29.99,
+      "price": 7.49,
       "msrp": 29.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.6,
       "ratingCount": 354,
       "ageRating": 16,
@@ -2836,7 +2836,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21202,
+      "ratingCount": 21203,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -3817,8 +3817,7 @@
         "Multijugador en línea  (2-4)",
         "Un jugador",
         "60 fps +",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -4145,8 +4144,7 @@
         "HDR10",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -4450,8 +4448,7 @@
         "4K Ultra HD",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -4502,8 +4499,7 @@
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -5294,11 +5290,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 34.99,
+      "price": 5.24,
       "msrp": 34.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 85,
       "rating": 4.5,
       "ratingCount": 441,
       "ageRating": 18,
@@ -5447,8 +5443,7 @@
         "Compras en del juego (incluye artículos aleatorios)"
       ],
       "capabilities": [
-        "Multijugador en línea  (4-64)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (4-64)"
       ],
       "systemRequirements": [
         {
@@ -5457,7 +5452,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 41174777856,
+      "maxInstallSize": 41143689216,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/battlefield-4/BP15SF17LH13"
     },
@@ -5925,11 +5920,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 19.99,
+      "price": 4.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.2,
       "ratingCount": 201,
       "ageRating": 7,
@@ -6512,6 +6507,209 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/beyond-these-stars/9N4ZMKC3GX4M"
     },
     {
+      "id": "BP8T903FZL2X",
+      "title": "BioShock 2: Legacy Edition",
+      "description": "BioShock 2: Legacy Edition incluye BioShock 2 Remastered, las actualizaciones de Legacy Edition indicadas a continuación y todo el contenido descargable para un jugador posterior al lanzamiento, incluidos Guarida de Minerva y Las pruebas del protector.\n\nActualizaciones de la Legacy Edition:\n• Periódicos y diarios coleccionables que amplían el trasfondo de la historia\n• Nuevos logros\n• Compatibilidad con 60 FPS y resolución de hasta 4K\n• Optimizaciones técnicas y mejoras de jugabilidad\n\nRecompensas de cuenta de 2K:\n• Modelos de arma \"Oro reluciente\" con cuenta de 2K*\n• Modelos de arma \"Municiones atemporales\" al suscribirse al boletín con la cuenta de 2K**\n\nVuelve a visitar la ciudad submarina de Rapture en esta secuela del icónico FPS, ambientada ocho años después de los eventos del primer BioShock.\n\nMira a través de los ojos del sujeto Delta, un prototipo de Big Daddy mutado en una misión de vida o muerte para rescatar a su Little Sister, Eleanor. Es el año 1968 y gran parte de la fracturada sociedad de Rapture se ha unido a un culto colectivista liderado por la persuasiva Dra. Sofia Lamb. Usa una gama de poderes de plásmidos nuevos y ya conocidos, enfréntate a enemigos más mortíferos y atraviesa el interior art déco de Rapture hasta el fondo del océano, mientras te persigue la próxima generación de protectoras creadas con bioingeniería: las Big Sisters.\n\nREGRESA A UNA RAPTURE EN CONSTANTE EVOLUCIÓN\nSé testigo de la metamorfosis que Sofia Lamb y sus seguidores desataron en la ciudad. Después de que en 1960 el descenso de Jack cambiara a Rapture para siempre, la Dra. Lamb aprovechó la oportunidad para llenar un vacío de poder dejado por los visionarios fundadores de la ciudad. Ábrete camino por una distopía aún más decadente y enfréntate a tus homólogos Big Daddy, a las mortales Big Sisters y a oleadas de splicers fieles a Lamb, aún más peligrosos por compartir un propósito superior.\n\nUSA LA DOBLE EMPUÑADURA COMO UN TEMIBLE BIG DADDY\nEn la piel del sujeto Delta, el Big Daddy original que logró vincularse con éxito a una Little Sister, defiéndete de los depredadores de Rapture con un arsenal mejorado de plásmidos y armas. Empuña simultáneamente un arma y un plásmido por primera vez en la saga, o enfunda tu arma de fuego para equipar la icónica perforadora de mano y pulverizar a los enemigos. Coloca trampas, usa herramientas recuperadas como letales armas improvisadas y aprovecha tu monstruosa fuerza para destruir a tus enemigos como ningún habitante de la superficie podría.\n\nENFRÉNTATE A BIG SISTERS PERSISTENTES\nAlgunas Little Sisters han crecido y han aprendido bien de sus defensores Big Daddy. Estas nuevas e impredecibles adversarias siguen tus movimientos por Rapture. Te vigilan atentamente a través de las viseras de sus oscuras y estilizadas escafandras mientras buscas, salvas o cosechas a sus hermanas pequeñas. Incluso el sujeto Delta es superado por la agilidad inhumana de las Big Sisters, que pueden aprovechar para atacarte por sorpresa en cualquier momento en épica y dinámicas batallas.\n\nDESCUBRE MÁS SOBRE RAPTURE Y SOBREVIVE A LOS ASALTOS DE LOS SPLICERS\nBusca un superordenador conocido como el Pensador y explora regiones inéditas de Rapture en Guarida de Minerva, una historia independiente muy aclamada. Sobrevive a oleadas de splicers sedientos de ADAM en Las pruebas de protector, mientras despliegas tácticamente armas especializadas y equipamientos de plásmidos para proteger a las Little Sisters a toda costa.\n\nDESCUBRE NUEVAS HISTORIAS ENTRE LAS RUINAS DECADENTES DE RAPTURE\nAdéntrate aún más en el mundo de BioShock 2 con la Legacy Edition. Busca diarios personales y recortes de periódicos que cuentan la historia de los supervivientes de Rapture mientras se adaptan al nuevo orden creado por el ascenso de Sofia Lamb. Ponte a prueba con nuevos logros inspirados por los fans, como completar el juego entero sin disparar ni una sola bala.\n\n* Las recompensas de modelos de arma \"Oro reluciente\" requieren una cuenta de 2K vinculada al juego. Una por cuenta de 2K. Nulo donde esté prohibido.\n** Las recompensas de modelos de arma \"Municiones atemporales\" requieren suscripción a boletines y mensajes promocionales relacionados con la franquicia BioShock de 2K y sus afiliados utilizando tu cuenta de 2K. Una por cuenta de 2K. Nulo donde esté prohibido. Sujeto a términos.",
+      "shortDescription": "Regresa a una Rapture transformada y enfréntate a terrores aún más profundos en esta secuela del clásico juego de disparos en primera persona.",
+      "developer": "2K Boston, 2K Australia, Blind Squirrel",
+      "publisher": "2K",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.6142.68428394162202703.0dbea067-d60e-461d-93c4-1d77dea1cd2a.e413d8b5-c95c-4c3a-9272-c59b61e788be",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.52747.68428394162202703.0dbea067-d60e-461d-93c4-1d77dea1cd2a.4ded54b3-144a-4f3d-8118-1c0bac126f43",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.41959.68428394162202703.a373fb20-43f8-4ced-94bf-35a965fd7e51.060bfea3-0e6c-4504-b167-3a1562b2d326",
+        "https://store-images.s-microsoft.com/image/apps.18390.68428394162202703.a373fb20-43f8-4ced-94bf-35a965fd7e51.4a0c5de4-7ee7-4224-a7ef-7e5f0899337b",
+        "https://store-images.s-microsoft.com/image/apps.34301.68428394162202703.a373fb20-43f8-4ced-94bf-35a965fd7e51.2ad2e77c-d7ff-44ec-9967-65a8ec56c16b",
+        "https://store-images.s-microsoft.com/image/apps.35392.68428394162202703.a373fb20-43f8-4ced-94bf-35a965fd7e51.aa97c993-9550-40b8-8d94-5d5c9d02270a"
+      ],
+      "videoUrl": "",
+      "videoCaption": "",
+      "releaseDate": "2016-09-16",
+      "categories": [
+        "Shooter"
+      ],
+      "tiers": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "platform": "both",
+      "price": 19.99,
+      "msrp": 19.99,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 4,
+      "ratingCount": 44,
+      "ageRating": 18,
+      "pegiRating": "PEGI 18",
+      "pegiDescription": "Apropiado a partir de 18 años",
+      "interactiveDescriptions": [
+        "Incluye compras"
+      ],
+      "capabilities": [
+        "4K Ultra HD",
+        "HDR10",
+        "Un jugador",
+        "Xbox One X mejorado",
+        "Logros de Xbox",
+        "Presencia de Xbox",
+        "Clubs de Xbox",
+        "Cosas guardadas en la nube de Xbox",
+        "Xbox Play Anywhere"
+      ],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 18362.0 or higher",
+          "recommended": "Windows 10 version 18362.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        }
+      ],
+      "maxInstallSize": 23086080000,
+      "hasAddOns": false,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/bioshock-2-legacy-edition/BP8T903FZL2X"
+    },
+    {
+      "id": "BTC8BR7V276X",
+      "title": "BioShock Infinite: Legacy Edition",
+      "description": "BioShock Infinite: Legacy Edition incluye el juego base, las actualizaciones de Legacy Edition indicadas a continuación y todo el contenido descargable posterior al lanzamiento, incluidos Panteón marino - episodios 1 y 2, Enfrentamiento en las nubes, el paquete especial Early Bird y el paquete El mejor lote de Columbia.\n\nActualizaciones de la Legacy Edition:\n• Periódicos y diarios coleccionables que amplían la historia\n• Nuevos logros\n• Compatible con 60 FPS y resolución de hasta 4K\n• Optimizaciones técnicas y mejoras de jugabilidad\n\nRecompensas de cuenta de 2K:\n• Modelos de arma \"Oro reluciente\" con la cuenta de 2K*\n• Modelos de arma \"Municiones atemporales\" al suscribirse al boletín con la cuenta de 2K**\n\nExplora el inolvidable FPS ambientado en Columbia, una ciudad que flota entre las nubes.\n\nPara salvarse de una deuda que amenaza su vida, el investigador privado Booker DeWitt debe infiltrarse en la metrópolis aérea de Columbia y rescatar a Elizabeth, una misteriosa mujer con el poder de desgarrar el tejido de la realidad. Ha estado encarcelada desde la infancia bajo la atenta mirada del colosal Songbird, y su captor, Zachary Hale Comstock, está convencido de que sus habilidades harán realidad su visión del sueño americano. Surca los cielos en aerocarriles que desafían la gravedad, usa una variedad de armas de fuego y poderes extraordinarios otorgados por los vigorizadores, y únete a Elizabeth en una lucha desesperada por la salvación.\n\nDESCUBRE EL CORAZÓN OSCURO DE UNA CIUDAD FLOTANTE\nColumbia es una ciudad sin igual en 1912, mantenida en el aire por milagros tecnológicos y la veneración de los Padres Fundadores de Estados Unidos. Aunque los pintorescos parques y el patriotismo jubiloso pacifican a las masas, la secesión de Columbia de los Estados Unidos cimentó los viejos desequilibrios de poder y el fanatismo se ha extendido como un cáncer. Cuando Booker llega, Columbia es un estado policial al borde de la guerra civil. No pasará mucho tiempo antes de que las calles estén llenas de fanáticos armados y abominaciones mecánicas dispuestas a morir por una causa, ya sea la autoridad militante de los Fundadores o la violenta rebelión de Vox Populi.\n\nSURCA LAS NUBES EN COMBATES DE ALTOS VUELOS\nSalta a los aerocarriles metálicos suspendidos que conectan los barrios flotantes de Columbia para explorar nuevas alturas, esquivar el peligro inminente y desatar una lluvia de balas a gran velocidad. Como veterano del ejército de los Estados Unidos, Booker se siente cómodo usando la amplia variedad de armas de fuego que alimentan los disturbios en las calles. Pero nada podía prepararlo para las espantosas transformaciones y los poderes sobrenaturales derivados de los vigorizadores, que permiten lanzar bolas de fuego desde manos calcinadas, comandar cuervos asesinos, lanzar rayos eléctricos y más.\n\nALÍATE CON ELIZABETH E IGUALA LAS FUERZAS\nLiberar a Elizabeth del cautiverio es solo el principio. Si quieres escapar con vida de Columbia, tendréis que luchar codo con codo y aprovechar las habilidades de ella. En momentos más tranquilos, Elizabeth se maravilla con entornos desconocidos y busca objetos útiles. Durante el combate, sus poderes sobrenaturales también pueden ayudar a cambiar el rumbo de formas extraordinarias.\n\nEXPERIMENTA PANTEÓN MARINO Y ENFRENTAMIENTO EN LAS NUBES\nVisita la ciudad submarina de Rapture un año antes de los eventos de BioShock en Panteón Marino, una expansión esencial de dos partes protagonizada por versiones alternativas de Booker y Elizabeth, inspiradas en el cine negro. Demuestra tu destreza en el combate y completa los desafíos de Enfrentamiento en las nubes para desbloquear contenido del 'cómo se hizo'.\n\nDESCUBRE NUEVAS HISTORIAS EN LAS CALLES DE COLUMBIA\nAdéntrate aún más en el mundo de BioShock Infinite con la Legacy Edition. Rastrea diarios personales y recortes de periódicos que ahondan en las injusticias que se propagan por las entrañas de Columbia. Ponte a prueba con nuevos logros inspirados por los fans, como completar el juego entero sin disparar ni una sola bala.\n\n* Las recompensas de modelos de arma \"Oro reluciente\" requieren una cuenta de 2K vinculada al juego. Una por cuenta de 2K. Nulo donde esté prohibido.\n** Las recompensas de modelos de arma \"Municiones atemporales\" requieren suscripción a boletines y mensajes promocionales relacionados con la franquicia BioShock de 2K y sus afiliados utilizando tu cuenta de 2K. Una por cuenta de 2K. Nulo donde esté prohibido. Sujeto a términos.",
+      "shortDescription": "Sé testigo de la belleza y el horror que mantienen a flote la ciudad voladora de Columbia en este emocionante juego de disparos en primera persona, en el que tu desesperada misión de rescate cambiará la realidad.",
+      "developer": "Blind Squirrel Games",
+      "publisher": "2K",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.36555.70803643320167611.124bf4f3-f51d-4a9a-8d86-d75f1b18776e.84757452-014f-4196-a702-6f49a8e7975d",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.20110.70803643320167611.124bf4f3-f51d-4a9a-8d86-d75f1b18776e.2fc1a4d2-ad35-4163-8a6e-351bd1e1e3fd",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.35980.70803643320167611.dce9ac4e-ba95-42fc-8bbc-b6be6f455020.3d6308c1-7916-4a81-a3b1-2b9cab5db5a2",
+        "https://store-images.s-microsoft.com/image/apps.30151.70803643320167611.dce9ac4e-ba95-42fc-8bbc-b6be6f455020.4aed3dfb-0d78-41c6-b096-4db1e2f1855d",
+        "https://store-images.s-microsoft.com/image/apps.57874.70803643320167611.dce9ac4e-ba95-42fc-8bbc-b6be6f455020.447f031d-47cf-45e0-a643-d62c13e87dee",
+        "https://store-images.s-microsoft.com/image/apps.2757.70803643320167611.dce9ac4e-ba95-42fc-8bbc-b6be6f455020.475711cd-bb66-4427-81ca-fd72c1d988f8"
+      ],
+      "videoUrl": "",
+      "videoCaption": "",
+      "releaseDate": "2016-09-16",
+      "categories": [
+        "Shooter"
+      ],
+      "tiers": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "platform": "both",
+      "price": 19.99,
+      "msrp": 19.99,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 4.3,
+      "ratingCount": 54,
+      "ageRating": 18,
+      "pegiRating": "PEGI 18",
+      "pegiDescription": "Apropiado a partir de 18 años",
+      "interactiveDescriptions": [
+        "Incluye compras"
+      ],
+      "capabilities": [
+        "4K Ultra HD",
+        "HDR10",
+        "Un jugador",
+        "Xbox One X mejorado",
+        "Logros de Xbox",
+        "Presencia de Xbox",
+        "Clubs de Xbox",
+        "Cosas guardadas en la nube de Xbox",
+        "Xbox Play Anywhere"
+      ],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 18362.0 or higher",
+          "recommended": "Windows 10 version 18362.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        }
+      ],
+      "maxInstallSize": 47014060032,
+      "hasAddOns": false,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/bioshock-infinite-legacy-edition/BTC8BR7V276X"
+    },
+    {
+      "id": "BNCBCS5RJWH7",
+      "title": "BioShock: Legacy Edition",
+      "description": "BioShock: Legacy Edition incluye BioShock Remastered, las actualizaciones de Legacy Edition indicadas a continuación y todo el contenido descargable posterior al lanzamiento, incluidas las Salas de desafíos y el paquete de plásmidos.\n\nActualizaciones de la Legacy Edition:\n• Periódicos y diarios coleccionables que amplían el trasfondo de la historia\n• Nuevos logros\n• Compatibilidad con 60 FPS y resolución de hasta 4K\n• Optimizaciones técnicas y mejoras de jugabilidad\n\nRecompensas de la cuenta de 2K:\n• Modelos de arma \"Oro reluciente\" con cuenta de 2K*\n• Modelos de arma \"Municiones atemporales\" al suscribirse al boletín con una cuenta de 2K**\n\nExplora el FPS atemporal ambientado en la ciudad submarina de Rapture.\n\nAndrew Ryan imaginó Rapture como una utopía de libre mercado, donde el artista no temería al censor y el científico no estaría limitado por una moral trivial. Ahora la ciudad ha mutado en una pesadilla viviente. En medio de las ruinas anegadas, los splicers adictos al ADAM cazan a las Little Sisters que están indefensas sin sus enormes guardianes Big Daddy. Tu supervivencia depende de tu rapidez mental, del armamento recuperado y de los poderes sobrehumanos que otorgan los plásmidos capaces de reescribir el ADN. Para vencer a los monstruos de Rapture, debes convertirte en uno.\n\nDESCUBRE LA VERDAD OCULTA TRAS LA RUINA DE RAPTURE\nExplora las traicioneras profundidades y la trágica decadencia de una ciudad antaño gloriosa tras caer en la locura en 1959. La magnífica arquitectura art déco de Rapture y su grandiosa iconografía son un recordatorio de la magnitud de su caída, mientras las masas mutadas se aferran a la vida por cualquier medio. Splicers sedientos de sangre buscan su próxima dosis, los Big Daddies con escafandras desgarran carne y hueso con taladros gigantescos y remachadoras modificadas, y las defensas mecanizadas de Rapture siguen preparadas para detener a los intrusos.\n\nDISPARA A MATAR Y MODIFICA TU ADN PARA SOBREVIVIR\nCuando pones un pie en Rapture, estás completamente indefenso. Tendrás que conseguir poderosas armas de fuego, buscar munición e inyectarte plásmidos que te otorguen poderes si quieres escapar de esta peligrosa distopía. Con las terroríficas transformaciones biológicas inducidas por los plásmidos, tienes en tu mano electrocutar a los agresores con rayos, incendiar enemigos con solo chasquear tus dedos, arrojar un enjambre de avispones que crece en la palma de tu mano, y más.\n\nBUSCA A LAS LITTLE SISTERS\nCuando no haya peligro, puede que veas a una Little Sister deambulando por los pasillos derruidos de Rapture, extrayendo el preciado ADAM de cadáveres en descomposición mientras su Big Daddy hace guardia. ¿Son niñas indefensas o monstruos descerebrados a los que no les queda ni un ápice de humanidad?\n\nPON A PRUEBA TUS HABILIDADES Y DESCUBRE CÓMO SE CREÓ LA LEYENDA\nAgudiza tus habilidades de combate y de resolución de puzles en las pruebas de la Sala de desafíos. Adéntrate en la creación de BioShock en el Museo de las ideas huérfanas, una galería interactiva que exhibe bocetos conceptuales preliminares, modelos de personajes descartados y mucho más. Busca bobinas de cine coleccionables que desbloquean vídeos con comentarios del director creativo Ken Levine y del jefe de animación Shawn Robertson.\n\nDESCUBRE NUEVAS HISTORIAS ENTRE LAS RUINAS DE RAPTURE\nAdéntrate aún más en el mundo de BioShock con la Legacy Edition. Rastrea diarios personales y recortes de periódicos que cuentan la historia de los habitantes de Rapture mientras su vida cotidiana se hundía en la depravación. Ponte a prueba con nuevos logros inspirados por los fans, como completar el juego entero sin disparar ni una sola bala.\n\n* Las recompensas de modelos de arma \"Oro reluciente\" requieren una cuenta de 2K vinculada al juego. Una por cuenta de 2K. Nulo donde esté prohibido.\n** Las recompensas de modelos de arma \"Municiones atemporales\" requieren suscripción a boletines y mensajes promocionales relacionados con la franquicia BioShock de 2K y sus afiliados utilizando tu cuenta de 2K. Una por cuenta de 2K. Nulo donde esté prohibido. Sujeto a términos.",
+      "shortDescription": "Sobrevive a la ciudad submarina de Rapture y enfréntate al verdadero coste de la ambición humana en este visionario juego de disparos en primera persona.",
+      "developer": "Blind Squirrel Games",
+      "publisher": "2K",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.57022.67843716406394594.40c7cbec-b1dd-49d3-b179-44128c970fe2.03aeab90-713c-4cdb-9afe-dc853742e849",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.12812.67843716406394594.40c7cbec-b1dd-49d3-b179-44128c970fe2.806ddcad-7f29-4fc5-a9af-629bd4d5166b",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.30151.67843716406394594.55a7c463-ddc8-4485-b916-3ac3e7aa0511.d2eedc99-2016-46d2-bff2-54576aac21c2",
+        "https://store-images.s-microsoft.com/image/apps.29029.67843716406394594.55a7c463-ddc8-4485-b916-3ac3e7aa0511.945c27b3-e1ae-43c1-8383-3bfd6202a9a3",
+        "https://store-images.s-microsoft.com/image/apps.2757.67843716406394594.55a7c463-ddc8-4485-b916-3ac3e7aa0511.12932d3b-e2c0-41d5-b831-23b217f150a8",
+        "https://store-images.s-microsoft.com/image/apps.43935.67843716406394594.55a7c463-ddc8-4485-b916-3ac3e7aa0511.fbd968d0-6411-43b8-b5f8-e53f0c10f95c"
+      ],
+      "videoUrl": "",
+      "videoCaption": "",
+      "releaseDate": "2016-09-16",
+      "categories": [
+        "Shooter"
+      ],
+      "tiers": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "platform": "both",
+      "price": 19.99,
+      "msrp": 19.99,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 3.7,
+      "ratingCount": 79,
+      "ageRating": 18,
+      "pegiRating": "PEGI 18",
+      "pegiDescription": "Apropiado a partir de 18 años",
+      "interactiveDescriptions": [
+        "Incluye compras"
+      ],
+      "capabilities": [
+        "4K Ultra HD",
+        "HDR10",
+        "Un jugador",
+        "60 fps +",
+        "120 fps",
+        "Xbox One X mejorado",
+        "Logros de Xbox",
+        "Presencia de Xbox",
+        "Clubs de Xbox",
+        "Cosas guardadas en la nube de Xbox",
+        "Xbox Play Anywhere"
+      ],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 18362.0 or higher",
+          "recommended": "Windows 10 version 18362.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        }
+      ],
+      "maxInstallSize": 23000862720,
+      "hasAddOns": false,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/bioshock-legacy-edition/BNCBCS5RJWH7"
+    },
+    {
       "id": "9NTXGKBW2HSM",
       "title": "Black Jacket",
       "description": "El juego de cartas rogue-lite inspirado en el blackjack en el que te abres camino a través del infierno, potenciando tu mazo y jugando combinaciones imposibles. \n\nBLACKJACK EVOLUCIONADO\nJuega al blackjack contra las almas inquietas que vagan por el infierno. Juegas por sus monedas, y necesitarás muchas para sobornar al barquero y escapar. Pero ten cuidado con tus apuestas, porque este no es un juego de blackjack normal:\n-Llena tu mazo con cartas poderosas.\n-Controla la mesa, modifica las reglas y supera las probabilidades.\n-Desbloquea posibilidades casi infinitas de combinaciones de cartas y estrategias con cada partida.\n-Recoge artefactos, palos de cartas y maldiciones para obtener ventaja sobre tus oponentes.\n-Conoce a tus oponentes, sus historias y a ti mismo para romper el ciclo.\n\nCARTAS PODEROSAS\nLas cartas cambiarán las reglas del juego:\n-Obliga a tu oponente a comprometerse en exceso.\n-Aumenta y disminuye el valor de sus cartas.\n-Controla su mazo o echa un vistazo al tuyo.\n-Intercambia cartas con tu oponente.\n-Descubre combinaciones secretas dentro de tu mazo.\n\nLEE A TUS OPONENTES\nAprende a leer a tus oponentes y escucha cómo se desarrolla su historia con cada encuentro:\n-Los oponentes solo se muestran a través de sus manos.\n-Familiarízate con su estilo de juego y sus maldiciones.\n-Profundiza tu relación con ellos para romper el ciclo.\n",
@@ -6545,8 +6743,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.7,
-      "ratingCount": 22,
+      "rating": 3.8,
+      "ratingCount": 23,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -8754,7 +8952,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.7,
-      "ratingCount": 112,
+      "ratingCount": 113,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -9234,7 +9432,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3,
-      "ratingCount": 179,
+      "ratingCount": 180,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -12217,11 +12415,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 29.99,
+      "price": 11.99,
       "msrp": 29.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 60,
       "rating": 3.3,
       "ratingCount": 251,
       "ageRating": 18,
@@ -12285,11 +12483,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 19.99,
+      "price": 7.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 60,
       "rating": 3.5,
       "ratingCount": 174,
       "ageRating": 18,
@@ -12670,9 +12868,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -12718,9 +12914,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -13332,7 +13526,7 @@
     {
       "id": "9N66JJQFX3RX",
       "title": "Descenders Next (Versión preliminar del juego)",
-      "description": "Este juego es un trabajo en curso. Es posible que, con el tiempo, cambie o no cambie, o que no se lance como producto final. Compra este producto únicamente si estás satisfecho con el estado actual del juego no terminado. \n\nEs hora de conquistar el mundo de los deportes de riesgo: ¡llega Descenders NEXT! Coge tu tabla de nieve y enfréntate a las pendientes nevadas y escarpadas, o surca el terreno frondoso y escabroso con tu tabla de montaña. ¿Te apetece un desafío en compañía? ¡Únete a tus amigos y a otros jugadores de Descenders de todo el mundo y competid en la pista! La montaña te reclama; ¿serás capaz de dominarla?\n\nVive los deportes de riesgo al estilo de Descenders\nMarca tu camino en todos los sentidos: Encuentra tu camino y enfréntate a la montaña a tu estilo.\nSurfea en solitario o multijugador: Suma esos puntos como un lobo solitario o únete a jugadores de todo el mundo.\nDeslízate con libertad: Controla hasta el movimiento más sutil de tu tablista, con una física elaborada y sistemas de acrobacias que aprender y dominar.\nHaz gala de tu talento: Guarda y presume de tus asombrosas jugadas, con todas las herramientas necesarias para hacer los mejores vídeos.\nLabra tu fama: Una personalización completa y un sistema de reputación que te permite desbloquear nuevos aspectos, equipos y tablas.\nMuévete a toda marcha: Desciende con estilo al ritmo de la banda sonora perfecta de Monstercat.\nCorónate as de Descenders: ¡Completa todos los desafíos que te ofrece el mundo y alcanza la cima de las leyendas de Descenders!\n\nElige el bioma que prefieras:\nDesbloquea nodos, cada uno con singulares terrenos y estilos de juego.\nCambia de bioma fácilmente cuando te apetezca variar de deporte.\nExplora nuevas zonas del mapa a medida que completas nodos.\nPrueba pistas nuevas y vertiginosas cada vez.\n\nLánzate a la pista en parques totalmente nuevos:\nDescenders Next incorpora una serie de parques de infarto nunca vistos.\nCada parque tiene una jugabilidad diferente para que juegues como más te guste.\nPrueba nuevos entornos con la misma intensidad que caracteriza a Descenders.\nHay parques para todos los gustos; descubre cuáles son tus favoritos y toma la pista con tus amigos.\n\nEn Descenders Next, llevamos la personalización a otro nivel:\nMás personalización que nunca: elige cómo quieres que sea tu tablista.\nUna nueva galería de conjuntos únicos, de comunes a excepcionales.\nGasta tus merecidos DesCents en mejorar tu equipo en tiendas de todo el mundo.\nHazte con nuevos tipos de equipo, con complementos de marcas auténticas.\n¡Vuelven Kinetic, Enemy y Arboreal! ¿Representarás a tu equipo favorito de Descenders o es hora de cambiar de bando?\n\nVisita www.descendersnext.com para obtener detalles completos sobre el estado más reciente del juego, así como para proporcionar comentarios y notificar problemas.",
+      "description": "Este juego es un trabajo en curso. Es posible que, con el tiempo, cambie o no cambie, o que no se lance como producto final. Compra este producto únicamente si estás satisfecho con el estado actual del juego no terminado. \n\nEs hora de conquistar el mundo de los deportes de riesgo: ¡llega Descenders NEXT! Coge tus esquís o tu tabla de nieve y enfréntate a las pendientes nevadas y escarpadas, o surca el terreno frondoso y escabroso con tu tabla de montaña. ¿Te apetece un desafío en compañía? ¡Únete a tus amigos y a otros jugadores de Descenders de todo el mundo y competid en la pista! La montaña te reclama; ¿serás capaz de dominarla?\n\nVive los deportes de riesgo al estilo de Descenders\nMarca tu camino en todos los sentidos: Encuentra tu camino y enfréntate a la montaña a tu estilo.\nSurfea en solitario o multijugador: Suma esos puntos como un lobo solitario o únete a jugadores de todo el mundo.\nDeslízate con libertad: Controla hasta el movimiento más sutil de tu tablista, con una física elaborada y sistemas de acrobacias que aprender y dominar.\nHaz gala de tu talento: Guarda y presume de tus asombrosas jugadas, con todas las herramientas necesarias para hacer los mejores vídeos.\nLabra tu fama: Una personalización completa y un sistema de reputación que te permite desbloquear nuevos aspectos, equipos y tablas.\nMuévete a toda marcha: Desciende con estilo al ritmo de la banda sonora perfecta de Monstercat.\nCorónate as de Descenders: ¡Completa todos los desafíos que te ofrece el mundo y alcanza la cima de las leyendas de Descenders!\n\nElige el bioma que prefieras:\nDesbloquea nodos, cada uno con singulares terrenos y estilos de juego.\nCambia de bioma fácilmente cuando te apetezca variar de deporte.\nExplora nuevas zonas del mapa a medida que completas nodos.\nPrueba pistas nuevas y vertiginosas cada vez.\n\nLánzate a la pista en parques totalmente nuevos:\nDescenders Next incorpora una serie de parques de infarto nunca vistos.\nCada parque tiene una jugabilidad diferente para que juegues como más te guste.\nPrueba nuevos entornos con la misma intensidad que caracteriza a Descenders.\nHay parques para todos los gustos; descubre cuáles son tus favoritos y toma la pista con tus amigos.\n\nEn Descenders Next, llevamos la personalización a otro nivel:\nMás personalización que nunca: elige cómo quieres que sea tu tablista.\nUna nueva galería de conjuntos únicos, de comunes a excepcionales.\nGasta tus merecidos DesCents en mejorar tu equipo en tiendas de todo el mundo.\nHazte con nuevos tipos de equipo, con complementos de marcas auténticas.\n¡Vuelven Kinetic, Enemy y Arboreal! ¿Representarás a tu equipo favorito de Descenders o es hora de cambiar de bando?\n\nVisita www.descendersnext.com para obtener detalles completos sobre el estado más reciente del juego, así como para proporcionar comentarios y notificar problemas.",
       "shortDescription": "Este juego es un trabajo en curso. Es posible que, con el tiempo, cambie o no cambie, o que no se lance como producto final. Compra este producto únicamente si estás satisfecho con el estado actual del juego no terminado. \n\n¡Coge tu tabla y domina la montaña! Descenders Next es el juego de deportes de riesgo definitivo, con vastas cumbres nevadas, pistas de tierra tortuosas y montones de parques que conquistar. ¿Tus amigos y tú seréis los próximos ases de Descenders Next?",
       "developer": "RageSquid",
       "publisher": "No More Robots",
@@ -13344,8 +13538,8 @@
         "https://store-images.s-microsoft.com/image/apps.2120.14024037955784685.c0b90c54-2934-4126-84a4-7f6ab04f56cf.adc81bba-7e17-412d-8510-25d0e1a43585",
         "https://store-images.s-microsoft.com/image/apps.35984.14024037955784685.c0b90c54-2934-4126-84a4-7f6ab04f56cf.b1c538f9-d079-4219-98eb-d29b59127666"
       ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/36c7bd08-b3c3-42e0-8653-eec04b86e59e-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "A group of snowboarders jump through the air at sunset, surrounded by trees",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14024037955784685/3a9a66f2-6964-4f60-9b7f-e7affca7dc0f/manifest.m3u8",
+      "videoCaption": "Descenders Next Skiing Update",
       "releaseDate": "9998-12-30",
       "categories": [
         "Deportes",
@@ -13429,7 +13623,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 35056705536,
+      "maxInstallSize": 38852845568,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/descenders-next-versi-n-preliminar-del-juego/9N66JJQFX3RX"
     },
@@ -13464,7 +13658,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 307,
+      "ratingCount": 308,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -13805,7 +13999,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 217985675264,
+      "maxInstallSize": 218006212608,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/diablo-iv-standard-edition/9N8117TM8JL3"
     },
@@ -14404,8 +14598,7 @@
       "capabilities": [
         "Un jugador",
         "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -14546,8 +14739,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "4K Ultra HD",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -15711,9 +15903,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -15760,9 +15950,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -16223,7 +16411,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 45207642112,
+      "maxInstallSize": 45199544320,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/dune-awakening/9PJ6FV3130QZ"
     },
@@ -17067,7 +17255,7 @@
           "recommended": "4 GB"
         }
       ],
-      "maxInstallSize": 1509273600,
+      "maxInstallSize": 1509388288,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/echo-weaver/9N72DFC6GL91"
     },
@@ -18074,8 +18262,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "4K Ultra HD",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -18185,8 +18372,7 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador local de Xbox (2-2)",
         "4K Ultra HD",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -18381,8 +18567,7 @@
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -18859,9 +19044,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -19321,8 +19504,7 @@
       "capabilities": [
         "Un jugador",
         "Optimizado para Xbox Series X|S",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -19911,7 +20093,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 42921086976,
+      "maxInstallSize": 42921181184,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/farming-simulator-25/9NMCDQ6RCJKH"
     },
@@ -20000,7 +20182,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 42971893760,
+      "maxInstallSize": 42972000256,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/farming-simulator-25-pc/9PM709J61828"
     },
@@ -20913,11 +21095,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 49.99,
+      "price": 9.99,
       "msrp": 49.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 80,
       "rating": 4.3,
       "ratingCount": 74,
       "ageRating": 16,
@@ -21449,7 +21631,7 @@
           "recommended": ""
         }
       ],
-      "maxInstallSize": 8070172672,
+      "maxInstallSize": 8115572736,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/football-manager-27-console/9N5DDTDLTWCL"
     },
@@ -21468,8 +21650,8 @@
         "https://store-images.s-microsoft.com/image/apps.29897.66061984908082265.523575e6-0782-4164-9c8b-5895fae0535a.1d355c3a-1bd0-4b44-acf3-a01786ac9103",
         "https://store-images.s-microsoft.com/image/apps.29808.66061984908082265.523575e6-0782-4164-9c8b-5895fae0535a.76beee6a-059a-4c80-945a-b04007d96bbf"
       ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/05a41e57-5bc0-4b69-99a2-4cf1f24908c3-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "What Is For Honor?",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13933975769179739/c88fc3ff-49d6-4d57-bb41-5ee2ab097629/manifest.m3u8",
+      "videoCaption": "Gameplay Trailer",
       "releaseDate": "2024-03-14",
       "categories": [
         "Acción y aventura"
@@ -21579,8 +21761,8 @@
         "https://store-images.s-microsoft.com/image/apps.29897.13664541971149542.2f5fbe40-bf98-4cd6-8d48-94e08f070c43.27d4be85-2f52-4ee0-aaa5-5e5725ca790c",
         "https://store-images.s-microsoft.com/image/apps.29808.13664541971149542.2f5fbe40-bf98-4cd6-8d48-94e08f070c43.65d10223-a2a3-48a8-b437-0c915e79d26e"
       ],
-      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14096078959159496/2d2c6e58-0778-44cf-9848-a01d0cc48cc4/manifest.m3u8",
-      "videoCaption": "Y10S3 Gameplay Trailer",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14096078959159496/c755f3fe-680b-40a1-8c3c-48e2310dcade/manifest.m3u8",
+      "videoCaption": "Gameplay Trailer",
       "releaseDate": "2026-07-21",
       "categories": [
         "Acción y aventura"
@@ -21864,7 +22046,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4669,
+      "ratingCount": 4671,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -22118,7 +22300,7 @@
       "hasDiscount": true,
       "discountPercent": 60,
       "rating": 3.6,
-      "ratingCount": 1878,
+      "ratingCount": 1880,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -22776,8 +22958,7 @@
         "Multijugador multiplataforma de Xbox",
         "Un jugador",
         "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox",
-        "FPS Boost Series X | S"
+        "Cooperación multiplataforma de Xbox"
       ],
       "systemRequirements": [
         {
@@ -22836,8 +23017,7 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -22896,8 +23076,7 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -22964,8 +23143,7 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -23045,13 +23223,13 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 69.99,
+      "price": 48.99,
       "msrp": 69.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 30,
       "rating": 4.4,
-      "ratingCount": 531,
+      "ratingCount": 534,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -23139,7 +23317,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 145392390144,
+      "maxInstallSize": 146413543424,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/gears-of-war-e-day/9N4PT8HGCDHQ"
     },
@@ -23189,8 +23367,7 @@
         "Multijugador multiplataforma de Xbox",
         "Un jugador",
         "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox",
-        "FPS Boost Series X | S"
+        "Cooperación multiplataforma de Xbox"
       ],
       "systemRequirements": [
         {
@@ -23231,11 +23408,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 39.99,
+      "price": 9.99,
       "msrp": 39.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 3.1,
       "ratingCount": 170,
       "ageRating": 18,
@@ -23370,8 +23547,7 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador local de Xbox (2-2)",
         "Multijugador en línea  (2-8)",
-        "Pantalla dividida o compartida",
-        "FPS Boost Series X | S"
+        "Pantalla dividida o compartida"
       ],
       "systemRequirements": [
         {
@@ -23986,7 +24162,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 4105674752,
+      "maxInstallSize": 4105785344,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/goals/9PF2ZS4XB4JH"
     },
@@ -25122,11 +25298,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 19.98,
+      "price": 4.99,
       "msrp": 19.98,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.5,
       "ratingCount": 985,
       "ageRating": 16,
@@ -25177,11 +25353,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 69.99,
+      "price": 23.09,
       "msrp": 69.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 67,
       "rating": 4,
       "ratingCount": 1190,
       "ageRating": 16,
@@ -25237,11 +25413,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 39.98,
+      "price": 9.99,
       "msrp": 39.98,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.3,
       "ratingCount": 60,
       "ageRating": 16,
@@ -25256,8 +25432,7 @@
         "HDR10",
         "Cooperación multiplataforma de Xbox",
         "Xbox One X mejorado",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -25298,11 +25473,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 39.99,
+      "price": 9.99,
       "msrp": 39.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 3.5,
       "ratingCount": 116,
       "ageRating": 16,
@@ -25400,11 +25575,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 19.98,
+      "price": 4.99,
       "msrp": 19.98,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.3,
       "ratingCount": 48,
       "ageRating": 16,
@@ -25454,11 +25629,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 19.99,
+      "price": 4.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 3.9,
       "ratingCount": 41,
       "ageRating": 16,
@@ -25551,11 +25726,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 59.99,
+      "price": 35.99,
       "msrp": 59.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 40,
       "rating": 3.8,
       "ratingCount": 206,
       "ageRating": 16,
@@ -25623,11 +25798,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 39.99,
+      "price": 9.99,
       "msrp": 39.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.4,
       "ratingCount": 692,
       "ageRating": 16,
@@ -25692,11 +25867,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 39.99,
+      "price": 9.99,
       "msrp": 39.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 3.7,
       "ratingCount": 596,
       "ageRating": 16,
@@ -25769,8 +25944,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "Cooperativo en línea  (2-2)",
-        "Multijugador en línea  (2-2)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (2-2)"
       ],
       "systemRequirements": [
         {
@@ -25965,8 +26139,8 @@
       "currency": "EUR",
       "hasDiscount": true,
       "discountPercent": 15,
-      "rating": 4.1,
-      "ratingCount": 9,
+      "rating": 4,
+      "ratingCount": 10,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -27256,8 +27430,7 @@
         "Controlador para juegos para PC",
         "Logros de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -27339,7 +27512,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 488,
+      "ratingCount": 489,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -27398,7 +27571,7 @@
     {
       "id": "9P1S707BPW6W",
       "title": "Hope in the City",
-      "description": "Tus bocetos pueden ser las únicas pistas que tengas. Ponte en la piel de Hope Song, de 17 años, en este misterio narrativo ambientado en Shenyang, China. Mientras todos a su alrededor se desmoronan bajo la presión de los exámenes, Hope se refugia en sus dibujos, hasta que sus padres desaparecen. Investiga lo que ha pasado, conecta las pistas y descubre la verdad oculta bajo la calma de la ciudad.\n\nSIN NOTA. SIN ADVERTENCIA\n\nVuelves a casa del instituto como cualquier otro día. Pero la casa está en silencio. Tus padres han desaparecido, el piso está patas arriba. Sin nota, sin advertencia, sin respuestas.\n\nEL OJO DE UNA ARTISTA\n\nHope no es una detective. Y todos a quienes acude parecen empeñados en evitar problemas. Pero con su ojo de artista, se fija en detalles que otros pasan por alto, y eso es lo que la hace peligrosa para quienquiera que esté ocultando la verdad. Dibujar ya no es una vía de escape: es su mejor oportunidad de resolver el misterio de sus padres.\n\nDondequiera que vaya Hope y con quienquiera que hable, encuentra elementos que no encajan. Investiga cada uno y captura tus observaciones en forma de bocetos en la libreta de Hope. Cada detalle importa.\n\nDE LA OBSERVACIÓN A LA VERDAD\n\nCombina los bocetos de Hope en razonamientos y sigue añadiendo nuevas ideas hasta que se conviertan en hallazgos. Pieza a pieza, boceto a boceto, observa cómo la imagen de lo que les ha ocurrido a tus padres va tomando forma y se vuelve más oscura de lo que jamás imaginaste.\n\nUNA CIUDAD LLENA DE SECRETOS\n\nShenyang no es solo un escenario, es un personaje por derecho propio. Con un estilo artístico atrevido, estilizado y con carácter, cada calle, cada escaparate y cada callejón en sombras suplica ser explorado. Merodea entre letreros de neón y rincones tranquilos, y deja que el llamativo aspecto visual de la ciudad te arrastre hacia sus secretos más profundos.\n\n¿EN QUIÉN PUEDES CONFIAR?\n\nEn la superficie, no es más que su hogar: calles familiares, vecinos reservados, una vida ordinaria. Pero bajo la calma, algo permanece oculto. Hope no sabe en quién puede confiar. Y no puede permitirse esperar a que alguien la ayude a encontrar la verdad.\n\nHope in the City es obra del equipo detrás de Sky of Tides, ganador del premio Best in Play de la GDC 2026, y de Eternal Spring, nominado a los premios Peabody 2024.",
+      "description": "Tus bocetos pueden ser las únicas pistas que tengas. Ponte en la piel de Hope Song, de 17 años, en este misterio narrativo ambientado en Shenyang, China. Mientras todos a su alrededor se desmoronan bajo la presión de los exámenes, Hope se refugia en sus dibujos, hasta que sus padres desaparecen. Investiga lo que ha pasado, conecta las pistas y descubre la verdad oculta bajo la calma de la ciudad.\n\nSIN NOTA. SIN ADVERTENCIA\n\nVuelves a casa del instituto como cualquier otro día. Pero la casa está en silencio. Tus padres han desaparecido, el piso está patas arriba. Sin nota, sin advertencia, sin respuestas.\n\nEL OJO DE UNA ARTISTA\n\nHope no es una detective. Y todos a quienes acude parecen empeñados en evitar problemas. Pero con su ojo de artista, se fija en detalles que otros pasan por alto, y eso es lo que la hace peligrosa para quienquiera que esté ocultando la verdad. Dibujar ya no es una vía de escape: es su mejor oportunidad de resolver el misterio de sus padres.\n\nDondequiera que vaya Hope y con quienquiera que hable, encuentra elementos que no encajan. Investiga cada uno y captura tus observaciones en forma de bocetos en la libreta de Hope. Cada detalle importa.\n\nDE LA OBSERVACIÓN A LA VERDAD\n\nCombina los bocetos de Hope en razonamientos y sigue añadiendo nuevas ideas hasta que se conviertan en hallazgos. Pieza a pieza, boceto a boceto, observa cómo la imagen de lo que les ha ocurrido a tus padres va tomando forma y se vuelve más oscura de lo que jamás imaginaste.\n\nUNA CIUDAD LLENA DE SECRETOS\n\nShenyang no es solo un escenario, es un personaje por derecho propio. Con un estilo artístico atrevido, estilizado y con carácter, cada calle, cada escaparate y cada callejón en sombras suplica ser explorado. Merodea entre letreros de neón y rincones tranquilos, y deja que el llamativo aspecto visual de la ciudad te arrastre hacia sus secretos más profundos.\n\n¿EN QUIÉN PUEDES CONFIAR?\n\nEn la superficie, no es más que su hogar: calles familiares, vecinos reservados, una vida ordinaria. Pero bajo la calma, algo permanece oculto. Hope no sabe en quién puede confiar. Y no puede permitirse esperar a que alguien la ayude a encontrar la verdad.\n\nHope in the City es obra del equipo detrás de Sky of Tides, ganador del premio Best in Play de la GDC 2026, y de Eternal Spring, nominado a los premios Peabody 2024.\n\n\nAdvertencia de contenido: Hope in the City aborda temas serios del mundo real que pueden resultar perturbadores para algunas personas. No se muestra violencia en pantalla, pero hacia el final del juego hay descripciones explícitas en texto y audio, con una advertencia en pantalla justo antes. La clasificación por edades varía según la región, desde PEGI 7 en Europa hasta 15+ en algunas partes de Asia. Recomendamos el juego para adolescentes y adultos. Se aconseja discreción por parte de jugadores y padres.",
       "shortDescription": "Hope Song, de 17 años, pensó que los exámenes nacionales eran su mayor preocupación… hasta que llegó a casa —a un departamento saqueado y dos padres desaparecidos—. Investiga a través de los ojos de una artista, convierte bocetos en evidencia, y observa el misterio de su familia volverse más extraño y oscuro con cada respuesta.",
       "developer": "Lofty Sky Games",
       "publisher": "Lofty Sky Games and NAGA Games",
@@ -29408,13 +29581,13 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 34.99,
+      "price": 8.74,
       "msrp": 34.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 3.9,
-      "ratingCount": 696,
+      "ratingCount": 697,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -29452,11 +29625,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 34.99,
+      "price": 8.74,
       "msrp": 34.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4,
       "ratingCount": 584,
       "ageRating": 16,
@@ -29748,11 +29921,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 69.99,
+      "price": 24.49,
       "msrp": 69.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 65,
       "rating": 4.5,
       "ratingCount": 295,
       "ageRating": 18,
@@ -31925,7 +32098,7 @@
           "recommended": "16 GB"
         }
       ],
-      "maxInstallSize": 119797018624,
+      "maxInstallSize": 119800463360,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/mechwarrior-5-mercenaries/9PB86W3JK8Z5"
     },
@@ -31964,9 +32137,7 @@
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -32629,7 +32800,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52150,
+      "ratingCount": 52157,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32708,7 +32879,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 5357,
+      "ratingCount": 5356,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -33148,7 +33319,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 16087,
+      "ratingCount": 16088,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33343,7 +33514,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 61820,
+      "ratingCount": 61822,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33548,8 +33719,7 @@
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -33596,9 +33766,7 @@
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -33965,11 +34133,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 19.99,
+      "price": 4.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.4,
       "ratingCount": 31,
       "ageRating": 7,
@@ -34026,11 +34194,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 19.99,
+      "price": 4.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.5,
       "ratingCount": 36,
       "ageRating": 7,
@@ -34327,7 +34495,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 5949759488,
+      "maxInstallSize": 5949931520,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/moonlighter-2-the-endless-vault/9NDJX252Q5BW"
     },
@@ -35365,8 +35533,7 @@
         "Xbox One X mejorado",
         "Logros de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -36110,11 +36277,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 69.99,
+      "price": 34.99,
       "msrp": 69.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 50,
       "rating": 3.9,
       "ratingCount": 100,
       "ageRating": 18,
@@ -36230,7 +36397,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.9,
-      "ratingCount": 779,
+      "ratingCount": 778,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -36342,8 +36509,7 @@
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -36620,11 +36786,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 19.99,
+      "price": 4.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.8,
       "ratingCount": 391,
       "ageRating": 3,
@@ -36670,11 +36836,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 19.99,
+      "price": 4.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.7,
       "ratingCount": 229,
       "ageRating": 7,
@@ -36768,11 +36934,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 29.99,
+      "price": 7.49,
       "msrp": 29.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.7,
       "ratingCount": 784,
       "ageRating": 7,
@@ -36986,8 +37152,7 @@
         "Un jugador",
         "Logros de Xbox",
         "Presencia de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -38709,8 +38874,7 @@
         "Cooperación local de Xbox (2-4)",
         "Cooperativo en línea  (2-4)",
         "Multijugador local de Xbox (2-2)",
-        "Multijugador en línea  (2-26)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (2-26)"
       ],
       "systemRequirements": [
         {
@@ -38763,8 +38927,7 @@
         "Cooperación local de Xbox (2-4)",
         "Cooperativo en línea  (2-4)",
         "Multijugador local de Xbox (2-2)",
-        "Multijugador en línea  (2-24)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (2-24)"
       ],
       "systemRequirements": [
         {
@@ -38819,8 +38982,7 @@
         "Multijugador en línea  (2-24)",
         "4K Ultra HD",
         "HDR10",
-        "Pantalla dividida o compartida",
-        "FPS Boost Series X | S"
+        "Pantalla dividida o compartida"
       ],
       "systemRequirements": [
         {
@@ -38981,7 +39143,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 1704185856,
+      "maxInstallSize": 1716297728,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/plateup/9P2HHT3VS7MP"
     },
@@ -39130,8 +39292,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -40012,11 +40173,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 39.98,
+      "price": 9.99,
       "msrp": 39.98,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.2,
       "ratingCount": 1238,
       "ageRating": 16,
@@ -40064,11 +40225,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 36.99,
+      "price": 9.24,
       "msrp": 36.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 2.9,
       "ratingCount": 188,
       "ageRating": 16,
@@ -40594,11 +40755,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 29.99,
+      "price": 7.49,
       "msrp": 29.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.7,
       "ratingCount": 299,
       "ageRating": 16,
@@ -40764,8 +40925,7 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -41067,7 +41227,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 12984168448,
+      "maxInstallSize": 12984492032,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/rematch/9N5K7HWXL4Q6"
     },
@@ -41225,11 +41385,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 39.98,
+      "price": 7.99,
       "msrp": 39.98,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 80,
       "rating": 4.7,
       "ratingCount": 495,
       "ageRating": 18,
@@ -41335,11 +41495,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 29.99,
+      "price": 7.49,
       "msrp": 29.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.4,
       "ratingCount": 43,
       "ageRating": 18,
@@ -41503,11 +41663,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 19.98,
+      "price": 7.99,
       "msrp": 19.98,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 60,
       "rating": 4.5,
       "ratingCount": 332,
       "ageRating": 18,
@@ -41659,11 +41819,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 39.99,
+      "price": 9.99,
       "msrp": 39.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.7,
       "ratingCount": 235,
       "ageRating": 18,
@@ -43275,6 +43435,92 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/sandustry-versi-n-preliminar-del-juego/9PPH71DV44T7"
     },
     {
+      "id": "9NJ383M4K6ZL",
+      "title": "Schedule I (Versión preliminar del juego)",
+      "description": "Este juego es un trabajo en curso. Es posible que, con el tiempo, cambie o no cambie, o que no se lance como producto final. Compra este producto únicamente si estás satisfecho con el estado actual del juego no terminado.\n\nLas drogas, sustancias y productos químicos incluidos en la Lista I (Schedule I) son aquellos que actualmente no tienen ningún uso médico aceptado y presentan un alto potencial de abuso.\n\n - Administración para el Control de Drogas de Estados Unidos (DEA) \n\nEres un traficante de poca monta que llega a una ciudad nueva sin dinero, sin mercancía y sin contactos. Empieza de cero y construye tu propio imperio de la droga en la sórdida ciudad de Hyland Point, en la costa oeste. Haz frente a una policía cada vez más implacable y a despiadados cárteles rivales para hacer crecer tu imperio y convertirte en el rey del mundo criminal.",
+      "shortDescription": "De traficante de poca monta a capo de la droga: fabrica y distribuye todo tipo de drogas por la sórdida ciudad de Hyland Point. Haz crecer tu imperio con propiedades, negocios, empleados y mucho más.",
+      "developer": "TVGS",
+      "publisher": "TVGS",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.48316.13684501202546767.ce050213-3a58-445d-abb8-2fc2d6a80480.dde51835-0971-469e-903d-cf4546e89490",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.48538.13684501202546767.ce050213-3a58-445d-abb8-2fc2d6a80480.e6d9a307-54f1-40a0-9de0-9e7ca625a295",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.22736.13684501202546767.ce050213-3a58-445d-abb8-2fc2d6a80480.7e9d2058-26ce-4333-a67d-0ee5c951a01c",
+        "https://store-images.s-microsoft.com/image/apps.161.13684501202546767.ce050213-3a58-445d-abb8-2fc2d6a80480.6437d13b-f710-4123-b646-45f8d29f8996",
+        "https://store-images.s-microsoft.com/image/apps.47304.13684501202546767.ce050213-3a58-445d-abb8-2fc2d6a80480.310cdf54-ecb5-48c0-b4a1-b6f2ff90b7aa",
+        "https://store-images.s-microsoft.com/image/apps.24004.13684501202546767.ce050213-3a58-445d-abb8-2fc2d6a80480.583db124-03a7-4324-8491-5e70fab3feb9"
+      ],
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/13684501202546767/7a15e006-93d5-462f-95fb-c72238560c33/manifest.m3u8",
+      "videoCaption": "Schedule I",
+      "releaseDate": "2026-12-10",
+      "categories": [
+        "Acción y aventura",
+        "Simulación"
+      ],
+      "tiers": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "platform": "both",
+      "price": 21.49,
+      "msrp": 21.49,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 3.2,
+      "ratingCount": 8,
+      "ageRating": 18,
+      "pegiRating": "PEGI 18",
+      "pegiDescription": "Apropiado a partir de 18 años",
+      "interactiveDescriptions": [],
+      "capabilities": [
+        "Cooperativo en línea  (2-4)",
+        "Multijugador en línea  (2-4)",
+        "Multijugador multiplataforma de Xbox",
+        "4K Ultra HD",
+        "Un jugador",
+        "Pantalla dividida o compartida",
+        "Cooperación multiplataforma de Xbox",
+        "Optimizado para Xbox Series X|S",
+        "Cosas guardadas en la nube de Xbox"
+      ],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 18362.0 or higher",
+          "recommended": "Windows 10 version 18362.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        },
+        {
+          "title": "Memoria",
+          "minimum": "8 GB",
+          "recommended": "16 GB"
+        },
+        {
+          "title": "Memoria de vídeo",
+          "minimum": "4 GB",
+          "recommended": "6 GB"
+        },
+        {
+          "title": "Mouse",
+          "minimum": "",
+          "recommended": "Mouse integrado"
+        },
+        {
+          "title": "Controladora",
+          "minimum": "",
+          "recommended": "Controladora de Xbox"
+        }
+      ],
+      "maxInstallSize": 7303716864,
+      "hasAddOns": false,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/schedule-i-versi-n-preliminar-del-juego/9NJ383M4K6ZL"
+    },
+    {
       "id": "9NK039GWVTVC",
       "title": "Scramble Knights Online",
       "description": "Este juego es un trabajo en curso. Es posible que, con el tiempo, cambie o no cambie, o que no se lance como producto final. Compra este producto únicamente si estás satisfecho con el estado actual del juego no terminado.\n\n¡Bienvenido a Scramble Knights Online, una aventura MMO-lite! Embárcate con amigos en misiones cortas inspiradas en Zelda en el reino online compartido de Terracott. Atraviesa un archipiélago lleno de enemigos peligrosos, pueblos encantadores, mazmorras enigmáticas y desafíos pensados para un caballero en entrenamiento.\n\nLas misiones te enfrentarán a slimes eléctricos, cangrejos que lanzan rocas, jefes de mazmorra imponentes y otras criaturas peligrosas en combates estratégicos en vista cenital. Encuentra a otros jugadores en su propia aventura y únete contra enemigos poderosos, compite por tesoros valiosos o choca en invasiones PvP.\n\nDespués de una aventura, vuelve a la Plaza del Pueblo para pasar el rato, mejorar el equipo, presumir tu look, pescar con amigos y prepararte para la siguiente expedición. Conoce a otros caballeros online, forma un escuadrón y vuelve a la acción juntos. No hay nada como cacarear con los amigos.\nCompleta misiones para ganar gemas, materiales de crafteo y botín raro. Forja armas poderosas, crea armaduras resistentes, mejora tu equipo y prueba nuevas builds que encajen con tu estilo de combate. Cuanto más explores, más fuerte se vuelve tu caballero.\n\nCaracterísticas principales\n* Aventura cooperativa online: Juega en solitario o en cooperación con hasta 4 jugadores en un mundo online compartido.\n* Combate de acción: Domina una variedad de armas y habilidades únicas para vencer a los enemigos.\n* Exploración de mazmorras: Entra en mazmorras al estilo Zelda para resolver puzzles, encontrar secretos y desafiar jefes.\n* Plaza del Pueblo: Un lugar para socializar, mejorar el equipo, pescar y formar grupo antes de la siguiente misión.\n* PvP: Encuentra a otros equipos de caballeros en sus aventuras y disputa recursos.\n* Pantalla dividida online: Juega cooperación local en el sofá online con un amigo (no disponible en la prueba Beta).\n* Modo Pollo: Si mueres, observa a tu equipo como un pollo. Clo. Clo.\n\nVisita https://www.scrambleknights.com para obtener detalles completos sobre el estado más reciente del juego, así como para proporcionar comentarios y notificar problemas.",
@@ -43466,9 +43712,7 @@
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -43507,11 +43751,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 39.99,
+      "price": 13.99,
       "msrp": 39.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 65,
       "rating": 3.7,
       "ratingCount": 2996,
       "ageRating": 12,
@@ -45025,7 +45269,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 1067933696,
+      "maxInstallSize": 1103269888,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/solarpunk/9N8BRH7PGJMJ"
     },
@@ -45446,11 +45690,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 39.99,
+      "price": 9.99,
       "msrp": 39.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.3,
       "ratingCount": 45,
       "ageRating": 7,
@@ -45496,11 +45740,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 39.99,
+      "price": 9.99,
       "msrp": 39.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 3.6,
       "ratingCount": 10,
       "ageRating": 7,
@@ -46014,8 +46258,7 @@
         "Multijugador en línea  (8-40)",
         "HDR10",
         "Pantalla dividida o compartida",
-        "Xbox One X mejorado",
-        "FPS Boost Series X"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -46670,11 +46913,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 29.99,
+      "price": 14.99,
       "msrp": 29.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 50,
       "rating": 4,
       "ratingCount": 3,
       "ageRating": 7,
@@ -46953,8 +47196,7 @@
         "Cooperativo en línea  (2-4)",
         "Multijugador en línea  (2-4)",
         "HDR10",
-        "Xbox One X mejorado",
-        "FPS Boost Series S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -47147,11 +47389,11 @@
         "ultimate"
       ],
       "platform": "console",
-      "price": 19.99,
+      "price": 5,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.5,
       "ratingCount": 521,
       "ageRating": 16,
@@ -47321,8 +47563,7 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -47720,7 +47961,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.5,
-      "ratingCount": 116,
+      "ratingCount": 117,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -48259,11 +48500,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 19.99,
+      "price": 4.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 3.9,
       "ratingCount": 305,
       "ageRating": 16,
@@ -48601,7 +48842,7 @@
         },
         {
           "title": "Gráficos",
-          "minimum": "NVIDIA® GeForce�� GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
+          "minimum": "NVIDIA® GeForce® GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
           "recommended": "NVIDIA® GeForce® RTX 2080 / AMD Radeon™ RX 6800XT"
         },
         {
@@ -49247,7 +49488,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.2,
-      "ratingCount": 58,
+      "ratingCount": 59,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -49519,7 +49760,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 5,
-      "ratingCount": 3,
+      "ratingCount": 4,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -50127,7 +50368,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.4,
-      "ratingCount": 288,
+      "ratingCount": 287,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -50380,8 +50621,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -50671,7 +50911,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 82871635968,
+      "maxInstallSize": 83804831744,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-first-descendant/9P8FBXKMCLWC"
     },
@@ -52809,8 +53049,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "Multijugador en línea  (2-16)",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -53222,7 +53461,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 55277461504,
+      "maxInstallSize": 55614550016,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/tom-clancy-s-rainbow-six-siege-elite-edition/9PB3RHWXB9MR"
     },
@@ -53469,8 +53708,7 @@
         "4K Ultra HD",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -54922,8 +55160,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -55359,8 +55596,7 @@
         "Multijugador local de Xbox (2-2)",
         "4K Ultra HD",
         "Pantalla dividida o compartida",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -55548,7 +55784,7 @@
           "recommended": "16 GB"
         }
       ],
-      "maxInstallSize": 44508053504,
+      "maxInstallSize": 44514529280,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/valor-mortis/9P861V1542BL"
     },
@@ -55587,7 +55823,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.8,
-      "ratingCount": 274,
+      "ratingCount": 275,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -55874,7 +56110,7 @@
     {
       "id": "9N5VHX8KMVNV",
       "title": "Vapor World: Over The Mind (Game Preview)",
-      "description": "Las noticias de la actualización BETA 7.0 están al final de la página de descripción del juego.\n\nPerdido en la oscuridad, un niño arrastrado a un sueño retorcido, sin salida. Vapor World: Over The Mind es un juego de plataformas tipo souls impulsado por la narrativa y centrado en un combate basado en desviar los ataques, ambientado en un vasto y atmosférico paisaje onírico pintado íntegramente a mano.\n\n\nSin memoria, un niño prisionero de un pasado oscuro. Las pesadillas que brotaron de ese pasado lo arrastran a una oscuridad cada vez más profunda. La única puerta de regreso a la realidad permanece sellada ante él. Lindsey, la guardiana velada de los sueños, le revela que la puerta solo se abrirá cuando se reúnan los sueños de aquellos a quienes el trauma engulló. A través de la pesadilla que se despliega, comienza el viaje de regreso a la realidad.\n\n\nENFRÉNTATE A LA PESADILLA\nDerrota a los Traumas, poderosos jefes que atormentan este mundo, y a las Semillas que estos engendran. Supera cada batalla desafiante y absorbe la fuerza de cada criatura que despedaces.\n\n\nEXPLORA UNA MENTE MOLDEADA POR LA TRISTEZA Y EL REMORDIMIENTO\nEste oscuro mundo onírico se extiende vasto e insondable, cohesionado por una fuerza más allá de toda comprensión. Recupera cada fragmento perdido y adéntrate cada vez más en la oscuridad. Aparta pesados obstáculos, sube escaleras ocultas y descubre nuevas habilidades por el camino.\n\n\nDESVELA EL SUEÑO MÁS OSCURO Y ENFRÉNTATE A LA VERDAD OCULTA\nCada fragmento recuperado trae recuerdos olvidados a la superficie. Desciende por un sueño repleto de peligros inimaginables y saca a la luz los secretos velados en lo más profundo.\n\nBETA 7.0 LINE OF THE FALL\n\nHan esperado mucho esta actualización, así que la hemos llenado de todavía más contenido. Entre ese contenido se incluyen muchas funciones que estaban previstas para futuras actualizaciones importantes.\n\nNueva zona Line of the Fall · Café · Reliquias · UI/UX mejorada · 3 jefes nuevos · al menos 8 nuevos tipos de enemigos\n\n[Nueva zona, Line of the Fall]\nTras extraer a Edmund, el Durmiente, se abre la nueva zona Line of the Fall. Los vagones del tren de la catástrofe de Springwell cuelgan destrozados en el cielo. Para los familiares de las víctimas, el accidente de aquel día no ha terminado ni siquiera aquí.\n\n[Nueva zona, Café]\nAl pie de un acantilado escarpado aparece un misterioso café. Los familiares de las víctimas, que cada amanecer se reunían a rezar en la capilla de St. Clement, ahora se congregan en este misterioso café.\n\n[Reliquias]\nSe presentan las reliquias. Las reliquias que pueden encontrar en el sueño guardan un poder condensado durante mucho tiempo. Equipen una reliquia y obtengan el poder que guarda en su interior. Su forma de combatir cambia según la reliquia que equipen.\n\n[UI/UX mejorada]\nSe han actualizado el menú principal, la pantalla de combate, la tienda, el Taller, los puntos de control y las ventanas emergentes. La experiencia general de las animaciones de la interfaz, incluida la pantalla de título, ha mejorado enormemente.\n\n[Nuevas criaturas semilla]\nLa Víctima, Catherine Wells. Catherine no deja de hablarle a su familia.\nEl Vengador, Harold Grimshaw. Tengan cuidado con la antorcha de Harold y con el efecto de quemadura de su vapor.\nAnderson Gray, de nuevo en escena. Tras levantarse de nuevo entre el humo, desprende un poder misterioso.\n\n[Nuevos enemigos]\nAparecen muchos tipos de enemigos nuevos. Desde enemigos de un tipo completamente nuevo hasta nuevas formas de enemigos ya conocidos, les esperan enemigos especiales.\n\n[La chica que apareció en el Taller]\nUna misteriosa chica que busca un libro detrás del banco de trabajo. Antes que su rostro, se oye una voz familiar. La dueña de la voz que ha guiado al chico se deja ver por primera vez.\n\n[Mercader secreto]\nEl misterioso mercader ansía sin descanso cristales para aferrarse a sus recuerdos, que se desvanecen. Compren los objetos especiales que vende el mercader.\n\n[Nuevo personaje: Reina]\nEn el extremo del techo de un vagón de Line of the Fall está de pie una mujer desconocida. La mujer le dedica al chico unas palabras enigmáticas y desaparece. ¿Quién es esa mujer?\n\n[Nuevo personaje: Matilda]\nLa chica que corre delante vaga por el sueño con un aire sospechoso. Sigan su rastro y descubran quién es.\n\n[Nuevo personaje: George]\nEn el extremo de un vagón, un hombre con una pipa en la boca contempla las vías desde arriba. Hablen con el hombre llamado George. Quizá les dé un regalo especial.\n\n[Problemas corregidos]\nLos parches de estabilidad recientes han corregido 32 problemas.\n\nCombate y movimiento\n- Detección inmediata al volver a la zona de sigilo tras reaparecer, aunque no haya ningún enemigo a la vista\n- Los enemigos cercanos pierden el estado de alerta durante una ejecución\n- Los demás enemigos cercanos no reaccionan aunque se ejecute rápidamente a un enemigo por la espalda\n- El enemigo ejecutado se levanta de nuevo y vuelve a caer cuando el jugador falla un golpe sobre su cadáver\n- Ataques a distancia ya lanzados que cambian de dirección en el aire para perseguir al jugador\n- Controles que no responden durante un tiempo si el ataque falla tras aturdir al jefe de un disparo\n- La animación de ejecución se interrumpe al recibir un ataque mientras se ejecuta a un enemigo derribado\n- El personaje se desplaza de forma anómala al terminar una ejecución\n- Enemigos que aparecen justo al lado del jugador tras morir varias veces en el puente roto\n- El personaje corre anormalmente rápido tras usar un objeto con la tecla de correr pulsada\n\nProgreso y partidas guardadas\n- Partidas nuevas que comienzan sin los objetos ni los enemigos de la partida guardada anterior\n- Escena inicial en negro con solo audio al empezar una partida nueva\n- Controles bloqueados al recoger un objeto justo tras derrotar a un enemigo en el cementerio, antes del aviso de recompensa\n- Colisión rota en la escalera que impide subir a recoger el arma\n- Carga interminable al interactuar con la silla del vagón del tren en la estación\n- Objetos de otra zona que desaparecen al cerrar y volver a abrir el juego sin romper una estructura destruible\n\nSonido\n- Los ajustes de sonido no se aplican en las cinemáticas\n- Ajustes de audio que vuelven a los valores iniciales tras una pantalla de carga\n- La mayoría de los sonidos desaparecen al entrar en la estación de tren\n- Sonido ambiental de otra zona al reaparecer tras morir\n- Sonidos de ataque de los dos soldados que siguen sonando durante la cinemática al entrar sin derrotarlos\n- El sonido se reproduce al volumen máximo al saltar la cinemática de aparición del jefe\n- Durante la cinemática se sigue oyendo el sonido ambiental del juego y se superpone el sonido de botas militares\n- Se oye el sonido de serrar del enemigo con sierra de abajo cuando el jugador está en un lugar elevado\n\nObjetos, progresión y visualización\n- La acción de beber la poción no funciona\n- Diálogos y subtítulos erróneos del Agente\n- No se puede adquirir ninguna habilidad en la primera visita al Taller por falta de materiales\n- El jefe queda oculto tras el efecto del límite de la zona y no se ve\n- El aviso de la escalera vuelve a aparecer tras conseguir el arma y permanece mucho tiempo en pantalla\n- El icono del inventario cambia por el icono de otro objeto al usar todos los tranquilizantes\n- No aparece el efecto de humo que debería mostrarse en la carta no enviada tras derrotar a un enemigo\n- No se muestra la descripción al recibir una habilidad de Thomas\n\nLes agradeceríamos que nos dejaran en Discord sus opiniones sobre la nueva actualización.\ndiscord.gg/uBzxgTmFSU\nNos ayuda mucho a preparar la próxima actualización.\nGracias a todas las personas que han esperado tanto tiempo.",
+      "description": "Ya está disponible una nueva actualización.\n\nBETA 7.26\n- Añadidos el japonés, el ruso, el español y el portugués de Brasil\n- Cambiada la tecla predeterminada de Desvío ascendente de Abajo + Bloquear a Q en el teclado y LT en el mando\n- Mejorados la velocidad de ataque y el encadenamiento de combos\n- Mejorados la distancia al rodar y el cambio de dirección durante los saltos\n- Corregidos los ataques demasiado rápidos del rival en el entrenamiento de combate\n- Mejorados las voces, los pasos y la música\n- Corregidos los puntos de reaparición, el restablecimiento de teclas en partidas antiguas, los ajustes de volumen, la información de combate cortada en pantallas anchas y otros problemas\n\nBETA 7.0\n- Añadidas las nuevas zonas Vía de la Caída y Café de Reina\n- Añadidos los nuevos jefes Catherine Wells, Harold Grimshaw y Anderson Grey, y nuevos enemigos\n- Añadidos los nuevos personajes Reina, Matilda, George y la chica del Taller\n- Añadidas las Reliquias, que cambian su forma de combatir\n- Añadido el Mercader secreto, que vende objetos especiales\n- Mejorada la UI del menú principal, la pantalla de combate, la tienda, el Taller, los puntos de control y las ventanas emergentes\n- Corregidos 32 problemas con parches de estabilidad\n\nConsulten \"Novedades\" para ver los detalles.\n\nPerdido en la oscuridad, un niño arrastrado a un sueño retorcido, sin salida. Vapor World: Over The Mind es un juego de plataformas tipo souls impulsado por la narrativa y centrado en un combate basado en desviar los ataques, ambientado en un vasto y atmosférico paisaje onírico pintado íntegramente a mano.\n\n\nSin memoria, un niño prisionero de un pasado oscuro. Las pesadillas que brotaron de ese pasado lo arrastran a una oscuridad cada vez más profunda. La única puerta de regreso a la realidad permanece sellada ante él. Lindsey, la guardiana velada de los sueños, le revela que la puerta solo se abrirá cuando se reúnan los sueños de aquellos a quienes el trauma engulló. A través de la pesadilla que se despliega, comienza el viaje de regreso a la realidad.\n\n\nENFRÉNTATE A LA PESADILLA\nDerrota a los Traumas, poderosos jefes que atormentan este mundo, y a las Semillas que estos engendran. Supera cada batalla desafiante y absorbe la fuerza de cada criatura que despedaces.\n\n\nEXPLORA UNA MENTE MOLDEADA POR LA TRISTEZA Y EL REMORDIMIENTO\nEste oscuro mundo onírico se extiende vasto e insondable, cohesionado por una fuerza más allá de toda comprensión. Recupera cada fragmento perdido y adéntrate cada vez más en la oscuridad. Aparta pesados obstáculos, sube escaleras ocultas y descubre nuevas habilidades por el camino.\n\n\nDESVELA EL SUEÑO MÁS OSCURO Y ENFRÉNTATE A LA VERDAD OCULTA\nCada fragmento recuperado trae recuerdos olvidados a la superficie. Desciende por un sueño repleto de peligros inimaginables y saca a la luz los secretos velados en lo más profundo.",
       "shortDescription": "Perdido en la oscuridad, un niño arrastrado a un sueño retorcido, sin salida. Vapor World es un juego de plataformas tipo souls impulsado por la narrativa, con un combate basado en desviar los ataques, en un mundo onírico. Desciende a una mente destrozada en busca de los recuerdos perdidos. Enfréntate a un mundo oscuro y hermoso nacido de la angustia y el remordimiento.",
       "developer": "ALIVE Inc.",
       "publisher": "SKT",
@@ -55956,7 +56192,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 10381459456,
+      "maxInstallSize": 10261532672,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/vapor-world-over-the-mind-game-preview/9N5VHX8KMVNV"
     },
@@ -56929,7 +57165,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 112363970560,
+      "maxInstallSize": 112363929600,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-40-000-darktide/9NT3WC6RKBVQ"
     },
@@ -57048,11 +57284,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 69.99,
+      "price": 17.49,
       "msrp": 69.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 75,
       "rating": 4.3,
       "ratingCount": 269,
       "ageRating": 18,
@@ -57164,7 +57400,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 28,
+      "ratingCount": 29,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -57376,8 +57612,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -57778,8 +58013,7 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador en línea  (2-4)",
         "Un jugador",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -57969,8 +58203,7 @@
         "Cooperativo en línea  (2-8)",
         "Multijugador en línea  (2-8)",
         "Un jugador",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -59705,7 +59938,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 31310012416,
+      "maxInstallSize": 31306399744,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/world-of-tanks-heat/9N11JM7F5CXK"
     },
