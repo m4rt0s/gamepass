@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:49:11.860Z",
+  "updatedAt": "2026-12-12T00:55:43.455Z",
   "market": "ES",
   "language": "es-ES",
   "totalGames": 817,
@@ -344,8 +344,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 1.7,
-      "ratingCount": 6,
+      "rating": 1.9,
+      "ratingCount": 9,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -404,7 +404,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 1265754112,
+      "maxInstallSize": 1265778688,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/a-game-about-digging-a-hole-together/9NB9DVK9HXVF"
     },
@@ -1359,7 +1359,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 135,
+      "ratingCount": 136,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -1677,7 +1677,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 45475962880,
+      "maxInstallSize": 45466845184,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/aniimo/9PK8PHLCQDF6"
     },
@@ -2092,7 +2092,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.5,
-      "ratingCount": 262,
+      "ratingCount": 263,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -2836,7 +2836,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21203,
+      "ratingCount": 21205,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -3817,7 +3817,8 @@
         "Multijugador en línea  (2-4)",
         "Un jugador",
         "60 fps +",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -3907,7 +3908,7 @@
       ],
       "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14585440003614248/cd950976-c5de-42d6-a14a-c753d9f76664/manifest.m3u8",
       "videoCaption": "Launch Trailer",
-      "releaseDate": "2020-11-10",
+      "releaseDate": "2020-11-09",
       "categories": [
         "Acción y aventura"
       ],
@@ -4144,7 +4145,8 @@
         "HDR10",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -4448,7 +4450,8 @@
         "4K Ultra HD",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -4499,7 +4502,8 @@
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -4611,7 +4615,7 @@
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/298f16d5-c995-43bc-8292-6b1787211d92-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "Astroneer Release Trailer",
-      "releaseDate": "2019-02-06",
+      "releaseDate": "2019-02-05",
       "categories": [
         "Acción y aventura",
         "Niños y familia"
@@ -4683,7 +4687,7 @@
           "recommended": "2 GB"
         }
       ],
-      "maxInstallSize": 3083177984,
+      "maxInstallSize": 3119026176,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/astroneer/9NBLGGH43KZB"
     },
@@ -5443,7 +5447,8 @@
         "Compras en del juego (incluye artículos aleatorios)"
       ],
       "capabilities": [
-        "Multijugador en línea  (4-64)"
+        "Multijugador en línea  (4-64)",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -6539,7 +6544,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 44,
+      "ratingCount": 45,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -6606,7 +6611,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 54,
+      "ratingCount": 55,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -6673,7 +6678,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.7,
-      "ratingCount": 79,
+      "ratingCount": 83,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -8132,7 +8137,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 117,
+      "ratingCount": 118,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -9363,8 +9368,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2.7,
-      "ratingCount": 638,
+      "rating": 2.6,
+      "ratingCount": 639,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -12868,7 +12873,9 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -12914,7 +12921,9 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -14598,7 +14607,8 @@
       "capabilities": [
         "Un jugador",
         "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -14739,7 +14749,8 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "4K Ultra HD",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -15903,7 +15914,9 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -15950,7 +15963,9 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -17924,7 +17939,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 30711746560,
+      "maxInstallSize": 31214682112,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/escape-simulator/9NKBDN695GTT"
     },
@@ -18262,7 +18277,8 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "4K Ultra HD",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -18372,7 +18388,8 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador local de Xbox (2-2)",
         "4K Ultra HD",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -18567,7 +18584,8 @@
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -19044,7 +19062,9 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -19504,7 +19524,8 @@
       "capabilities": [
         "Un jugador",
         "Optimizado para Xbox Series X|S",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -22046,7 +22067,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4671,
+      "ratingCount": 4674,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -22557,7 +22578,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.8,
-      "ratingCount": 4,
+      "ratingCount": 5,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -22819,7 +22840,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.6,
-      "ratingCount": 11284,
+      "ratingCount": 11285,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -22958,7 +22979,8 @@
         "Multijugador multiplataforma de Xbox",
         "Un jugador",
         "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox"
+        "Cooperación multiplataforma de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23017,7 +23039,8 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23076,7 +23099,8 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23143,7 +23167,8 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23229,7 +23254,7 @@
       "hasDiscount": true,
       "discountPercent": 30,
       "rating": 4.4,
-      "ratingCount": 534,
+      "ratingCount": 535,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -23367,7 +23392,8 @@
         "Multijugador multiplataforma de Xbox",
         "Un jugador",
         "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox"
+        "Cooperación multiplataforma de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23547,7 +23573,8 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador local de Xbox (2-2)",
         "Multijugador en línea  (2-8)",
-        "Pantalla dividida o compartida"
+        "Pantalla dividida o compartida",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23939,7 +23966,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 172,
+      "ratingCount": 173,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -25432,7 +25459,8 @@
         "HDR10",
         "Cooperación multiplataforma de Xbox",
         "Xbox One X mejorado",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -25944,7 +25972,8 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "Cooperativo en línea  (2-2)",
-        "Multijugador en línea  (2-2)"
+        "Multijugador en línea  (2-2)",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -26178,7 +26207,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 11773652992,
+      "maxInstallSize": 11809923072,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/hela-of-mice-magic/9NMBDPRKK1XF"
     },
@@ -26215,7 +26244,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 104,
+      "ratingCount": 106,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -27430,7 +27459,8 @@
         "Controlador para juegos para PC",
         "Logros de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -27512,7 +27542,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 489,
+      "ratingCount": 493,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -27564,7 +27594,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 8692686848,
+      "maxInstallSize": 10381627392,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/hollow-knight-silksong/9N116V0599HB"
     },
@@ -29089,7 +29119,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 29703528448,
+      "maxInstallSize": 29699026944,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/jurassic-world-evolution-3/9NX7HCWL13Z9"
     },
@@ -30065,7 +30095,7 @@
           "recommended": "4 GB"
         }
       ],
-      "maxInstallSize": 3086614528,
+      "maxInstallSize": 2938068992,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/kingdom-two-crowns/BWT2GPVWCH2F"
     },
@@ -32137,7 +32167,9 @@
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -32738,7 +32770,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 11368,
+      "ratingCount": 11367,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32800,7 +32832,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52157,
+      "ratingCount": 52164,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -33514,7 +33546,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 61822,
+      "ratingCount": 61825,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33719,7 +33751,8 @@
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -33766,7 +33799,9 @@
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -35533,7 +35568,8 @@
         "Xbox One X mejorado",
         "Logros de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -36509,7 +36545,8 @@
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -37152,7 +37189,8 @@
         "Un jugador",
         "Logros de Xbox",
         "Presencia de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -38874,7 +38912,8 @@
         "Cooperación local de Xbox (2-4)",
         "Cooperativo en línea  (2-4)",
         "Multijugador local de Xbox (2-2)",
-        "Multijugador en línea  (2-26)"
+        "Multijugador en línea  (2-26)",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -38927,7 +38966,8 @@
         "Cooperación local de Xbox (2-4)",
         "Cooperativo en línea  (2-4)",
         "Multijugador local de Xbox (2-2)",
-        "Multijugador en línea  (2-24)"
+        "Multijugador en línea  (2-24)",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -38982,7 +39022,8 @@
         "Multijugador en línea  (2-24)",
         "4K Ultra HD",
         "HDR10",
-        "Pantalla dividida o compartida"
+        "Pantalla dividida o compartida",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -39292,7 +39333,8 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -40925,7 +40967,8 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -42492,7 +42535,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.2,
-      "ratingCount": 25,
+      "ratingCount": 26,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -42821,7 +42864,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 51600994304,
+      "maxInstallSize": 54463987712,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/rocket-league/C125W9BG2K0V"
     },
@@ -43000,7 +43043,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 57103044608,
+      "maxInstallSize": 57101758464,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/runescape-dragonwilds/9P402RWR63H4"
     },
@@ -43147,8 +43190,11 @@
         "Interacción de usuarios"
       ],
       "capabilities": [
+        "Cooperación local de Xbox (2-4)",
         "Cooperativo en línea  (2-4)",
+        "Multijugador multiplataforma de Xbox",
         "Un jugador",
+        "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
         "60 fps +",
         "Sonido espacial",
@@ -43467,8 +43513,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.2,
-      "ratingCount": 8,
+      "rating": 3.6,
+      "ratingCount": 10,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -43482,7 +43528,8 @@
         "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
         "Optimizado para Xbox Series X|S",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -43516,7 +43563,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 7303716864,
+      "maxInstallSize": 7318843392,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/schedule-i-versi-n-preliminar-del-juego/9NJ383M4K6ZL"
     },
@@ -43712,7 +43759,9 @@
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -44728,7 +44777,7 @@
           "recommended": ""
         }
       ],
-      "maxInstallSize": 75754713088,
+      "maxInstallSize": 75786768384,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/skull-and-bones/BXF9VWKCD6QW"
     },
@@ -45269,7 +45318,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 1103269888,
+      "maxInstallSize": 1103286272,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/solarpunk/9N8BRH7PGJMJ"
     },
@@ -45306,7 +45355,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 536,
+      "ratingCount": 537,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -46258,7 +46307,8 @@
         "Multijugador en línea  (8-40)",
         "HDR10",
         "Pantalla dividida o compartida",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X"
       ],
       "systemRequirements": [
         {
@@ -46883,7 +46933,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 10506432512,
+      "maxInstallSize": 10492440576,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/starsand-island/9P86LLDCL5CC"
     },
@@ -47196,7 +47246,8 @@
         "Cooperativo en línea  (2-4)",
         "Multijugador en línea  (2-4)",
         "HDR10",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series S"
       ],
       "systemRequirements": [
         {
@@ -47563,7 +47614,8 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -48842,7 +48894,7 @@
         },
         {
           "title": "Gráficos",
-          "minimum": "NVIDIA® GeForce® GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
+          "minimum": "NVIDIA® GeForce�� GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
           "recommended": "NVIDIA® GeForce® RTX 2080 / AMD Radeon™ RX 6800XT"
         },
         {
@@ -50271,7 +50323,7 @@
           "recommended": "4 GB"
         }
       ],
-      "maxInstallSize": 193276276736,
+      "maxInstallSize": 193637502976,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-elder-scrolls-online-standard-edition/BRKX5CRMRTC2"
     },
@@ -50621,7 +50673,8 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -51552,8 +51605,8 @@
       "shortDescription": "Experimenta el horror alucinante de Outlast, esta vez con amigos.",
       "developer": "Red Barrels",
       "publisher": "Red Barrels - Montreal",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.39196.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.32da26ec-0ccb-4a9d-a041-1eb79584da9c",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.34155.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.12cd3da4-8928-4173-ac7d-38b01160ac41",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.24567.13759164993259851.ca32dbce-4ad8-44c6-8fed-a1ac2755954f.ca5d4fb6-39a6-4bc2-ac8a-1bf5404cda29",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.21981.13759164993259851.ca32dbce-4ad8-44c6-8fed-a1ac2755954f.d4f5cf82-4bfd-4d7d-bbef-f32871e5989e",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.59508.13759164993259851.2f42b5d8-829f-41c5-94c1-18ee13b8274c.b800732f-892d-483d-87be-fe89d93f2f02",
         "https://store-images.s-microsoft.com/image/apps.40752.13759164993259851.2f42b5d8-829f-41c5-94c1-18ee13b8274c.fc16a333-b6c1-480e-b800-3803e3f440e5",
@@ -51704,7 +51757,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 5082558464,
+      "maxInstallSize": 5160841216,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-planet-crafter/9N072VV7MFK7"
     },
@@ -53049,7 +53102,8 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "Multijugador en línea  (2-16)",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -53708,7 +53762,8 @@
         "4K Ultra HD",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -55160,7 +55215,8 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -55318,7 +55374,7 @@
           "recommended": ""
         }
       ],
-      "maxInstallSize": 3549519872,
+      "maxInstallSize": 3549523968,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/ultimate-sheep-raccoon/9P1H8K2V0NNP"
     },
@@ -55596,7 +55652,8 @@
         "Multijugador local de Xbox (2-2)",
         "4K Ultra HD",
         "Pantalla dividida o compartida",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -56192,7 +56249,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 10261532672,
+      "maxInstallSize": 10257293312,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/vapor-world-over-the-mind-game-preview/9N5VHX8KMVNV"
     },
@@ -56771,7 +56828,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 8314,
+      "ratingCount": 8315,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -56842,7 +56899,7 @@
           "recommended": "Mouse integrado"
         }
       ],
-      "maxInstallSize": 81437655040,
+      "maxInstallSize": 81454596096,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/war-thunder/BX1DTCBD1HXJ"
     },
@@ -57205,7 +57262,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 63,
+      "ratingCount": 64,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -57612,7 +57669,8 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -58013,7 +58071,8 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador en línea  (2-4)",
         "Un jugador",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -58203,7 +58262,8 @@
         "Cooperativo en línea  (2-8)",
         "Multijugador en línea  (2-8)",
         "Un jugador",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
