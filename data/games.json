@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-13T23:18:28.551Z",
+  "updatedAt": "2026-12-15T04:10:25.597Z",
   "market": "ES",
   "language": "es-ES",
-  "totalGames": 816,
+  "totalGames": 817,
   "counts": {
-    "essential": 132,
-    "premium": 566,
+    "essential": 133,
+    "premium": 567,
     "pc": 485,
-    "ultimate": 719,
-    "total": 816
+    "ultimate": 720,
+    "total": 817
   },
   "categories": [
     "Acción y aventura",
@@ -344,8 +344,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2,
-      "ratingCount": 10,
+      "rating": 2.3,
+      "ratingCount": 11,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -1910,7 +1910,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.2,
-      "ratingCount": 115,
+      "ratingCount": 116,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -2142,7 +2142,7 @@
           "recommended": "16 GB"
         }
       ],
-      "maxInstallSize": 59942305792,
+      "maxInstallSize": 59951976448,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/arc-raiders/9NDF1F263RZ4"
     },
@@ -2836,7 +2836,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21206,
+      "ratingCount": 21207,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -3442,7 +3442,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 377,
+      "ratingCount": 378,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -3817,8 +3817,7 @@
         "Multijugador en línea  (2-4)",
         "Un jugador",
         "60 fps +",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -3923,7 +3922,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.9,
-      "ratingCount": 316,
+      "ratingCount": 317,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -4145,8 +4144,7 @@
         "HDR10",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -4450,8 +4448,7 @@
         "4K Ultra HD",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -4502,8 +4499,7 @@
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -5447,8 +5443,7 @@
         "Compras en del juego (incluye artículos aleatorios)"
       ],
       "capabilities": [
-        "Multijugador en línea  (4-64)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (4-64)"
       ],
       "systemRequirements": [
         {
@@ -5601,8 +5596,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2.2,
-      "ratingCount": 243,
+      "rating": 2.3,
+      "ratingCount": 242,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -6514,7 +6509,7 @@
     {
       "id": "BP8T903FZL2X",
       "title": "BioShock 2: Legacy Edition",
-      "description": "BioShock 2: Legacy Edition incluye BioShock 2 Remastered, las actualizaciones de Legacy Edition indicadas a continuación y todo el contenido descargable para un jugador posterior al lanzamiento, incluidos Guarida de Minerva y Las pruebas del protector.\n\nActualizaciones de la Legacy Edition:\n• Periódicos y diarios coleccionables que amplían el trasfondo de la historia\n• Nuevos logros\n• Compatibilidad con 60 FPS y resolución de hasta 4K\n• Optimizaciones técnicas y mejoras de jugabilidad\n\nRecompensas de cuenta de 2K:\n• Modelos de arma \"Oro reluciente\" con cuenta de 2K*\n• Modelos de arma \"Municiones atemporales\" al suscribirse al boletín con la cuenta de 2K**\n\nVuelve a visitar la ciudad submarina de Rapture en esta secuela del icónico FPS, ambientada ocho años después de los eventos del primer BioShock.\n\nMira a través de los ojos del sujeto Delta, un prototipo de Big Daddy mutado en una misión de vida o muerte para rescatar a su Little Sister, Eleanor. Es el año 1968 y gran parte de la fracturada sociedad de Rapture se ha unido a un culto colectivista liderado por la persuasiva Dra. Sofia Lamb. Usa una gama de poderes de plásmidos nuevos y ya conocidos, enfréntate a enemigos más mortíferos y atraviesa el interior art déco de Rapture hasta el fondo del océano, mientras te persigue la próxima generación de protectoras creadas con bioingeniería: las Big Sisters.\n\nREGRESA A UNA RAPTURE EN CONSTANTE EVOLUCIÓN\nSé testigo de la metamorfosis que Sofia Lamb y sus seguidores desataron en la ciudad. Después de que en 1960 el descenso de Jack cambiara a Rapture para siempre, la Dra. Lamb aprovechó la oportunidad para llenar un vacío de poder dejado por los visionarios fundadores de la ciudad. Ábrete camino por una distopía aún más decadente y enfréntate a tus homólogos Big Daddy, a las mortales Big Sisters y a oleadas de splicers fieles a Lamb, aún más peligrosos por compartir un propósito superior.\n\nUSA LA DOBLE EMPUÑADURA COMO UN TEMIBLE BIG DADDY\nEn la piel del sujeto Delta, el Big Daddy original que logró vincularse con éxito a una Little Sister, defiéndete de los depredadores de Rapture con un arsenal mejorado de plásmidos y armas. Empuña simultáneamente un arma y un plásmido por primera vez en la saga, o enfunda tu arma de fuego para equipar la icónica perforadora de mano y pulverizar a los enemigos. Coloca trampas, usa herramientas recuperadas como letales armas improvisadas y aprovecha tu monstruosa fuerza para destruir a tus enemigos como ningún habitante de la superficie podría.\n\nENFRÉNTATE A BIG SISTERS PERSISTENTES\nAlgunas Little Sisters han crecido y han aprendido bien de sus defensores Big Daddy. Estas nuevas e impredecibles adversarias siguen tus movimientos por Rapture. Te vigilan atentamente a través de las viseras de sus oscuras y estilizadas escafandras mientras buscas, salvas o cosechas a sus hermanas pequeñas. Incluso el sujeto Delta es superado por la agilidad inhumana de las Big Sisters, que pueden aprovechar para atacarte por sorpresa en cualquier momento en épica y dinámicas batallas.\n\nDESCUBRE MÁS SOBRE RAPTURE Y SOBREVIVE A LOS ASALTOS DE LOS SPLICERS\nBusca un superordenador conocido como el Pensador y explora regiones inéditas de Rapture en Guarida de Minerva, una historia independiente muy aclamada. Sobrevive a oleadas de splicers sedientos de ADAM en Las pruebas de protector, mientras despliegas tácticamente armas especializadas y equipamientos de plásmidos para proteger a las Little Sisters a toda costa.\n\nDESCUBRE NUEVAS HISTORIAS ENTRE LAS RUINAS DECADENTES DE RAPTURE\nAdéntrate aún más en el mundo de BioShock 2 con la Legacy Edition. Busca diarios personales y recortes de periódicos que cuentan la historia de los supervivientes de Rapture mientras se adaptan al nuevo orden creado por el ascenso de Sofia Lamb. Ponte a prueba con nuevos logros inspirados por los fans, como completar el juego entero sin disparar ni una sola bala.\n\n* Las recompensas de modelos de arma \"Oro reluciente\" requieren una cuenta de 2K vinculada al juego. Una por cuenta de 2K. Nulo donde esté prohibido.\n** Las recompensas de modelos de arma \"Municiones atemporales\" requieren suscripción a boletines y mensajes promocionales relacionados con la franquicia BioShock de 2K y sus afiliados utilizando tu cuenta de 2K. Una por cuenta de 2K. Nulo donde esté prohibido. Sujeto a términos.",
+      "description": "BioShock 2: Legacy Edition incluye BioShock 2 Remastered, las actualizaciones de Legacy Edition indicadas a continuación y todo el contenido descargable para un jugador posterior al lanzamiento, incluidos Guarida de Minerva y Las pruebas del protector.\n\nActualizaciones de la Legacy Edition:\n• Periódicos y diarios coleccionables que amplían el trasfondo de la historia\n• Nuevos logros\n• Compatibilidad con 60 FPS y resolución de hasta 4K\n• Optimizaciones técnicas y mejoras de jugabilidad\n\nRecompensas de cuenta de 2K:\n• Modelos de arma \"Oro reluciente\" con cuenta de 2K*\n• Modelos de arma \"Municiones atemporales\" al suscribirse al boletín con la cuenta de 2K**\n\nVuelve a visitar la ciudad submarina de Rapture en esta secuela del icónico FPS, ambientada ocho años después de los eventos del primer BioShock.\n\nMira a través de los ojos del sujeto Delta, un prototipo de Big Daddy mutado en una misión de vida o muerte para rescatar a su Little Sister, Eleanor. Es el año 1968 y gran parte de la fracturada sociedad de Rapture se ha unido a un culto colectivista liderado por la persuasiva Dra. Sofia Lamb. Usa una gama de poderes de plásmidos nuevos y ya conocidos, enfréntate a enemigos más mortíferos y atraviesa el interior art déco de Rapture hasta el fondo del océano, mientras te persigue la próxima generación de protectoras creadas con bioingeniería: las Big Sisters.\n\nREGRESA A UNA RAPTURE EN CONSTANTE EVOLUCIÓN\nSé testigo de la metamorfosis que Sofia Lamb y sus seguidores desataron en la ciudad. Después de que en 1960 el descenso de Jack cambiara a Rapture para siempre, la Dra. Lamb aprovechó la oportunidad para llenar un vacío de poder dejado por los visionarios fundadores de la ciudad. Ábrete camino por una distopía aún más decadente y enfréntate a tus homólogos Big Daddy, a las mortales Big Sisters y a oleadas de splicers fieles a Lamb, aún más peligrosos por compartir un propósito superior.\n\nUSA LA DOBLE EMPUÑADURA COMO UN TEMIBLE BIG DADDY\nEn la piel del sujeto Delta, el Big Daddy original que logró vincularse con éxito a una Little Sister, defiéndete de los depredadores de Rapture con un arsenal mejorado de plásmidos y armas. Empuña simultáneamente un arma y un plásmido por primera vez en la saga, o enfunda tu arma de fuego para equipar la icónica perforadora de mano y pulverizar a los enemigos. Coloca trampas, usa herramientas recuperadas como letales armas improvisadas y aprovecha tu monstruosa fuerza para destruir a tus enemigos como ningún habitante de la superficie podría.\n\nENFRÉNTATE A BIG SISTERS PERSISTENTES\nAlgunas Little Sisters han crecido y han aprendido bien de sus defensores Big Daddy. Estas nuevas e impredecibles adversarias siguen tus movimientos por Rapture. Te vigilan atentamente a través de las viseras de sus oscuras y estilizadas escafandras mientras buscas, salvas o cosechas a sus hermanas pequeñas. Incluso el sujeto Delta es superado por la agilidad inhumana de las Big Sisters, que pueden aprovechar para atacarte por sorpresa en cualquier momento en épica y dinámicas batallas.\n\nDESCUBRE MÁS SOBRE RAPTURE Y SOBREVIVE A LOS ASALTOS DE LOS SPLICERS\nBusca un superordenador conocido como el Pensador y explora regiones inéditas de Rapture en Guarida de Minerva, una historia independiente muy aclamada. Sobrevive a oleadas de splicers sedientos de ADAM en Las pruebas de protector, mientras despliegas tácticamente armas especializadas y equipamientos de plásmidos para proteger a las Little Sisters a toda costa.\n\nDESCUBRE NUEVAS HISTORIAS ENTRE LAS RUINAS DECADENTES DE RAPTURE\nAdéntrate aún más en el mundo de BioShock 2 con la Legacy Edition. Busca diarios personales y recortes de periódicos que cuentan la historia de los supervivientes de Rapture mientras se adaptan al nuevo orden creado por el ascenso de Sofia Lamb. Ponte a prueba con nuevos logros inspirados por los fans, como completar el juego entero sin disparar ni una sola bala.\n\n* Las recompensas de modelos de arma \"Oro reluciente\" requieren una cuenta de 2K vinculada al juego. Una por cuenta de 2K. Nulo donde esté prohibido.\n** Las recompensas de modelos de arma \"Municiones atemporales\" requieren suscripción a boletines y mensajes promocionales relacionados con la franquicia BioShock de 2K y sus afiliados utilizando tu cuenta de 2K. Una por cuenta de 2K. Nulo donde esté prohibido. Sujeto a términos.\n\n©2007 - 2026 Take-Two Interactive Software Inc. Publicado por 2K. BioShock, BioShock 2, BioShock Infinite, 2K y los logotipos relacionados son marcas comerciales de Take-Two Interactive Software, Inc. Todas las demás marcas y marcas comerciales son propiedad de sus respectivos propietarios. Todos los derechos reservados.\n\nEl uso de este producto requiere la aceptación del siguiente acuerdo de licencia de usuario final: http://www.take2games.com/eula/",
       "shortDescription": "Regresa a una Rapture transformada y enfréntate a terrores aún más profundos en esta secuela del clásico juego de disparos en primera persona.",
       "developer": "2K Boston, 2K Australia, Blind Squirrel",
       "publisher": "2K",
@@ -6526,8 +6521,8 @@
         "https://store-images.s-microsoft.com/image/apps.34301.68428394162202703.a373fb20-43f8-4ced-94bf-35a965fd7e51.2ad2e77c-d7ff-44ec-9967-65a8ec56c16b",
         "https://store-images.s-microsoft.com/image/apps.35392.68428394162202703.a373fb20-43f8-4ced-94bf-35a965fd7e51.aa97c993-9550-40b8-8d94-5d5c9d02270a"
       ],
-      "videoUrl": "",
-      "videoCaption": "",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/68428394162202703/1873a1ff-d3e9-4ba2-86e6-ce6fc39e6e1b/manifest.m3u8",
+      "videoCaption": "BioShock 2: Legacy Edition",
       "releaseDate": "2016-09-16",
       "categories": [
         "Shooter"
@@ -6678,7 +6673,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 85,
+      "ratingCount": 86,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -9368,8 +9363,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2.7,
-      "ratingCount": 640,
+      "rating": 2.6,
+      "ratingCount": 642,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -12873,9 +12868,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -12921,9 +12914,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -13984,7 +13975,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.5,
-      "ratingCount": 285,
+      "ratingCount": 286,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -14607,8 +14598,7 @@
       "capabilities": [
         "Un jugador",
         "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -14749,8 +14739,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "4K Ultra HD",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -15275,7 +15264,7 @@
           "recommended": "2 GB"
         }
       ],
-      "maxInstallSize": 1638887424,
+      "maxInstallSize": 1644326912,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/dome-keeper/9P8XKV2D5DZ5"
     },
@@ -15311,7 +15300,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 365,
+      "ratingCount": 364,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -15914,9 +15903,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -15963,9 +15950,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -17569,8 +17554,8 @@
       "shortDescription": "¡En Enlisted, no sólo estarás al mando de un solo soldado, sino de todo un escuadrón! Este shooter MMO basado en escuadrones recrea las batallas clave de la guerra más sangrienta del siglo XX, con cientos de soldados, tanques y aviones participando en cada batalla.",
       "developer": "Darkflow Software",
       "publisher": "Gaijin Distribution Kft",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.61345.13628462776883363.b5671ab7-c80f-40e6-93ba-83e5efc0e1a5.29102d0c-f57a-415d-ab4d-98abb74ad700",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.20102.13628462776883363.b5671ab7-c80f-40e6-93ba-83e5efc0e1a5.272042f4-6799-4f5f-b3ea-72af5e545371",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.18393.13628462776883363.92972fdd-d8d6-426e-94a0-00cd18eb498d.ae04340c-0442-43e4-a0d3-3dd561e0203a",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.4129.13628462776883363.92972fdd-d8d6-426e-94a0-00cd18eb498d.cf5eab7d-bb7a-48b4-964f-839ce786eb94",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.54225.13628462776883363.5ca58583-9cb9-4548-b09e-0efa62c22db0.a4af2a7e-1afa-4985-bd63-86eda5d35194",
         "https://store-images.s-microsoft.com/image/apps.11953.13628462776883363.5ca58583-9cb9-4548-b09e-0efa62c22db0.200ade70-3506-4a4e-a2da-bf4eaaf50477",
@@ -17654,7 +17639,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 62117367808,
+      "maxInstallSize": 63611936768,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/enlisted/9NHKL695M9F2"
     },
@@ -17721,7 +17706,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 62118408192,
+      "maxInstallSize": 63520235520,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/enlisted-xbox-one/9PF432CVQBXT"
     },
@@ -17953,10 +17938,10 @@
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.43243.13852861338743544.9de827f6-aba1-46d4-b1da-516d3979d4f0.eb55fafa-2a78-43be-9d30-7155aa5d4134",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.40633.13852861338743544.9de827f6-aba1-46d4-b1da-516d3979d4f0.b8741047-847c-4b7a-af5c-b551585865f8",
       "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.4690.13852861338743544.9de827f6-aba1-46d4-b1da-516d3979d4f0.9898ee91-a695-4b92-86e8-ef52d5dabb78",
+        "https://store-images.s-microsoft.com/image/apps.949.13852861338743544.9de827f6-aba1-46d4-b1da-516d3979d4f0.597e96db-8b4d-459d-9089-c9920e9055de",
         "https://store-images.s-microsoft.com/image/apps.34633.13852861338743544.9de827f6-aba1-46d4-b1da-516d3979d4f0.de3550d0-907c-4455-8cba-095fad9c988f",
-        "https://store-images.s-microsoft.com/image/apps.39658.13852861338743544.9de827f6-aba1-46d4-b1da-516d3979d4f0.12356bb5-df04-432c-95bd-44af3e59faff",
-        "https://store-images.s-microsoft.com/image/apps.35256.13852861338743544.9de827f6-aba1-46d4-b1da-516d3979d4f0.02397e15-be77-4513-a33d-7853dcd26d34",
-        "https://store-images.s-microsoft.com/image/apps.4690.13852861338743544.9de827f6-aba1-46d4-b1da-516d3979d4f0.9898ee91-a695-4b92-86e8-ef52d5dabb78"
+        "https://store-images.s-microsoft.com/image/apps.47056.13852861338743544.be924725-baf9-4e3c-90a5-7e405c2a5ca6.dc7d2b64-6fc5-4ab4-ab90-80722e1ad8bb"
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/0ce7862a-f7f8-44ef-ba1a-81d9020d4509-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "Escape the Backrooms Coming Soon Trailer",
@@ -18007,7 +17992,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 27891896320,
+      "maxInstallSize": 29373120512,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/escape-the-backrooms/9MW15L8FRT9P"
     },
@@ -18277,8 +18262,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "4K Ultra HD",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -18388,8 +18372,7 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador local de Xbox (2-2)",
         "4K Ultra HD",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -18584,8 +18567,7 @@
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -19062,9 +19044,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -19524,8 +19504,7 @@
       "capabilities": [
         "Un jugador",
         "Optimizado para Xbox Series X|S",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -21122,7 +21101,7 @@
       "hasDiscount": true,
       "discountPercent": 80,
       "rating": 4.3,
-      "ratingCount": 74,
+      "ratingCount": 75,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -22067,7 +22046,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4677,
+      "ratingCount": 4679,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -22228,7 +22207,7 @@
       "hasDiscount": true,
       "discountPercent": 25,
       "rating": 4.1,
-      "ratingCount": 393,
+      "ratingCount": 392,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -22475,7 +22454,7 @@
           "recommended": "6 GB"
         }
       ],
-      "maxInstallSize": 91041792000,
+      "maxInstallSize": 91291148288,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/fragpunk/9MW715J1P29D"
     },
@@ -22979,8 +22958,7 @@
         "Multijugador multiplataforma de Xbox",
         "Un jugador",
         "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox",
-        "FPS Boost Series X | S"
+        "Cooperación multiplataforma de Xbox"
       ],
       "systemRequirements": [
         {
@@ -23039,8 +23017,7 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -23099,8 +23076,7 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -23167,8 +23143,7 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -23254,7 +23229,7 @@
       "hasDiscount": true,
       "discountPercent": 30,
       "rating": 4.4,
-      "ratingCount": 535,
+      "ratingCount": 536,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -23392,8 +23367,7 @@
         "Multijugador multiplataforma de Xbox",
         "Un jugador",
         "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox",
-        "FPS Boost Series X | S"
+        "Cooperación multiplataforma de Xbox"
       ],
       "systemRequirements": [
         {
@@ -23573,8 +23547,7 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador local de Xbox (2-2)",
         "Multijugador en línea  (2-8)",
-        "Pantalla dividida o compartida",
-        "FPS Boost Series X | S"
+        "Pantalla dividida o compartida"
       ],
       "systemRequirements": [
         {
@@ -24573,11 +24546,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 19.99,
+      "price": 14.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 25,
       "rating": 3.9,
       "ratingCount": 12,
       "ageRating": 12,
@@ -24677,7 +24650,7 @@
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/9deae9b6-4e92-49f5-ad83-d4d80458b8c8-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "GRID Legends | Live Stream Highlights",
-      "releaseDate": "2022-02-25",
+      "releaseDate": "2022-02-24",
       "categories": [
         "Carreras y vuelo"
       ],
@@ -25459,8 +25432,7 @@
         "HDR10",
         "Cooperación multiplataforma de Xbox",
         "Xbox One X mejorado",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -25760,7 +25732,7 @@
       "hasDiscount": true,
       "discountPercent": 40,
       "rating": 3.8,
-      "ratingCount": 207,
+      "ratingCount": 206,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -25972,8 +25944,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "Cooperativo en línea  (2-2)",
-        "Multijugador en línea  (2-2)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (2-2)"
       ],
       "systemRequirements": [
         {
@@ -26408,6 +26379,66 @@
       "maxInstallSize": 51819290624,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/hellblade-ii-senua-s-saga/9PMBB7NGHV95"
+    },
+    {
+      "id": "C4Z7QM8FSXM2",
+      "title": "Hellblade: Senua's Sacrifice",
+      "description": "De los creadores de Heavenly Sword, Enslaved: Odyssey to the West y DmC: Devil May Cry llega el viaje brutal de una guerrera hacia el mito y la locura.\r\n\r\nAmbientado en la era vikinga, una guerrera celta destrozada se embarca en una misión onírica obsesiva para luchar por el alma de su difunto amante. \r\n\r\nCreado en colaboración con neurocientíficos y personas que sufren psicosis, Hellblade: El Sacrificio de Senua te sumerge de lleno en la furia melancólica de la mente desquebrajada de Senua.",
+      "shortDescription": "De los creadores de Heavenly Sword, Enslaved: Odyssey to the West y DmC: Devil May Cry llega el viaje brutal de una guerrera hacia el mito y la locura.\r\n\r\nAmbientado en la era vikinga, una guerrera celta destrozada se embarca en una misión onírica obsesiva para luchar por el alma de su difunto amante. \r\n\r\nCreado en colaboración con neurocientíficos y personas que sufren psicosis, Hellblade: El Sacrificio de Senua te sumerge de lleno en la furia melancólica de la mente desquebrajada de Senua.",
+      "developer": "Ninja Theory Ltd",
+      "publisher": "Ninja Theory Ltd",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.28362.67453348098260763.a9f96429-c651-425e-97d2-e8861561f15f.f7b26f7f-73d8-4f53-9f3b-4d9e4e4d23f0",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.41285.67453348098260763.a9f96429-c651-425e-97d2-e8861561f15f.d158352c-5ab5-4cf5-b164-a802f79dcbb4",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.36408.67453348098260763.a9f96429-c651-425e-97d2-e8861561f15f.6fa0e006-6905-4ec6-8e54-86cb8360ff63",
+        "https://store-images.s-microsoft.com/image/apps.34451.67453348098260763.a9f96429-c651-425e-97d2-e8861561f15f.bb37f910-87c0-4d25-aa2c-c62ff3603243",
+        "https://store-images.s-microsoft.com/image/apps.62656.67453348098260763.a9f96429-c651-425e-97d2-e8861561f15f.be026cb6-4d45-4156-b55e-b039d7e11a2b",
+        "https://store-images.s-microsoft.com/image/apps.12499.67453348098260763.a9f96429-c651-425e-97d2-e8861561f15f.2dbf4de5-d415-4cac-a7d6-0c04569d206f"
+      ],
+      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/64b239f1-934d-42fd-8ff1-9614cb0a8aa0-AVS.m3u8?packagedStreaming=true",
+      "videoCaption": "Hellblade: Senua's Sacrifice - Optimised For Xbox Series X|S",
+      "releaseDate": "2018-04-11",
+      "categories": [
+        "Acción y aventura"
+      ],
+      "tiers": [
+        "essential",
+        "premium",
+        "ultimate"
+      ],
+      "platform": "console",
+      "price": 29.99,
+      "msrp": 29.99,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 4.4,
+      "ratingCount": 574,
+      "ageRating": 18,
+      "pegiRating": "PEGI 18",
+      "pegiDescription": "Apropiado a partir de 18 años",
+      "interactiveDescriptions": [],
+      "capabilities": [
+        "4K Ultra HD",
+        "HDR10",
+        "Un jugador",
+        "Optimizado para Xbox Series X|S",
+        "Entrega inteligente",
+        "Xbox One X mejorado",
+        "Logros de Xbox",
+        "Presencia de Xbox",
+        "Cosas guardadas en la nube de Xbox"
+      ],
+      "systemRequirements": [
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        }
+      ],
+      "maxInstallSize": 20568199168,
+      "hasAddOns": false,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/hellblade-senua-s-sacrifice/C4Z7QM8FSXM2"
     },
     {
       "id": "9NCLP4LV5K7Z",
@@ -27198,7 +27229,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3,
-      "ratingCount": 106,
+      "ratingCount": 107,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -27399,8 +27430,7 @@
         "Controlador para juegos para PC",
         "Logros de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -27482,7 +27512,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 494,
+      "ratingCount": 496,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -29647,7 +29677,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.7,
-      "ratingCount": 23,
+      "ratingCount": 22,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -32107,9 +32137,7 @@
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -32653,7 +32681,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 33,
+      "ratingCount": 34,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32772,7 +32800,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52169,
+      "ratingCount": 52170,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -33037,8 +33065,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 4.1,
-      "ratingCount": 32,
+      "rating": 4.2,
+      "ratingCount": 33,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33291,7 +33319,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 16092,
+      "ratingCount": 16093,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33486,7 +33514,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 61830,
+      "ratingCount": 61833,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33691,8 +33719,7 @@
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -33739,9 +33766,7 @@
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -35508,8 +35533,7 @@
         "Xbox One X mejorado",
         "Logros de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -35860,7 +35884,7 @@
       "hasDiscount": true,
       "discountPercent": 80,
       "rating": 4.1,
-      "ratingCount": 130,
+      "ratingCount": 129,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -36485,8 +36509,7 @@
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -36672,7 +36695,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.2,
-      "ratingCount": 141,
+      "ratingCount": 142,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -36731,7 +36754,7 @@
           "recommended": "Mouse integrado"
         }
       ],
-      "maxInstallSize": 122212823040,
+      "maxInstallSize": 122212950016,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/once-human/9N0QWXC09MPT"
     },
@@ -37077,7 +37100,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 5362655232,
+      "maxInstallSize": 5478387712,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/outbound/9PFWZMT737GG"
     },
@@ -37129,8 +37152,7 @@
         "Un jugador",
         "Logros de Xbox",
         "Presencia de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -37394,7 +37416,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 148950032384,
+      "maxInstallSize": 149288280064,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/overwatch/C1C4DZJPBC2V"
     },
@@ -37477,11 +37499,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 29.99,
+      "price": 20.99,
       "msrp": 29.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 30,
       "rating": 3.6,
       "ratingCount": 847,
       "ageRating": 12,
@@ -37533,7 +37555,7 @@
           "recommended": "32 GB"
         }
       ],
-      "maxInstallSize": 33103925248,
+      "maxInstallSize": 35348525056,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/palworld/9NKV34XDW014"
     },
@@ -38852,8 +38874,7 @@
         "Cooperación local de Xbox (2-4)",
         "Cooperativo en línea  (2-4)",
         "Multijugador local de Xbox (2-2)",
-        "Multijugador en línea  (2-26)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (2-26)"
       ],
       "systemRequirements": [
         {
@@ -38906,8 +38927,7 @@
         "Cooperación local de Xbox (2-4)",
         "Cooperativo en línea  (2-4)",
         "Multijugador local de Xbox (2-2)",
-        "Multijugador en línea  (2-24)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (2-24)"
       ],
       "systemRequirements": [
         {
@@ -38962,8 +38982,7 @@
         "Multijugador en línea  (2-24)",
         "4K Ultra HD",
         "HDR10",
-        "Pantalla dividida o compartida",
-        "FPS Boost Series X | S"
+        "Pantalla dividida o compartida"
       ],
       "systemRequirements": [
         {
@@ -39273,8 +39292,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -40907,8 +40925,7 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -41868,7 +41885,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 363,
+      "ratingCount": 362,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -42746,17 +42763,17 @@
     {
       "id": "C125W9BG2K0V",
       "title": "Rocket League®",
-      "description": "¡JUEGA A ROCKET LEAGUE GRATIS!\r\n\r\nDescarga y compite en este intenso híbrido de fútbol de estilo arcade y caos a cuatro ruedas. Desbloquea los objetos del Rocket Pass, aumenta tu rango competitivo, únete a torneos competitivos, completa desafíos, disfruta del progreso multiplataforma y mucho más. El campo te espera. ¡Diviértete por goleada! \r\n\r\n---\r\n\r\n© 2015-2026 Psyonix LLC, Rocket League, Psyonix, and all related marks and logos are registered trademarks or trademarks of Psyonix LLC. All rights reserved. All other trademarks are property of their respective owners.",
-      "shortDescription": "¡JUEGA A ROCKET LEAGUE GRATIS!\r\n\r\nDescarga y compite en este intenso híbrido de fútbol de estilo arcade y caos a cuatro ruedas. Desbloquea los objetos del Rocket Pass, aumenta tu rango competitivo, únete a torneos competitivos, completa desafíos, disfruta del progreso multiplataforma y mucho más. El campo te espera. ¡Diviértete por goleada! ",
+      "description": "¡JUEGA A ROCKET LEAGUE GRATIS!\n\nDescarga y compite en este intenso híbrido de fútbol de estilo arcade y caos a cuatro ruedas. Desbloquea los objetos del Rocket Pass, aumenta tu rango competitivo, únete a torneos competitivos, completa desafíos, disfruta del progreso multiplataforma y mucho más. El campo te espera. ¡Diviértete por goleada! \n\n---\n\n© 2015-2027 Psyonix LLC, Rocket League, Psyonix, and all related marks and logos are registered trademarks or trademarks of Psyonix LLC. All rights reserved. All other trademarks are property of their respective owners.",
+      "shortDescription": "¡JUEGA A ROCKET LEAGUE GRATIS!\n\nDescarga y compite en este intenso híbrido de fútbol de estilo arcade y caos a cuatro ruedas. Desbloquea los objetos del Rocket Pass, aumenta tu rango competitivo, únete a torneos competitivos, completa desafíos, disfruta del progreso multiplataforma y mucho más. El campo te espera. ¡Diviértete por goleada! ",
       "developer": "PSYONIX LLC",
       "publisher": "PSYONIX LLC",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.6066.65187692735347017.3990a461-2db8-41ef-8bf8-33d50ff2e82a.7bb9a856-df77-4e8b-a605-7863390a7aa0",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.22320.65187692735347017.3990a461-2db8-41ef-8bf8-33d50ff2e82a.685b86cc-f3f3-4adb-b418-90e41312ac33",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.57917.65187692735347017.cfcf06d0-506a-450c-833b-93f1ec288265.b7e566c6-e6c9-473e-bb7b-4f00cbbd00bc",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.57696.65187692735347017.cfcf06d0-506a-450c-833b-93f1ec288265.385e3222-fe63-4716-9b31-9b6e0628f980",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.59542.65187692735347017.3990a461-2db8-41ef-8bf8-33d50ff2e82a.2b6b7aed-d4f1-4889-ac8b-22f14b691d03",
-        "https://store-images.s-microsoft.com/image/apps.45156.65187692735347017.3990a461-2db8-41ef-8bf8-33d50ff2e82a.5a1c4808-4cdb-4992-a61a-b747b2f39f57",
-        "https://store-images.s-microsoft.com/image/apps.55433.65187692735347017.3990a461-2db8-41ef-8bf8-33d50ff2e82a.d682a5b2-8a20-49aa-aa98-38a3a4640ea8",
-        "https://store-images.s-microsoft.com/image/apps.13530.65187692735347017.3990a461-2db8-41ef-8bf8-33d50ff2e82a.de3417fd-5d6a-4825-995a-a7861cc5f086"
+        "https://store-images.s-microsoft.com/image/apps.9214.65187692735347017.cfcf06d0-506a-450c-833b-93f1ec288265.b214456c-8a31-420e-bf08-495bb4426219",
+        "https://store-images.s-microsoft.com/image/apps.16528.65187692735347017.cfcf06d0-506a-450c-833b-93f1ec288265.f6ab21d8-bcd5-4ce7-98ab-e7e8d2f01a34",
+        "https://store-images.s-microsoft.com/image/apps.16701.65187692735347017.cfcf06d0-506a-450c-833b-93f1ec288265.1c172bb2-d339-488d-9b88-045330c04adb",
+        "https://store-images.s-microsoft.com/image/apps.56727.65187692735347017.cfcf06d0-506a-450c-833b-93f1ec288265.5d95b83e-a752-4b77-88db-9bd0343c18fe"
       ],
       "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/65187692735347017/cb418b85-c938-4d7a-aed7-64abbb7dfae0/manifest.m3u8",
       "videoCaption": "Season 24",
@@ -43699,9 +43716,7 @@
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -44874,7 +44889,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 2173440000,
+      "maxInstallSize": 3498123264,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/sledding-game/9N9C1TB18R3B"
     },
@@ -45649,7 +45664,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 2596651008,
+      "maxInstallSize": 2596323328,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/speedrunners-2-king-of-speed/9PPKR9N31BW6"
     },
@@ -46247,8 +46262,7 @@
         "Multijugador en línea  (8-40)",
         "HDR10",
         "Pantalla dividida o compartida",
-        "Xbox One X mejorado",
-        "FPS Boost Series X"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -46359,7 +46373,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 5,
-      "ratingCount": 2,
+      "ratingCount": 3,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -47186,8 +47200,7 @@
         "Cooperativo en línea  (2-4)",
         "Multijugador en línea  (2-4)",
         "HDR10",
-        "Xbox One X mejorado",
-        "FPS Boost Series S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -47554,8 +47567,7 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -50613,8 +50625,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -51736,8 +51747,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.8,
-      "ratingCount": 20,
+      "rating": 3.9,
+      "ratingCount": 21,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -53042,8 +53053,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "Multijugador en línea  (2-16)",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -53702,8 +53712,7 @@
         "4K Ultra HD",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -55155,8 +55164,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -55592,8 +55600,7 @@
         "Multijugador local de Xbox (2-2)",
         "4K Ultra HD",
         "Pantalla dividida o compartida",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -56132,11 +56139,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 14.99,
+      "price": 10.49,
       "msrp": 14.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 30,
       "rating": 1.8,
       "ratingCount": 47,
       "ageRating": 3,
@@ -56574,8 +56581,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 4.4,
-      "ratingCount": 7,
+      "rating": 4.5,
+      "ratingCount": 8,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -57609,8 +57616,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -58011,8 +58017,7 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador en línea  (2-4)",
         "Un jugador",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -58202,8 +58207,7 @@
         "Cooperativo en línea  (2-8)",
         "Multijugador en línea  (2-8)",
         "Un jugador",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -58550,8 +58554,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.7,
-      "ratingCount": 51,
+      "rating": 3.8,
+      "ratingCount": 52,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -60651,7 +60655,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 90,
+      "ratingCount": 91,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
