@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T04:10:25.597Z",
+  "updatedAt": "2026-12-16T03:18:02.893Z",
   "market": "ES",
   "language": "es-ES",
-  "totalGames": 817,
+  "totalGames": 818,
   "counts": {
     "essential": 133,
-    "premium": 567,
-    "pc": 485,
-    "ultimate": 720,
-    "total": 817
+    "premium": 568,
+    "pc": 486,
+    "ultimate": 721,
+    "total": 818
   },
   "categories": [
     "Acción y aventura",
@@ -19,6 +19,7 @@
     "Estrategia",
     "Herramientas",
     "Juegos de mesa",
+    "Juegos de palabras",
     "Juegos de rol",
     "Lucha",
     "Música",
@@ -2259,7 +2260,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 217782886400,
+      "maxInstallSize": 217788948480,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/ark-survival-ascended/9P33VJGVPHVP"
     },
@@ -2811,9 +2812,9 @@
       "heroImage": "https://store-images.s-microsoft.com/image/apps.53163.14471421918435459.ac5aea21-4fb1-43bd-a948-1b649d60da47.12da6cf7-9517-498c-b687-2558f266d9ca",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.2695.14471421918435459.9f7a2948-91cb-4362-88d1-34af2a02ae78.96386fc5-d5d9-426f-9993-a3e9c35beabf",
-        "https://store-images.s-microsoft.com/image/apps.60619.14471421918435459.9f7a2948-91cb-4362-88d1-34af2a02ae78.a001bfae-6b36-4f1f-b994-bc13b8612f47",
+        "https://store-images.s-microsoft.com/image/apps.42723.14471421918435459.93af02a0-0ca3-434a-8fac-1e0a9cf9594d.ed4206fd-55c5-4332-b1af-9ce226eea52f",
         "https://store-images.s-microsoft.com/image/apps.39563.14471421918435459.9f7a2948-91cb-4362-88d1-34af2a02ae78.f2290f0a-0116-4350-b9ca-556f60143d78",
-        "https://store-images.s-microsoft.com/image/apps.20972.14471421918435459.9f7a2948-91cb-4362-88d1-34af2a02ae78.f81024e3-512d-471f-bece-503679c054e6"
+        "https://store-images.s-microsoft.com/image/apps.45704.14471421918435459.93af02a0-0ca3-434a-8fac-1e0a9cf9594d.09f273e5-1ed0-47ad-9db3-5923788a3cf5"
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/38e7b064-cda7-4621-be6f-5bb1b1c6914d-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "Anniversary Trailer",
@@ -2836,7 +2837,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21207,
+      "ratingCount": 21209,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -3817,7 +3818,8 @@
         "Multijugador en línea  (2-4)",
         "Un jugador",
         "60 fps +",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -3922,7 +3924,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.9,
-      "ratingCount": 317,
+      "ratingCount": 318,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -4144,7 +4146,8 @@
         "HDR10",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -4448,7 +4451,8 @@
         "4K Ultra HD",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -4499,7 +4503,8 @@
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -5443,7 +5448,8 @@
         "Compras en del juego (incluye artículos aleatorios)"
       ],
       "capabilities": [
-        "Multijugador en línea  (4-64)"
+        "Multijugador en línea  (4-64)",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -5657,8 +5663,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.5,
-      "ratingCount": 255,
+      "rating": 3.4,
+      "ratingCount": 256,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -6020,7 +6026,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 148,
+      "ratingCount": 149,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -9364,7 +9370,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.6,
-      "ratingCount": 642,
+      "ratingCount": 644,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -9857,7 +9863,7 @@
           "recommended": "x64"
         },
         {
-          "title": "Gr��ficos",
+          "title": "Gráficos",
           "minimum": "GTX 1060",
           "recommended": ""
         },
@@ -9882,7 +9888,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 3759325184,
+      "maxInstallSize": 3574116352,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/chained-beasts/9PKZRN4RJRC9"
     },
@@ -10162,7 +10168,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 22153502720,
+      "maxInstallSize": 22156255232,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/cities-skylines-remastered/9MZ4GBWX9GND"
     },
@@ -10253,7 +10259,7 @@
           "recommended": "2 GB"
         }
       ],
-      "maxInstallSize": 19363864576,
+      "maxInstallSize": 19364524032,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/cities-skylines-windows-10-edition/9NWVC7XP3PFD"
     },
@@ -10313,7 +10319,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 12877242368,
+      "maxInstallSize": 12880015360,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/cities-skylines-xbox-one-edition/C4GH8N6ZXG5L"
     },
@@ -11886,11 +11892,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 59.99,
+      "price": 35.99,
       "msrp": 59.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 40,
       "rating": 1,
       "ratingCount": 3,
       "ageRating": 3,
@@ -12291,7 +12297,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 1.3,
-      "ratingCount": 48,
+      "ratingCount": 49,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -12868,7 +12874,9 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -12914,7 +12922,9 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -14598,7 +14608,8 @@
       "capabilities": [
         "Un jugador",
         "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -14739,7 +14750,8 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "4K Ultra HD",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -15162,6 +15174,76 @@
       "maxInstallSize": 2427752448,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/dodo-duckie/9P7S9F02293J"
+    },
+    {
+      "id": "9MWQ4NQ5WX37",
+      "title": "Doki Doki Literature Club Plus!",
+      "description": "¡Sumérgete en una excelente experiencia de terror psicológico!\r\n\r\n¡Te damos la bienvenida a un mundo de poesía y romance! Escribe poemas para la persona que te gusta y borra los errores que cometas por el camino para conseguir el final perfecto. ¡Es el momento de descubrir por qué DDLC es uno de los juegos de terror psicológicos más queridos de la época!\r\n\r\nEres el personaje principal, quien se une a regañadientes al club de literatura en busca de un interés romántico. Con cada poema que escribes y con cada decisión que tomas, irás enamorando a la persona que te gusta y empezarán a desvelar los horrores del romance escolar. ¿Tienes lo que hay que tener para descifrar el código de los simuladores de citas y conseguir el final perfecto?\r\n\r\n¡Ahora, la rompedora experiencia original de DDLC se ve potenciada por montones de características nuevas y contenido exclusivo de Doki Doki Literature Club Plus!\r\n\r\nCaracterísticas de Doki Doki Literature Club Plus!:\r\n• 6 historias nuevas paralelas sobre la amistad y la literatura, que ofrecen horas de contenido nuevo.\r\n• Más de 100 imágenes para desbloquear, con arte del juego, fondos de pantalla, bocetos nunca antes vistos y mucho más.\r\n• 26 melodías en total, con 13 canciones nuevas por desbloquear compuestas por Nikki Kaelar, y con los invitados especiales Jason Hayes y Azuria Sky.\r\n• El reproductor de música integrado de DDLC te permitirá disfrutar de tus canciones favoritas en una lista de reproducción personalizada, o bien escuchar la misma canción en bucle hasta el fin de los días.\r\n• Notable mejora visual, ya que todo el arte del juego se encuentra ahora en Full HD (1080p).\r\n\r\n¡Te presentamos a las integrantes del club de literatura!\r\n\r\nSayori: Sayori es tu amiga de la infancia y te recluta para el club de literatura al principio de la historia. Soñadora y llena de energía positiva, a Sayori nada le gusta más que hacer felices a los demás.\r\n\r\nNatsuki: Natsuki intenta hacerse la dura, pero es tan adorable que cuesta tomársela en serio. Estará dispuesta a animar a quien sepa escuchar y respete su amor por las cosas adorables.\r\n\r\nYuri: Yuri es una ratita de biblioteca muy callada, que reserva su lado más pasional para quienes logren comprender su mente enigmática.\r\n\r\nMonika: Monika, la superestelar presidenta del club de literatura, te ayudará a lograr un final perfecto. ¡Monika siempre estará ahí para echarte una mano, tanto en la literatura como en el amor!\r\n\r\nEste juego incluye contenido perturbador, por lo que no es adecuado para niños ni personas sensibles o impresionables.",
+      "shortDescription": "¡Te damos la bienvenida al club! Escribe poemas para la persona que te gusta y descubre el terror de los romances escolares en esta aclamada historia de terror psicológico.",
+      "developer": "Team Salvato",
+      "publisher": "Serenity Forge",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.12718.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.1ae6041b-7258-4b4c-89e5-66fc134224d7",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.63633.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.f48a4745-8823-4c79-a728-37dcfea3209d",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.54712.13839137676655214.78e8467d-950a-4f5f-befe-bb018f7dc433.d45a3f44-9226-436f-b8d5-0166e329765c",
+        "https://store-images.s-microsoft.com/image/apps.62590.13839137676655214.78e8467d-950a-4f5f-befe-bb018f7dc433.102c094c-ffdf-4f37-bba6-6428c67a9147",
+        "https://store-images.s-microsoft.com/image/apps.35625.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.050bcffe-32e4-4648-8efb-b9682aadb140",
+        "https://store-images.s-microsoft.com/image/apps.59891.13839137676655214.78e8467d-950a-4f5f-befe-bb018f7dc433.1330d522-a733-44ee-b4de-4d7a33164d49"
+      ],
+      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/434449a4-98e8-4192-a83e-a22d5bc96631-AVS.m3u8?packagedStreaming=true",
+      "videoCaption": "Doki Doki Literature Club Plus! - Launch Trailer",
+      "releaseDate": "2021-06-30",
+      "categories": [
+        "Otros",
+        "Juegos de palabras"
+      ],
+      "tiers": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "platform": "both",
+      "price": 14.99,
+      "msrp": 14.99,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 4.6,
+      "ratingCount": 38,
+      "ageRating": 18,
+      "pegiRating": "PEGI 18",
+      "pegiDescription": "Apropiado a partir de 18 años",
+      "interactiveDescriptions": [],
+      "capabilities": [
+        "4K Ultra HD",
+        "Un jugador",
+        "Entrega inteligente",
+        "Xbox One X mejorado",
+        "Logros de Xbox",
+        "Presencia de Xbox",
+        "Cosas guardadas en la nube de Xbox",
+        "Xbox Play Anywhere"
+      ],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 18362.0 or higher",
+          "recommended": "Windows 10 version 18362.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        },
+        {
+          "title": "Controladora",
+          "minimum": "Controladora de Xbox",
+          "recommended": "Controladora de Xbox"
+        }
+      ],
+      "maxInstallSize": 1781903360,
+      "hasAddOns": false,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/doki-doki-literature-club-plus/9MWQ4NQ5WX37"
     },
     {
       "id": "9P8XKV2D5DZ5",
@@ -15903,7 +15985,9 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -15950,7 +16034,9 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -17099,7 +17185,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 15,
+      "ratingCount": 16,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -18262,7 +18348,8 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "4K Ultra HD",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -18372,7 +18459,8 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador local de Xbox (2-2)",
         "4K Ultra HD",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -18567,7 +18655,8 @@
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -19044,7 +19133,9 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -19504,7 +19595,8 @@
       "capabilities": [
         "Un jugador",
         "Optimizado para Xbox Series X|S",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -19980,7 +20072,7 @@
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/acf644af-59d0-4a71-947f-444c53688bb3-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "FC6 trailer",
-      "releaseDate": "2021-10-07",
+      "releaseDate": "2021-10-06",
       "categories": [
         "Acción y aventura",
         "Shooter"
@@ -21200,8 +21292,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.2,
-      "ratingCount": 8,
+      "rating": 3.4,
+      "ratingCount": 9,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -21497,8 +21589,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 4.2,
-      "ratingCount": 5,
+      "rating": 3.7,
+      "ratingCount": 6,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -21543,7 +21635,7 @@
           "recommended": ""
         }
       ],
-      "maxInstallSize": 9173721088,
+      "maxInstallSize": 9177317376,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/football-manager-27/9N4NKMXDZCX6"
     },
@@ -21631,7 +21723,7 @@
           "recommended": ""
         }
       ],
-      "maxInstallSize": 8115572736,
+      "maxInstallSize": 8107634688,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/football-manager-27-console/9N5DDTDLTWCL"
     },
@@ -22046,7 +22138,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4679,
+      "ratingCount": 4680,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -22113,7 +22205,7 @@
       "hasDiscount": true,
       "discountPercent": 60,
       "rating": 3.6,
-      "ratingCount": 2597,
+      "ratingCount": 2598,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -22300,7 +22392,7 @@
       "hasDiscount": true,
       "discountPercent": 60,
       "rating": 3.6,
-      "ratingCount": 1879,
+      "ratingCount": 1880,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -22958,7 +23050,8 @@
         "Multijugador multiplataforma de Xbox",
         "Un jugador",
         "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox"
+        "Cooperación multiplataforma de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23017,7 +23110,8 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23076,7 +23170,8 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23122,7 +23217,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 4672,
+      "ratingCount": 4673,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -23143,7 +23238,8 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23229,7 +23325,7 @@
       "hasDiscount": true,
       "discountPercent": 30,
       "rating": 4.4,
-      "ratingCount": 536,
+      "ratingCount": 537,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -23367,7 +23463,8 @@
         "Multijugador multiplataforma de Xbox",
         "Un jugador",
         "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox"
+        "Cooperación multiplataforma de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23547,7 +23644,8 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador local de Xbox (2-2)",
         "Multijugador en línea  (2-8)",
-        "Pantalla dividida o compartida"
+        "Pantalla dividida o compartida",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -23915,13 +24013,13 @@
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.58853.14057893183113088.c7459eb1-fd61-4f8d-9636-e286ca6b3f52.1fca4e5c-8445-4fda-a44d-cf68d967866d",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.64361.14057893183113088.c7459eb1-fd61-4f8d-9636-e286ca6b3f52.e666f667-28dd-4155-b1b2-f4403b8b92dc",
       "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.53534.14057893183113088.6184a715-916f-4092-977e-599a3645f0a0.cbf51135-ceab-4870-9822-64d697a39bdc",
-        "https://store-images.s-microsoft.com/image/apps.642.14057893183113088.6184a715-916f-4092-977e-599a3645f0a0.4054cf19-ac67-4b31-af54-ca4980067934",
-        "https://store-images.s-microsoft.com/image/apps.44329.14057893183113088.6184a715-916f-4092-977e-599a3645f0a0.9d416947-1334-4053-a213-68cab04f817b",
-        "https://store-images.s-microsoft.com/image/apps.23953.14057893183113088.6184a715-916f-4092-977e-599a3645f0a0.6968e9d1-0f3d-4055-af57-cbb75a871fbe"
+        "https://store-images.s-microsoft.com/image/apps.31581.14057893183113088.cf331865-4a65-4104-a6a7-3cfd611ddb93.f589a49f-ffaa-4fc6-818c-4f0767c70b07",
+        "https://store-images.s-microsoft.com/image/apps.52542.14057893183113088.cf331865-4a65-4104-a6a7-3cfd611ddb93.82ea3d41-84ea-49a6-a1e2-0aecf267579f",
+        "https://store-images.s-microsoft.com/image/apps.12036.14057893183113088.cf331865-4a65-4104-a6a7-3cfd611ddb93.5bea3b35-5e44-4af2-8615-992dad22f37c",
+        "https://store-images.s-microsoft.com/image/apps.248.14057893183113088.cf331865-4a65-4104-a6a7-3cfd611ddb93.8ac0d390-e1bf-4e02-8594-676af2bcade5"
       ],
-      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14057893183113088/aa2bd311-ece4-4b03-9672-5956fbaabce3/manifest.m3u8",
-      "videoCaption": "La hora de la destrucción",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14057893183113088/ed495fa4-b758-4f41-ac62-6002b9c9a343/manifest.m3u8",
+      "videoCaption": "El mundo que ella ama",
       "releaseDate": "2024-11-20",
       "categories": [
         "Acción y aventura",
@@ -24228,7 +24326,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 10363023360,
+      "maxInstallSize": 10362949632,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/goat-simulator-3/9NMB4T25W817"
     },
@@ -24292,7 +24390,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 8883785728,
+      "maxInstallSize": 8883920896,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/goat-simulator-3-windows-edition/9PDS2N82QNXG"
     },
@@ -24354,7 +24452,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 10280792064,
+      "maxInstallSize": 10280816640,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/goat-simulator-3-xbox-one-edition/9NL3468NRPBG"
     },
@@ -25432,7 +25530,8 @@
         "HDR10",
         "Cooperación multiplataforma de Xbox",
         "Xbox One X mejorado",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -25703,8 +25802,8 @@
     {
       "id": "9N6J4RNFPKKL",
       "title": "Halo: Campaign Evolved - Standard Edition",
-      "description": "DESCUBRE DÓNDE COMIENZA LA LEYENDA\nHalo: Campaign Evolved es un remake fiel pero modernizado de la campaña de Halo: Combat Evolved. Vive la historia original reconstruida con gráficos en alta definición, cinemáticas actualizadas y controles mejorados, además de una aventura con tres misiones completamente nuevas con el Jefe Maestro y el Sargento Johnson. Un arsenal más amplio de armas, vehículos, enemigos y «calaveras» que modifican el juego (modificadores opcionales que cambian el combate de formas divertidas y desafiantes) añaden nuevas tácticas y una rejugabilidad infinita. \n\nJuega a tu manera: solo, en modo cooperativo de pantalla dividida para 2 jugadores (solo consola) o en modo cooperativo en línea para hasta 4 jugadores, con compatibilidad total con juego cruzado y progreso cruzado.* Tanto si descubres Halo por primera vez como si regresas al ring después de 25 años, Halo: Campaign Evolved ofrece una aventura que parece atemporal y completamente nueva.\n\nDESCUBRE EL MUNDO ANILLO: \nDespués de un aterrizaje forzoso en un misterioso mundo anillo conocido como Halo, el Jefe Maestro recibe la misión de ayudar a los humanos restantes a sobrevivir contra las abrumadoras fuerzas del Covenant. Descubre los oscuros secretos de Halo con la ayuda de tu compañera de IA, Cortana, y lucha para evitar la aniquilación de toda la vida en la galaxia.\n\nCINEMÁTICAS Y SONIDO TOTALMENTE RENOVADOS: \nImágenes y animaciones totalmente nuevas, además de una banda sonora remasterizada y un diseño de sonido completamente reconstruido para una inmersión más profunda.\n\nEXPANSIÓN DEL COMBATE Y LAS ARMAS: \nEl clásico combate de Halo se siente más refinado que nunca, ahora con 9 armas adicionales icónicas de toda la serie que puedes añadir a tu arsenal.\n\nTRES NUEVAS MISIONES: \nJuega como el Jefe Maestro junto al sargento Johnson en Operation: Meteorite, una operación de combate independiente con nuevos entornos, jugabilidad y enemigos.\n\nJUEGA SOLO O CON AMIGOS: \npantalla dividida para 2 jugadores (solo consola) o modo cooperativo en línea para 4 jugadores con juego cruzado y progresión cruzada en consola y PC.\n\nCONDUCE, SECUESTRA VEHÍCULOS Y SIEMBRA EL CAOS: \nLos icónicos vehículos de Halo están de vuelta con más formas de crear un caos inolvidable. Por primera vez en Halo: CE, secuestra vehículos enemigos y pilota un tanque Wraith completamente manejable.\n\nREJUGABILIDAD EXTREMA: \nMezcla las misiones con modificadores de «Calavera» opcionales que añaden variedad y desafío con armas, enemigos y entornos aleatorios.",
-      "shortDescription": "Descubre dónde comienza la leyenda.",
+      "description": "EXPERIMENTA DONDE COMIENZA LA LEYENDA\nHalo: Campaign Evolved es una fiel pero modernizada recreación de la campaña de Halo: Combat Evolved. Disfruta de la historia original reconstruida con unos gráficos impresionantes, cinemáticas y audio actualizados, diseño de niveles y combate mejorados, además de tres nuevas misiones, además de una nueva aventura de tres misiones con el Jefe Maestro y el Sargento Johnson. Un arsenal más amplio de armas, vehículos, enemigos y “Skulls” que modifican la forma de jugar añade nuevas tácticas y rejugabilidad infinita.\n\n¡Ahora con Firefight! Forma equipo para sobrevivir a oleadas de enemigos cada vez más difíciles en el modo cooperativo JcE tan popular entre los fans. Juega a Campaign o Firefight solo, en modo cooperativo de pantalla dividida para 2 jugadores en consola o en modo cooperativo en línea con hasta 4 jugadores, con soporte de juego cruzado y progresión cruzada.*\n \nDESCUBRE EL MUNDO ANILLO\nTras un aterrizaje forzoso en un misterioso mundo anillo conocido como Halo, el Jefe Maestro recibe la misión de ayudar a los humanos que quedan a sobrevivir contra las abrumadoras fuerzas del Covenant. Junto a su compañera de IA, Cortana, descubre los oscuros secretos de Halo y lucha para evitar la aniquilación de toda la vida en la galaxia.\n \nFIREFIGHT HA LLEGADO\nEnfréntate a oleadas de guerreros del Covenant, el Flood y los Sacristan en este popular modo cooperativo JcE. Sobrevive a oleadas cada vez más difíciles en Classic Firefight o disfruta de las variantes Arcade, que dan un giro a los enemigos y a las reglas de juego. Gana nuevos premios y logros por el camino.\n \nJUEGA SOLO O CON AMIGOS\nJuega a Campaign o Firefight solo, en modo cooperativo de pantalla dividida para 2 jugadores en consola o en modo cooperativo en línea con hasta 4 jugadores, con soporte de juego cruzado y progresión cruzada.*\n \nTRES NUEVAS MISIONES\nJuega como el Jefe Maestro junto al sargento Johnson en Operation: Meteorite, una operación de combate independiente con nuevos entornos, modos de juego y enemigos.\n \nMÁS FORMAS DE LUCHAR\nEmpuña otras nueve armas icónicas adicionales de Halo, apodérate de los vehículos enemigos y pilota un tanque Covenant Wraith.\n \nVUELVE A JUGAR A TU MANERA\nMezcla las misiones con “Skulls” que modifican la forma de jugar, y Campaign Remix; compite por las mejores puntuaciones con Campaign Scoring y revive tus momentos favoritos con el modo Theater.",
+      "shortDescription": "Experimenta donde comienza la leyenda. Ábrete paso por la icónica campaña de Halo y forma equipo con tus amigos para sobrevivir en el JcE clásico en Firefight.",
       "developer": "Halo Studios",
       "publisher": "Xbox Game Studios",
       "imageUrl": "https://store-images.s-microsoft.com/image/apps.33604.14013303168404443.9aeddd2c-3066-401b-a64b-fbe89019f14a.d9903df6-1139-45ca-9be8-af50a3290e51",
@@ -25712,8 +25811,8 @@
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.41462.14013303168404443.9aeddd2c-3066-401b-a64b-fbe89019f14a.240db271-4c22-4026-8a9b-dec914af585b",
         "https://store-images.s-microsoft.com/image/apps.1105.14013303168404443.9aeddd2c-3066-401b-a64b-fbe89019f14a.70f5132a-7f08-48b9-b9d4-08337a328231",
-        "https://store-images.s-microsoft.com/image/apps.39658.14013303168404443.9aeddd2c-3066-401b-a64b-fbe89019f14a.94db1a89-f3a7-46d0-b641-3302326d1493",
-        "https://store-images.s-microsoft.com/image/apps.31877.14013303168404443.9aeddd2c-3066-401b-a64b-fbe89019f14a.d3dca38b-25e3-480e-a7da-aa9a7ff4850c"
+        "https://store-images.s-microsoft.com/image/apps.11040.14013303168404443.306a450c-9dba-4d51-b084-9469580b2a0d.3e85482e-9326-4020-8a0b-0bfa0974d730",
+        "https://store-images.s-microsoft.com/image/apps.57198.14013303168404443.306a450c-9dba-4d51-b084-9469580b2a0d.0603cc39-d828-4e2b-bce1-971f92f57dbe"
       ],
       "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14013303168404443/9b887a78-10c0-4d44-917e-4752af6ab04f/manifest.m3u8",
       "videoCaption": "Skulls and Remix",
@@ -25732,7 +25831,7 @@
       "hasDiscount": true,
       "discountPercent": 40,
       "rating": 3.8,
-      "ratingCount": 206,
+      "ratingCount": 208,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -25944,7 +26043,8 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "Cooperativo en línea  (2-2)",
-        "Multijugador en línea  (2-2)"
+        "Multijugador en línea  (2-2)",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -27430,7 +27530,8 @@
         "Controlador para juegos para PC",
         "Logros de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -27564,7 +27665,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 10381627392,
+      "maxInstallSize": 10383630336,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/hollow-knight-silksong/9N116V0599HB"
     },
@@ -27760,12 +27861,12 @@
     {
       "id": "BSMZH25V6V46",
       "title": "Human Fall Flat",
-      "description": "***SENDERO + CHUCHELANDIA: ¡NUEVOS NIVELES YA DISPONIBLES!***\n\nCompatibilidad multiplataforma con tus amigos de Xbox One, Xbox Series X|S y Windows 10.\n\nIncluye 31 niveles geniales. Más de 55 millones de unidades vendidas en todas las plataformas.\n\nNemo y Otta, de Party Animals, se unen al caos en la primera colaboración especial de Human: Fall Flat. El dúo hace su aparición en Fiesta Steampunk. Prepárate para demostrar tu valía también en la Cámara de Pruebas, un nivel diseñado para poner a prueba tus habilidades de resolución de puzles. ¡Es el momento perfecto para unirte a los 58 millones de jugadores de todo el mundo que disfrutan de la diversión de Human: Fall Flat!\n\nVive esta desternillante aventura en solitario o junto con hasta 7 amigos.\n\nHuman: Fall Flat es un divertido juego de plataformas basado en física y ambientado en paisajes flotantes y oníricos.\n\nEn cada nivel de ensueño visitarás un nuevo sitio: mansiones, castillos, ruinas aztecas, montañas nevadas, lúgubres paisajes nocturnos y complejos industriales. Cada nivel tiene varias rutas y los divertidísimos puzles recompensan la exploración y el ingenio.\n\nPor supuesto, los tambaleantes movimientos de tu humano no te van a poner las cosas fáciles, así que saltar, escalar, tener algo entre manos o mantener el equilibrio puede acabar fatal y tener resultados muy divertidos.\n\nSi tu humano se cae de una cuerda, calcula mal la posición de una plataforma o cae al vacío traicionado por un amigo, no temas: volverá a soñar dispuesto a volver a intentarlo una y otra vez.\n\nHuman: Fall Flat se puede jugar solo o en línea con hasta 8 jugadores para pasarlo todavía mejor. Además, ¡los niveles gratuitos periódicos ayudan a que la diversión no tenga fin!\n\nMás humanos, más caos\n¿Necesitas ayuda para llevar esa roca a una catapulta o para romper el muro? El multijugador en línea para hasta 8 jugadores transforma la forma de jugar a Human: Fall Flat.\n\nUna comunidad dinámica\nLos streamers y youtubers eligen Human: Fall Flat por la diversión que ofrece. ¡Los fans han visto sus vídeos más de 600 millones de veces!\n\nLienzo en blanco\nPersonaliza a tu humano con atuendos como obrero, cocinero, paracaidista, minero, astronauta, ninja... Elige la cabeza, la parte superior y la inferior del cuerpo, ¡y ponle color!\n\nCONTENIDO GRATUITO INCREÍBLE\nDesde el lanzamiento, se han añadido más de cuatro nuevos niveles totalmente gratis, y hay más a la vista. ¿Qué nos deparará el próximo paisaje de ensueño?\n\nY el premio es para…\nHuman: Fall Flat, ganador de más de 10 premios de la industria, continúa deleitando a su gran número de fans con su encantadora jugabilidad colaborativa.",
+      "description": "***Viking + 10th Anniversary ¡YA DISPONIBLES DOS NUEVOS NIVELES!***\n\nCompatibilidad multiplataforma con tus amigos de Xbox One, Xbox Series X|S y Windows 10.\n\nIncluye 31 niveles geniales. Más de 55 millones de unidades vendidas en todas las plataformas.\n\n¡Humanos, nuestra actualización más reciente trae un nuevo nivel de inspiración vikinga, disponible para saquear y rapiñar en solitario o con amigos! También contamos con la participación especial de DAVE THE DIVER, para que puedas meterte de lleno en la acción con nuevas apariencias: Dave el Vikingo o el aspecto clásico de DAVE THE DIVER.\n\n¡Únete a la celebración del 10.º aniversario! Adéntrate en un nuevo nivel conmemorativo repleto de nostalgia y secretos ocultos, como entrevistas en vídeo con historias inéditas sobre el desarrollo del juego. Revive momentos icónicos inspirados en niveles clásicos como Mansión, Montaña, Demolición, Castillo, Agua, Planta eléctrica y Azteca, y resuelve versiones renovadas de tus puzles favoritos. ¡Únete ya a la celebración del 10.º aniversario y descubre por qué 60 millones de jugadores en todo el mundo disfrutan de esta divertida aventura!\n\nVive esta desternillante aventura en solitario o junto con hasta 7 amigos.\n\nHuman: Fall Flat es un divertido juego de plataformas basado en física y ambientado en paisajes flotantes y oníricos.\n\nEn cada nivel de ensueño visitarás un nuevo sitio: mansiones, castillos, ruinas aztecas, montañas nevadas, lúgubres paisajes nocturnos y complejos industriales. Cada nivel tiene varias rutas y los divertidísimos puzles recompensan la exploración y el ingenio.\n\nPor supuesto, los tambaleantes movimientos de tu humano no te van a poner las cosas fáciles, así que saltar, escalar, tener algo entre manos o mantener el equilibrio puede acabar fatal y tener resultados muy divertidos.\n\nSi tu humano se cae de una cuerda, calcula mal la posición de una plataforma o cae al vacío traicionado por un amigo, no temas: volverá a soñar dispuesto a volver a intentarlo una y otra vez.\n\nHuman: Fall Flat se puede jugar solo o en línea con hasta 8 jugadores para pasarlo todavía mejor. Además, ¡los niveles gratuitos periódicos ayudan a que la diversión no tenga fin!\n\nMás humanos, más caos\n¿Necesitas ayuda para llevar esa roca a una catapulta o para romper el muro? El multijugador en línea para hasta 8 jugadores transforma la forma de jugar a Human: Fall Flat.\n\nUna comunidad dinámica\nLos streamers y youtubers eligen Human: Fall Flat por la diversión que ofrece. ¡Los fans han visto sus vídeos más de 600 millones de veces!\n\nLienzo en blanco\nPersonaliza a tu humano con atuendos como obrero, cocinero, paracaidista, minero, astronauta, ninja... Elige la cabeza, la parte superior y la inferior del cuerpo, ¡y ponle color!\n\nCONTENIDO GRATUITO INCREÍBLE\nDesde el lanzamiento, se han añadido más de cuatro nuevos niveles totalmente gratis, y hay más a la vista. ¿Qué nos deparará el próximo paisaje de ensueño?\n\nY el premio es para…\nHuman: Fall Flat, ganador de más de 10 premios de la industria, continúa deleitando a su gran número de fans con su encantadora jugabilidad colaborativa.",
       "shortDescription": "***¡YA DISPONIBLES DOS NUEVOS NIVELES! FIESTA STEAMPUNK + CÁMARA DE PRUEBAS***",
       "developer": "No Brakes Games",
       "publisher": "Curve Games",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.2822.69811231537758929.fc90ef4a-ab04-4596-8db8-fa6120f06b6b.1998db0c-f1a8-4bf7-852a-3b7f9af9c076",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.47833.69811231537758929.fc90ef4a-ab04-4596-8db8-fa6120f06b6b.c358f2f1-4d39-470f-8f92-7dc6fd8d2757",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.23779.69811231537758929.8bcd473b-e74d-4560-b091-8192d8c83976.c169b125-5226-4258-b048-aa35f27e4f37",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.37047.69811231537758929.8bcd473b-e74d-4560-b091-8192d8c83976.b63a33ca-ab03-4ed0-a3d8-c2c37d98a1b5",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.10569.69811231537758929.fc90ef4a-ab04-4596-8db8-fa6120f06b6b.1e754f84-6006-4f1e-bbb5-5922bc35c487",
         "https://store-images.s-microsoft.com/image/apps.29149.69811231537758929.fc90ef4a-ab04-4596-8db8-fa6120f06b6b.78eb2558-570d-4f31-808f-be2f5c20b8d3",
@@ -27846,7 +27947,7 @@
           "recommended": "2 GB"
         }
       ],
-      "maxInstallSize": 4981452800,
+      "maxInstallSize": 6186680320,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/human-fall-flat/BSMZH25V6V46"
     },
@@ -28828,7 +28929,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 67326689280,
+      "maxInstallSize": 67326705664,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/john-carpenter-s-toxic-commando/9MTGCZ84M503"
     },
@@ -30948,7 +31049,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 66,
+      "ratingCount": 67,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -31854,7 +31955,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 16002744320,
+      "maxInstallSize": 16134856704,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/mavrix-by-matt-jones/9NZX67J81X6F"
     },
@@ -32137,7 +32238,9 @@
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -32800,7 +32903,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52170,
+      "ratingCount": 52176,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32879,7 +32982,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 5357,
+      "ratingCount": 5360,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32965,7 +33068,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 2324606976,
+      "maxInstallSize": 2324819968,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/minecraft/9MVXMVT8ZKWC"
     },
@@ -33065,8 +33168,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 4.2,
-      "ratingCount": 33,
+      "rating": 4.1,
+      "ratingCount": 34,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33528,7 +33631,7 @@
         "Un jugador"
       ],
       "systemRequirements": [],
-      "maxInstallSize": 2079842304,
+      "maxInstallSize": 2080051200,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/minecraft-java-bedrock-edition-for-pc/9NXP44L49SHJ"
     },
@@ -33719,7 +33822,8 @@
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -33766,7 +33870,9 @@
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -35533,7 +35639,8 @@
         "Xbox One X mejorado",
         "Logros de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -36509,7 +36616,8 @@
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -37152,7 +37260,8 @@
         "Un jugador",
         "Logros de Xbox",
         "Presencia de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -38293,7 +38402,7 @@
           "recommended": "Mouse integrado"
         }
       ],
-      "maxInstallSize": 35163721728,
+      "maxInstallSize": 35132706816,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/phoenix-point/9P1P5Q3BNM7J"
     },
@@ -38874,7 +38983,8 @@
         "Cooperación local de Xbox (2-4)",
         "Cooperativo en línea  (2-4)",
         "Multijugador local de Xbox (2-2)",
-        "Multijugador en línea  (2-26)"
+        "Multijugador en línea  (2-26)",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -38927,7 +39037,8 @@
         "Cooperación local de Xbox (2-4)",
         "Cooperativo en línea  (2-4)",
         "Multijugador local de Xbox (2-2)",
-        "Multijugador en línea  (2-24)"
+        "Multijugador en línea  (2-24)",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -38982,7 +39093,8 @@
         "Multijugador en línea  (2-24)",
         "4K Ultra HD",
         "HDR10",
-        "Pantalla dividida o compartida"
+        "Pantalla dividida o compartida",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -39292,7 +39404,8 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -40925,7 +41038,8 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -41606,7 +41720,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 146,
+      "ratingCount": 147,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -43470,8 +43584,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 4,
-      "ratingCount": 15,
+      "rating": 4.1,
+      "ratingCount": 16,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -43716,7 +43830,9 @@
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
       "interactiveDescriptions": [],
-      "capabilities": [],
+      "capabilities": [
+        "FPS Boost Series X | S"
+      ],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -44563,7 +44679,7 @@
           "recommended": "16 GB"
         }
       ],
-      "maxInstallSize": 1159753728,
+      "maxInstallSize": 2572132352,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/shift-at-midnight/9N0WDPMXNHWN"
     },
@@ -44956,7 +45072,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 32291487744,
+      "maxInstallSize": 32634679296,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/smite-2/9NV8W1KJSQLL"
     },
@@ -46262,7 +46378,8 @@
         "Multijugador en línea  (8-40)",
         "HDR10",
         "Pantalla dividida o compartida",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X"
       ],
       "systemRequirements": [
         {
@@ -47200,7 +47317,8 @@
         "Cooperativo en línea  (2-4)",
         "Multijugador en línea  (2-4)",
         "HDR10",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series S"
       ],
       "systemRequirements": [
         {
@@ -47567,7 +47685,8 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
+        "Xbox Play Anywhere",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -48846,7 +48965,7 @@
         },
         {
           "title": "Gráficos",
-          "minimum": "NVIDIA® GeForce�� GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
+          "minimum": "NVIDIA® GeForce® GTX 1050 2GB / AMD Radeon™ RX 560 2GB",
           "recommended": "NVIDIA® GeForce® RTX 2080 / AMD Radeon™ RX 6800XT"
         },
         {
@@ -49457,7 +49576,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 65808093184,
+      "maxInstallSize": 68446154752,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-crew-motorfest-xbox-one/9PB5JN044BHZ"
     },
@@ -49516,7 +49635,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 93154844672,
+      "maxInstallSize": 96851259392,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-crew-motorfest-xbox-series-x-s/9NTB0ZG811GR"
     },
@@ -50625,7 +50744,8 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -50837,7 +50957,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 79565979648,
+      "maxInstallSize": 79567712256,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-finals/9PGD71CMDS0Z"
     },
@@ -51049,7 +51169,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 346,
+      "ratingCount": 345,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -52670,7 +52790,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 131615322112,
+      "maxInstallSize": 131615137792,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/thehunter-call-of-the-wild/BXBJQ1932138"
     },
@@ -52758,7 +52878,7 @@
           "recommended": "4 GB"
         }
       ],
-      "maxInstallSize": 132827783168,
+      "maxInstallSize": 132826902528,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/thehunter-call-of-the-wild/9NQV7C0G1040"
     },
@@ -52924,7 +53044,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 1865560064,
+      "maxInstallSize": 1870684160,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/thronefall/9NWWL1CBWFCG"
     },
@@ -53053,7 +53173,8 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "Multijugador en línea  (2-16)",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -53712,7 +53833,8 @@
         "4K Ultra HD",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -53843,7 +53965,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 125065428992,
+      "maxInstallSize": 126253371392,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/tom-clancy-s-the-division-2/BVQ3V30ZXVT5"
     },
@@ -54546,7 +54668,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 8636440576,
+      "maxInstallSize": 8636092416,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/trailmakers/9NSFGM8J6MBJ"
     },
@@ -55164,7 +55286,8 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -55600,7 +55723,8 @@
         "Multijugador local de Xbox (2-2)",
         "4K Ultra HD",
         "Pantalla dividida o compartida",
-        "Xbox One X mejorado"
+        "Xbox One X mejorado",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -55741,7 +55865,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.9,
-      "ratingCount": 84,
+      "ratingCount": 85,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -56011,7 +56135,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 1595879424,
+      "maxInstallSize": 1462841344,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/vampire-crawlers-the-turbo-wildcard-from-vampire-survivors/9NMPVJ7TCFD0"
     },
@@ -56049,7 +56173,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.8,
-      "ratingCount": 506,
+      "ratingCount": 507,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -56107,7 +56231,7 @@
           "recommended": "1 GB"
         }
       ],
-      "maxInstallSize": 1565937664,
+      "maxInstallSize": 1600733184,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/vampire-survivors/9PD5BM2Z8C4L"
     },
@@ -56144,8 +56268,8 @@
       "currency": "EUR",
       "hasDiscount": true,
       "discountPercent": 30,
-      "rating": 1.8,
-      "ratingCount": 47,
+      "rating": 1.9,
+      "ratingCount": 48,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -57169,7 +57293,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 112363929600,
+      "maxInstallSize": 112364294144,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-40-000-darktide/9NT3WC6RKBVQ"
     },
@@ -57256,7 +57380,7 @@
           "recommended": "16 GB"
         }
       ],
-      "maxInstallSize": 36428021760,
+      "maxInstallSize": 36032311296,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-40-000-rogue-trader/9P30BFHZ1BKN"
     },
@@ -57403,8 +57527,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.8,
-      "ratingCount": 29,
+      "rating": 3.9,
+      "ratingCount": 30,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -57443,7 +57567,7 @@
           "recommended": ""
         }
       ],
-      "maxInstallSize": 1698795520,
+      "maxInstallSize": 1699409920,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-survivors/9MZZWGTF7V65"
     },
@@ -57507,7 +57631,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 104601698304,
+      "maxInstallSize": 104606408704,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/warhammer-vermintide-2/BXZWT67JBZJH"
     },
@@ -57616,7 +57740,8 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
+        "Cosas guardadas en la nube de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -58017,7 +58142,8 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador en línea  (2-4)",
         "Un jugador",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
@@ -58207,7 +58333,8 @@
         "Cooperativo en línea  (2-8)",
         "Multijugador en línea  (2-8)",
         "Un jugador",
-        "Logros de Xbox"
+        "Logros de Xbox",
+        "FPS Boost Series X | S"
       ],
       "systemRequirements": [
         {
