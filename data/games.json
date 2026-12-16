@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-16T03:18:02.893Z",
+  "updatedAt": "2026-12-16T18:30:47.888Z",
   "market": "ES",
   "language": "es-ES",
-  "totalGames": 818,
+  "totalGames": 811,
   "counts": {
-    "essential": 133,
-    "premium": 568,
-    "pc": 486,
-    "ultimate": 721,
-    "total": 818
+    "essential": 131,
+    "premium": 561,
+    "pc": 480,
+    "ultimate": 714,
+    "total": 811
   },
   "categories": [
     "Acción y aventura",
@@ -225,96 +225,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/9-kings/9NNM7PKZN3JF"
     },
     {
-      "id": "9NGLST31DG26",
-      "title": "A Game About Digging A Hole™",
-      "description": "Cava profundo, vende lo que encuentres y mejora tu equipo para continuar tu viaje cada vez más lejos. Con cada palada, te acercas a la verdad. Sin prisas, sin reglas: solo tú y la aventura bajo tierra.\n\n¡Cuesta lo mismo que un ☕ café, pero es divertido por más tiempo!",
-      "shortDescription": "¡El original, ahora en consola!",
-      "developer": "DoubleBee, Mi'pu'mi Games",
-      "publisher": "rokaplay",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.24203.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.adc9d42b-63e9-4fae-822c-86eb5c5dae54",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.53246.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.117e0b3f-3f9b-42c1-af93-941770647d68",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.61650.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.bb967ac8-8106-445e-b6c6-36f148efcf70",
-        "https://store-images.s-microsoft.com/image/apps.19474.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.85ebe674-9d9d-4008-9ffc-e1ad3ed1b43a",
-        "https://store-images.s-microsoft.com/image/apps.6827.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.686227c9-1a6a-4d57-afe5-0247d45bcf1a",
-        "https://store-images.s-microsoft.com/image/apps.4746.13643221603035245.ddde7541-3c1c-43b1-8b36-964427f91e73.6ce7bb8f-88a2-4836-a14f-8943c8483a4f"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/97fc1a85-9da8-4f1e-b0c1-c88e8a0c4a68-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "A Game About Digging A Hole - Trailer",
-      "releaseDate": "2025-12-09",
-      "categories": [
-        "Simulación",
-        "Niños y familia"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 2.49,
-      "msrp": 4.99,
-      "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 50,
-      "rating": 3.5,
-      "ratingCount": 49,
-      "ageRating": 7,
-      "pegiRating": "PEGI 7",
-      "pegiDescription": "Apropiado a partir de 7 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "4K Ultra HD",
-        "Un jugador",
-        "Optimizado para Xbox Series X|S",
-        "Entrega inteligente",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "NVIDIA GTX 770",
-          "recommended": "NVIDIA GTX 1650 or AMD Radeon RX 5500 XT"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "Intel Core i5",
-          "recommended": "Intel Core i5-4590 or equivalent"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "8 GB",
-          "recommended": "16 GB"
-        },
-        {
-          "title": "Teclado",
-          "minimum": "",
-          "recommended": "Teclado integrado"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 752918528,
-      "hasAddOns": false,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/a-game-about-digging-a-hole/9NGLST31DG26"
-    },
-    {
       "id": "9NB9DVK9HXVF",
       "title": "A Game About Digging A Hole™ Together",
       "description": "Cavad bien hondo en la arena, vended lo que encontréis, mejorad vuestro equipo y seguid profundizando juntos. En algún lugar bajo la playa os espera un tesoro prometido.\n\n\nCon A Game About Digging a Hole Together queríamos mantener la fórmula minimalista del primer juego y centrarnos en lo que muchos nos pedíais: más tiempo para cavar y la posibilidad de hacerlo juntos.\n\nTodo sigue girando en torno a cavar, encontrar recursos, mejorar el equipo y descubrir qué os espera ahí abajo. Pero esta vez no tienes que cavar a solas. Aunque, por supuesto, puedes seguir haciéndolo si, como nosotros, no tienes amigos 😭.\n\nCuesta menos que un bocadillo con un refresco en una terraza 🥪, dura más y es mucho más divertido con amigos.",
@@ -345,8 +255,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2.3,
-      "ratingCount": 11,
+      "rating": 2.2,
+      "ratingCount": 12,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -1678,7 +1588,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 45495599104,
+      "maxInstallSize": 45496176640,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/aniimo/9PK8PHLCQDF6"
     },
@@ -5691,7 +5601,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 199598698496,
+      "maxInstallSize": 199599042560,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/battlefield-6/9P2FF14JZLL3"
     },
@@ -6679,7 +6589,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 86,
+      "ratingCount": 87,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -9863,7 +9773,7 @@
           "recommended": "x64"
         },
         {
-          "title": "Gráficos",
+          "title": "Gr��ficos",
           "minimum": "GTX 1060",
           "recommended": ""
         },
@@ -10405,116 +10315,6 @@
       "maxInstallSize": 85002924032,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/cities-skylines-ii-pc-edition/9PGZ346PSLN0"
-    },
-    {
-      "id": "9NKHKBQJSSC3",
-      "title": "Clone Drone in the Danger Zone",
-      "description": "Clone Drone in the Danger Zone es un juego de desmembramiento en vóxel donde te pueden cortar cualquier parte del cuerpo. Tu mente ha sido descargada en un robot gladiador y deberás sobrevivir a las siniestras pruebas de la arena.\r\n\r\nModos de juego para un jugador\r\n   • Modo Historia: una dosis de historia épica sobre el desafío humano combinada con otra sobre espadas láser.\r\n   • Modo Interminable: enfréntate al reto de combatir a través de 86 niveles variados en 7 fases de dificultad. ¡A ver si aguantas hasta la fase de TITANIO!\r\n   • Modo Desafío: Solo arco, solo martillo... ¿podrás sobrevivir al combate?[\r\n\r\nModos de juego multijugador:\r\n   • Último robot en pie: un modo de juego al estilo Battle Royale, con sesiones breves de 5-10 minutos y hasta 15 jugadores. Sobrevive y deléitate entre los restos de la competencia robótica.\r\n   Duelos privados: ¡reta a tu amigo a un duelo uno contra uno!\r\n   • ¡Cooperativo online! - ¡Aprovecha el poder de la amistad humana (¡y las espadas láser!) para sobrevivir en la arena!",
-      "shortDescription": "Clone Drone in the Danger Zone es un juego de desmembramiento en vóxel donde te pueden cortar cualquier parte del cuerpo. Tu mente ha sido descargada en un robot gladiador y deberás sobrevivir a las siniestras pruebas de la arena.",
-      "developer": "Doborog Games",
-      "publisher": "Doborog Games",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.50897.13656707570024266.6eb12281-8416-458c-8123-d1d704e3a0c1.87a46f2d-1c87-4b5c-a3e4-bc1381d4c581",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.63442.13656707570024266.6eb12281-8416-458c-8123-d1d704e3a0c1.dab1e435-5e21-4bba-b3dd-4852c5fb6e42",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.34243.13656707570024266.0c1e844f-0b2c-4b9b-8a22-f6d71e1a0f0b.b14d34db-2bd4-4c7e-8a04-73435823bc47",
-        "https://store-images.s-microsoft.com/image/apps.32286.13656707570024266.0c1e844f-0b2c-4b9b-8a22-f6d71e1a0f0b.2ce81d91-83c9-46c8-89bd-03525b629166",
-        "https://store-images.s-microsoft.com/image/apps.27114.13656707570024266.0c1e844f-0b2c-4b9b-8a22-f6d71e1a0f0b.69653dd9-9dd8-408e-af01-475e14fee57c",
-        "https://store-images.s-microsoft.com/image/apps.20092.13656707570024266.0c1e844f-0b2c-4b9b-8a22-f6d71e1a0f0b.50eec669-fb58-4c71-8c28-98b41d7500e2"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/ecc109ae-4450-4ccd-becf-ca6f8567ea99-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Team Battle Update",
-      "releaseDate": "2023-11-08",
-      "categories": [
-        "Acción y aventura",
-        "Shooter"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 19.99,
-      "msrp": 19.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 4.2,
-      "ratingCount": 27,
-      "ageRating": 7,
-      "pegiRating": "PEGI 7",
-      "pegiDescription": "Apropiado a partir de 7 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Cooperativo en línea  (2-5)",
-        "Multijugador en línea  (2-15)",
-        "Multijugador multiplataforma de Xbox",
-        "HDR10",
-        "Un jugador",
-        "Cooperación multiplataforma de Xbox",
-        "Multijugador multgeneración de Xbox Live",
-        "Optimizado para Xbox Series X|S",
-        "Entrega inteligente",
-        "Xbox One X mejorado",
-        "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": " AMD Radeon HD 5770 or faster, nVidia GeForce GT 640 or faster",
-          "recommended": " AMD Radeon HD 5770 or faster, nVidia GeForce GT 640 or faster"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "Modern quad-core (AMD FX-Series or newer, Intel Core i5 or faster)",
-          "recommended": "Modern quad-core (AMD FX-Series or newer, Intel Core i5 or faster)"
-        },
-        {
-          "title": "Teclado",
-          "minimum": "Teclado integrado",
-          "recommended": "Teclado integrado"
-        },
-        {
-          "title": "Mouse",
-          "minimum": "Mouse integrado",
-          "recommended": "Mouse integrado"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "Controladora de Xbox",
-          "recommended": "Controladora de Xbox"
-        },
-        {
-          "title": "DirectX",
-          "minimum": "Versión 11",
-          "recommended": "Versión 11"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "2 GB",
-          "recommended": "2 GB"
-        },
-        {
-          "title": "Memoria de vídeo",
-          "minimum": "2 GB",
-          "recommended": "2 GB"
-        }
-      ],
-      "maxInstallSize": 2512785408,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/clone-drone-in-the-danger-zone/9NKHKBQJSSC3"
     },
     {
       "id": "9P8V7HR160B4",
@@ -16497,7 +16297,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 45199544320,
+      "maxInstallSize": 45414432768,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/dune-awakening/9PJ6FV3130QZ"
     },
@@ -17725,7 +17525,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 63611936768,
+      "maxInstallSize": 63612239872,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/enlisted/9NHKL695M9F2"
     },
@@ -17792,7 +17592,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 63520235520,
+      "maxInstallSize": 63520538624,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/enlisted-xbox-one/9PF432CVQBXT"
     },
@@ -21553,7 +21353,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 1401573376,
+      "maxInstallSize": 1402916864,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/fogpiercer/9P2PP895LSBJ"
     },
@@ -21921,83 +21721,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/for-honor-standard/9P82LXD5RH31"
     },
     {
-      "id": "9NVC9KWJVLT0",
-      "title": "For The King II",
-      "description": "Enfréntate a la tirana reina de Fahrul a solas o con tu equipo de hasta cuatro jugadores en la secuela de For The King, el famoso juego de rol de tablero con mecánicas roguelite y peleas por turnos. ¿Lograrás desvelar el secreto de la otrora amada reina?\n\nLos creadores de For The King, el aclamadísimo RPG que combina mecánicas roguelite y de tablero, nos deleitan con un nuevo capítulo de la historia de Fahrul diseñado en un motor más moderno. Esta entrega supone un soplo de aire fresco en cuanto a jugabilidad y está protagonizada tanto por héroes conocidos como por nuevas almas aventureras.\n\nINSPIRADO EN LAS MEJORES AVENTURAS DE TABLERO\nEs fácil dar los primeros pasos en For The King II, pero se requiere habilidad, paciencia y aptitud estratégica para dominar esta aventura rejugable hasta el infinito, ya que su mapa generado de forma procedimental garantiza que nunca habrá dos partidas iguales. Con un sistema de desplazamiento clásico pero insólito, inspirado en las tiradas de dados, las mecánicas de enfrentamientos y combate aportan espontaneidad y variedad. Cada vez que lanzas el dado, suerte o desgracia te esperan.\n\nCAMPAÑA ROGUELIKE AMENA\nFor The King II ofrece una campaña que comprende más de 30 horas de juego divididas en 7 aventuras distintas vertebradas por una narrativa común. El viaje es largo, y el camino, tortuoso, pero no temas; si tu equipo cae, empezaréis con más fuerza y sabiduría vuestro siguiente intento, y pertrechados de mejores objetos iniciales.\n\nMODO MAZMORRA INFINITA\n¡Pasen y vean, damas y caballeros! Poned a prueba vuestras habilidades con el modo mazmorra infinita y el Carnaval sombrío. Seguid al retorcido Maestro de Ceremonias y superad todas las zonas que podáis antes de que, de manera inevitable, acabéis cara a cara con la muerte. Recolectad los tiques del carnaval para poder explorar caminos inéditos, descubrir una gran cantidad de habitaciones temáticas y girar la Ruleta de la Muerte a la vez que intentáis huir del destino que os aguarda. ¿Hasta dónde llegaréis en el Carnaval sombrío?\n\nÍMPETU CUÁDRUPLE\nRecorre Fahrul en solitario o con hasta tres amigos en modo cooperativo. Si juegas en solitario, podrás manejar a los cuatro personajes de tu equipo y tendrás el control absoluto del mapa de campaña y la estrategia de combate, mientras que en el modo cooperativo deberás coordinarte y negociar con tus camaradas. Juega en el modo multijugador en línea con tus amigos, que podrán usar tus personajes, o decantaos por el modo cooperativo sin conexión, cuya compatibilidad con diversos mandos permite que cada jugador asuma el control en su turno.\n\nINNOVADOR COMBATE POR TURNOS\nBebiendo de los clásicos del combate por turnos, For The King II se caracteriza por aportar profundidad estratégica a mecánicas de combate entrañables con la nueva cuadrícula de batalla, donde los movimientos y las posiciones adquieren gran importancia al fortalecer o debilitar a héroes y enemigos por igual. Equípate con el imponente escudo alto para defender la retaguardia, empuja a tus enemigos a pozas de abrasadora lava o liquida a atacantes cuerpo a cuerpo con hechizos oscuros aprendidos gracias a armas arrebatadas a enemigos vencidos. ¡Tú eliges!\n\nEXPLORA UN REINO ESPLÉNDIDO\nFahrul es una tierra hermosa y mortífera a partes iguales. A lo largo de tu viaje, descubrirás una inmensa variedad de biomas con una estética sensacional. Exuberantes forestas, ciénagas tóxicas, parajes de lava, escondrijos de pirat...",
-      "shortDescription": "Enfréntate a la tirana reina de Fahrul a solas o con tu equipo de hasta cuatro jugadores en la secuela de For The King, el famoso juego de rol de tablero con mecánicas roguelite y peleas por turnos. ¿Lograrás desvelar el secreto de la otrora amada reina?",
-      "developer": "IronOak Games Inc.",
-      "publisher": "Curve Games",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.12766.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.6302e8ec-135f-48a5-aafc-d560fdf76e40",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.11794.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.4458b648-1d9d-4798-8525-94ef88449729",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.60704.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.e1ab2507-ac40-407a-be13-eebf2d25e093",
-        "https://store-images.s-microsoft.com/image/apps.21594.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.41c03fdd-d1e7-46be-ba40-c4247e7c921b",
-        "https://store-images.s-microsoft.com/image/apps.2895.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.a66bfadd-c7a8-479d-aef8-9fc6ca041d6a",
-        "https://store-images.s-microsoft.com/image/apps.61609.14401580739712929.1516cf95-6368-4bda-ba63-aea64b42d32f.4ebc2d40-a4a2-40ca-a1b1-6bcee9fe9c54"
-      ],
-      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14401580739712929/c7162e20-b91c-485c-805e-37f0c9293865/manifest.m3u8",
-      "videoCaption": "Out Now Trailer",
-      "releaseDate": "2024-12-12",
-      "categories": [
-        "Juegos de rol",
-        "Acción y aventura",
-        "Juegos de mesa",
-        "Estrategia",
-        "Niños y familia"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 24.99,
-      "msrp": 24.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 3.2,
-      "ratingCount": 32,
-      "ageRating": 12,
-      "pegiRating": "PEGI 12",
-      "pegiDescription": "Apropiado a partir de 12 años",
-      "interactiveDescriptions": [
-        "Interacción de usuarios"
-      ],
-      "capabilities": [
-        "Cooperación local de Xbox (2-4)",
-        "Cooperativo en línea  (2-4)",
-        "Multijugador local de Xbox (2-4)",
-        "Multijugador en línea  (2-4)",
-        "Multijugador multiplataforma de Xbox",
-        "Un jugador",
-        "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox",
-        "Multijugador multgeneración de Xbox Live",
-        "Optimizado para Xbox Series X|S",
-        "Entrega inteligente",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        }
-      ],
-      "maxInstallSize": 11083902976,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/for-the-king-ii/9NVC9KWJVLT0"
-    },
-    {
       "id": "9NFB47H2SDRX",
       "title": "Forever Ago",
       "description": "En esta aventura narrativa individual, Alfred emprende un viaje al norte para librarse del peso de una dolorosa tragedia. Recorre lugares hermosos, captura momentos con tu cámara, conoce personajes encantadores y entabla nuevas amistades.\n\n\nDescubre historias \nVive una historia sensible y emotiva sobre sueños frustrados, ausencias y remordimientos, pero también sobre coraje, esperanza y amistades sinceras. A través de célebres actores y actrices de voz, conocerás las vidas, las convicciones y las adversidades de los personajes que encuentras en el camino.\n\nEmprende un viaje inolvidable en camioneta\nExplora paisajes hermosos, desde plácidos senderos boscosos hasta páramos desiertos azotados por un sol inclemente. Examina objetos e interactúa con ellos para conocer el entorno y la gente que lo habita.\n\nCaptura momentos\nToma fotos con la vieja cámara instantánea de Alfred, documenta el viaje y resuelve pequeños acertijos. \n\nRememora el amor de tu vida\nSé testigo del amor eterno entre Alfred y su querida Audrey, una relación sincera que trasciende el tiempo. Y déjate acompañar por la banda sonora original de Clark Aboud (Slay the Spire, Kind Words).",
@@ -22168,7 +21891,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 96169943040,
+      "maxInstallSize": 97241628672,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/fortnite/BT5P2X999VH2"
     },
@@ -23325,7 +23048,7 @@
       "hasDiscount": true,
       "discountPercent": 30,
       "rating": 4.4,
-      "ratingCount": 537,
+      "ratingCount": 538,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -26278,7 +26001,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 11809923072,
+      "maxInstallSize": 11805876224,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/hela-of-mice-magic/9NMBDPRKK1XF"
     },
@@ -27701,8 +27424,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 2.5,
-      "ratingCount": 18,
+      "rating": 2.6,
+      "ratingCount": 19,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -29190,7 +28913,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 29699026944,
+      "maxInstallSize": 29672755200,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/jurassic-world-evolution-3/9NX7HCWL13Z9"
     },
@@ -29548,7 +29271,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 16874176512,
+      "maxInstallSize": 17164267520,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/kernel-hearts/9NXSNQR7CM1Q"
     },
@@ -31015,113 +30738,6 @@
       "maxInstallSize": 9590087680,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/lost-in-random/9NVRJS95FLM9"
-    },
-    {
-      "id": "9N3F1LW9HC6C",
-      "title": "Lost Records: Bloom & Rage",
-      "description": "Regresa a los 90 y vive el que fue un verano inolvidable para cuatro adolescentes a través del desarrollo de su amistad, la creación de su grupo de punk y un suceso inexplicable que cambió sus vidas para siempre. \n\n¡La historia está dividida en dos partes emocionantes, ambas incluidas! \n\nDESCUBRE EL MISTERIO \n\nExplora y moldea la historia de dos épocas al mismo tiempo: 1995 y 2022. Cada una ofrece una parte de un rompecabezas aún más grande: qué es lo que descubrieron y cambió su vida cuando eran jóvenes, y quién (o qué) ha vuelto a reunirlas. Juntas, tienen que darle sentido a la verdad, a lo que ocurrió realmente y a lo que se pudre bajo la superficie de Velvet Cove... \n\nINMORTALIZA Y CONECTA CON VELVET COVE \n\nConecta con tu nuevo grupo de amigas mediante interacciones y conversaciones que parecen sacadas de la vida real: participa en diálogos inmersivos que cambian en función de lo que estés mirando o lo que digas, y que podrás interrumpir o ignorar, entre otras cosas. Sal a explorar con tu videocámara, graba por todo Velvet Cove e inmortaliza la esencia de sus vecinos, sus rincones y su naturaleza exuberante. Graba por diversión o usa tu cámara para revelar los secretos oscuros del pueblo.  \n\nUN NUEVO GRUPO DE AMIGAS  \n\nPonte en la piel de Swann y conoce a tus nuevas amigas, cada una con su propia vida y conflictos. Sal del cascarón y acepta la rebeldía a medida que transcurre el verano y afianzas tu amistad con Nora, Autumn y Kat. Moldea tu relación con cada una de ellas en función de lo que digas o hagas a lo largo de tu camino hacia el autoconocimiento. ¿Se verá debilitada vuestra amistad con el paso de los años u os sentiréis tan unidas como antaño?  \n\nUN REMANSO DE PAZ Y MISTERIO \n\nEn un pintoresco rincón de Michigan, en 1995, se esconde Velvet Cove, un pueblecito aparentemente tranquilo. La belleza y lo estrambótico convergen en este lugar rodeado de bosques frondosos y lagos apacibles. La banda sonora de dreampop, producida con muchísimo mimo, aporta unos toques etéreos y nostálgicos a una atmósfera que, ya de por sí, es agradable... ¿y tranquila? ",
-      "shortDescription": "Sumérgete en una nueva historia, obra de los creadores de Life is Strange. Graba el verano de 1995 y crea recuerdos para toda la vida con tus nuevas amigas. 27 años más tarde, afrontad los oscuros secretos que os hicieron prometer que no volveríais a hablar jamás tras aquel fatídico verano.\r\n",
-      "developer": "DON'T NOD",
-      "publisher": "DON'T NOD",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.58711.13933652051346116.c13bbe67-324e-411f-a97e-18de58664521.bbd6062f-adc1-4376-9789-e41b4d4c2706",
-      "heroImage": "",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.29943.13933652051346116.ca0fbdaf-6b6d-448c-bed4-24f8f2cbad8c.7016cbcc-2a10-480b-8eaa-22e2c2d9a08b",
-        "https://store-images.s-microsoft.com/image/apps.15509.13933652051346116.ca0fbdaf-6b6d-448c-bed4-24f8f2cbad8c.c364c19b-af63-48d9-a055-b870121a25dd",
-        "https://store-images.s-microsoft.com/image/apps.29123.13933652051346116.ca0fbdaf-6b6d-448c-bed4-24f8f2cbad8c.eb824141-2d16-4c01-a09f-d8349844e9fa",
-        "https://store-images.s-microsoft.com/image/apps.57978.13933652051346116.ca0fbdaf-6b6d-448c-bed4-24f8f2cbad8c.7e824bf3-4516-4271-8ab3-514ca9f058b0"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/e70cd85e-1e89-4bc3-bf5e-7bc5a74dbacd-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Reveal Teaser",
-      "releaseDate": "2025-02-18",
-      "categories": [
-        "Acción y aventura"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 39.99,
-      "msrp": 39.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 4.2,
-      "ratingCount": 67,
-      "ageRating": 16,
-      "pegiRating": "PEGI 16",
-      "pegiDescription": "Apropiado a partir de 16 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "4K Ultra HD",
-        "HDR10",
-        "Un jugador",
-        "Sonido espacial",
-        "Dolby Atmos",
-        "DTS:X",
-        "Optimizado para Xbox Series X|S",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "GPU supporting DirectX 12 with Shader Model 6.6 is mandatory, NVIDIA GeForce GTX 1050 Ti, 4GB or AMD Radeon RX 560, 4GB or Intel ARC A380, 6GB",
-          "recommended": "NVIDIA GeForce RTX 3080, 10 GB or AMD RX 6800XT, 16GB"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "Intel Core i7-2700K or AMD FX-8350",
-          "recommended": "Intel Core i5-11400 or AMD Ryzen 5 5600X"
-        },
-        {
-          "title": "DirectX",
-          "minimum": "API de DirectX 12, nivel de característica de hardware 12",
-          "recommended": "API de DirectX 12, nivel de característica de hardware 12"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "8 GB",
-          "recommended": "16 GB"
-        },
-        {
-          "title": "Memoria de vídeo",
-          "minimum": "4 GB",
-          "recommended": "6 GB"
-        },
-        {
-          "title": "Teclado",
-          "minimum": "",
-          "recommended": "Teclado integrado"
-        },
-        {
-          "title": "Mouse",
-          "minimum": "",
-          "recommended": "Mouse integrado"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 44579262464,
-      "hasAddOns": false,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/lost-records-bloom-rage/9N3F1LW9HC6C"
     },
     {
       "id": "9PLBH9J0XGR8",
@@ -32903,7 +32519,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52176,
+      "ratingCount": 52177,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32982,7 +32598,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 5360,
+      "ratingCount": 5361,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -33037,7 +32653,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21136,
+      "ratingCount": 21135,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33422,7 +33038,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4,
-      "ratingCount": 16093,
+      "ratingCount": 16094,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33617,7 +33233,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 61833,
+      "ratingCount": 61832,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -34210,168 +33826,6 @@
       "maxInstallSize": 0,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/monopoly-madness/9MTP0GJ0Q3MG"
-    },
-    {
-      "id": "9MZNS9NZ97PF",
-      "title": "Monster Sanctuary",
-      "description": "¡Domina el Santuario de monstruos!\r\n¡Adéntrate en el mundo basado en los metroidvania de Monster Sanctuary, explora las extensas tierras y convoca a tus monstruos para que te ayuden dentro y fuera del combate! Usa sus habilidades únicas para volar y montar, y la fuerza bruta para abrirte camino a través de los puzles del entorno y los precisos niveles de plataformas. Eres libre de recorrer el mundo a tu propio ritmo, ¿lo tienes todo preparado para hacerte con el Santuario?\r\n\r\n¡Colecciona, evoluciona y lucha!\r\nTu misión comienza con la elección de un familiar espectral antiguo, un monstruo melancólico que te guiará en el comienzo de tu aventura en el Santuario y te acompañará hasta que hayas atrapado a tus primeros 111 monstruos. ¡A partir de ese momento, depende de ti criar, coleccionar y entrenar monstruos de todo el Santuario! Cada uno cuenta con aptitudes únicas y un árbol de habilidades que podrás personalizar a medida que tu grupo se vuelva más fuerte.\r\n\r\n\r\n¡Lucha en un combate estratégico!\r\nOrdena tus ataques de forma estratégica para conseguir una mayor eficacia y acumula golpes para atacar con combos devastadores. ¡Prueba diferentes combinaciones de grupo y utiliza las sinergias entre tus monstruos. ¡Enfréntate a enemigos formidables, supera desafíos y entrena a un grupo invencible!\r\n\r\n¡Participa en combates JcJ por todo el planeta!\r\n¡Pon a prueba tu destreza y tus aptitudes en el modo jugador contra jugador en línea! Reúne y entrena monstruos, mejora al máximo sus árboles de habilidades y lucha contra amigos y enemigos en un combate épico hasta que tus monstruos sean los únicos en pie.\r\n\r\n¡Modos de juego opcionales y más rejugabilidad!\r\nCon la última actualización podrás activar y combinar la aleatoriedad opcional y los modos de juego de Valentía y muerte permanente, convirtiendo cada partida en una experiencia fresca y diferente.",
-      "shortDescription": "¡Domina el Santuario de monstruos!\r\n\r\n¡Adéntrate en el mundo basado en los metroidvania de Monster Sanctuary, explora las extensas tierras y convoca a tus monstruos para que te ayuden dentro y fuera del combate! Usa sus habilidades únicas para volar y montar, y la fuerza bruta para abrirte camino a través de los puzles del entorno y los precisos niveles de plataformas. Eres libre de recorrer el mundo a tu propio ritmo, ¿lo tienes todo preparado para hacerte con el Santuario?",
-      "developer": "Moi Rai Games",
-      "publisher": "Team17 Digital Ltd.",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.65158.13871023289633408.3b8d784d-b4cc-454a-bad2-973666e4a18a.87603f47-f669-4450-a112-f56e16f4f454",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.43786.13871023289633408.3b8d784d-b4cc-454a-bad2-973666e4a18a.885e7178-5ca4-471f-84dd-ea15a80352f6",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.9822.13871023289633408.edeba3ff-23a1-45dd-b6a3-ee86998577d7.21be59b1-93f4-4966-a139-16340e274442",
-        "https://store-images.s-microsoft.com/image/apps.26239.13871023289633408.edeba3ff-23a1-45dd-b6a3-ee86998577d7.e7060649-16ec-4a36-b11b-7613b468a939",
-        "https://store-images.s-microsoft.com/image/apps.45009.13871023289633408.edeba3ff-23a1-45dd-b6a3-ee86998577d7.a225f51c-c280-44d0-879f-98252ddf7e7b",
-        "https://store-images.s-microsoft.com/image/apps.31523.13871023289633408.edeba3ff-23a1-45dd-b6a3-ee86998577d7.eca53e20-bec9-413b-ab6c-11ad2c2c6eda"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/dd649b1f-2a2a-4b9f-a1dd-9a2fe4afd3dc-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Monster Sanctuary - Launch Trailer",
-      "releaseDate": "2020-12-07",
-      "categories": [
-        "Juegos de rol",
-        "Estrategia"
-      ],
-      "tiers": [
-        "essential",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "console",
-      "price": 4.99,
-      "msrp": 19.99,
-      "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 75,
-      "rating": 4.4,
-      "ratingCount": 31,
-      "ageRating": 7,
-      "pegiRating": "PEGI 7",
-      "pegiDescription": "Apropiado a partir de 7 años",
-      "interactiveDescriptions": [
-        "Interacción de usuarios"
-      ],
-      "capabilities": [
-        "Multijugador en línea  (2-2)",
-        "Un jugador",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
-      ],
-      "systemRequirements": [
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        }
-      ],
-      "maxInstallSize": 992423936,
-      "hasAddOns": false,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/monster-sanctuary/9MZNS9NZ97PF"
-    },
-    {
-      "id": "9PBWWQGXVMKC",
-      "title": "Monster Sanctuary (Windows Version)",
-      "description": "¡Domina el Santuario de monstruos!\r\n¡Adéntrate en el mundo basado en los metroidvania de Monster Sanctuary, explora las extensas tierras y convoca a tus monstruos para que te ayuden dentro y fuera del combate! Usa sus habilidades únicas para volar y montar, y la fuerza bruta para abrirte camino a través de los puzles del entorno y los precisos niveles de plataformas. Eres libre de recorrer el mundo a tu propio ritmo, ¿lo tienes todo preparado para hacerte con el Santuario?\r\n\r\n¡Colecciona, evoluciona y lucha!\r\nTu misión comienza con la elección de un familiar espectral antiguo, un monstruo melancólico que te guiará en el comienzo de tu aventura en el Santuario y te acompañará hasta que hayas atrapado a tus primeros 111 monstruos. ¡A partir de ese momento, depende de ti criar, coleccionar y entrenar monstruos de todo el Santuario! Cada uno cuenta con aptitudes únicas y un árbol de habilidades que podrás personalizar a medida que tu grupo se vuelva más fuerte.\r\n\r\n\r\n¡Lucha en un combate estratégico!\r\nOrdena tus ataques de forma estratégica para conseguir una mayor eficacia y acumula golpes para atacar con combos devastadores. ¡Prueba diferentes combinaciones de grupo y utiliza las sinergias entre tus monstruos. ¡Enfréntate a enemigos formidables, supera desafíos y entrena a un grupo invencible!\r\n\r\n¡Participa en combates JcJ por todo el planeta!\r\n¡Pon a prueba tu destreza y tus aptitudes en el modo jugador contra jugador en línea! Reúne y entrena monstruos, mejora al máximo sus árboles de habilidades y lucha contra amigos y enemigos en un combate épico hasta que tus monstruos sean los únicos en pie.\r\n\r\n¡Modos de juego opcionales y más rejugabilidad!\r\nCon la última actualización podrás activar y combinar la aleatoriedad opcional y los modos de juego de Valentía y muerte permanente, convirtiendo cada partida en una experiencia fresca y diferente.",
-      "shortDescription": "¡Domina el Santuario de monstruos!\r\n\r\n¡Adéntrate en el mundo basado en los metroidvania de Monster Sanctuary, explora las extensas tierras y convoca a tus monstruos para que te ayuden dentro y fuera del combate! Usa sus habilidades únicas para volar y montar, y la fuerza bruta para abrirte camino a través de los puzles del entorno y los precisos niveles de plataformas. Eres libre de recorrer el mundo a tu propio ritmo, ¿lo tienes todo preparado para hacerte con el Santuario?",
-      "developer": "Moi Rai Games",
-      "publisher": "Team17 Digital Ltd.",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.65158.14110383629447010.17706117-8769-46af-985e-db557adb3449.75b88921-5c48-4760-8f95-23699fcca15c",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.43786.14110383629447010.17706117-8769-46af-985e-db557adb3449.9655d7cb-4193-4988-8af3-060f3123596d",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.42414.14110383629447010.41bebe3d-b046-4a61-b542-7c01abb0e231.fbf0b4fc-a8bb-4f91-b94e-b5cef652fead",
-        "https://store-images.s-microsoft.com/image/apps.9822.14110383629447010.41bebe3d-b046-4a61-b542-7c01abb0e231.cdd65657-8d15-4483-863c-b4357b08e168",
-        "https://store-images.s-microsoft.com/image/apps.26239.14110383629447010.41bebe3d-b046-4a61-b542-7c01abb0e231.f494cf60-4ef9-4634-b95d-0d958432571a",
-        "https://store-images.s-microsoft.com/image/apps.45009.14110383629447010.41bebe3d-b046-4a61-b542-7c01abb0e231.1d1edcfb-a405-4815-8856-fbfa652851fd"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/599db1cb-e7c0-422d-8075-1335588fb56a-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Monster Sanctuary - Launch Trailer",
-      "releaseDate": "2020-12-07",
-      "categories": [
-        "Juegos de rol",
-        "Estrategia"
-      ],
-      "tiers": [
-        "essential",
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "pc",
-      "price": 4.99,
-      "msrp": 19.99,
-      "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 75,
-      "rating": 4.5,
-      "ratingCount": 36,
-      "ageRating": 7,
-      "pegiRating": "PEGI 7",
-      "pegiDescription": "Apropiado a partir de 7 años",
-      "interactiveDescriptions": [
-        "Interacción de usuarios"
-      ],
-      "capabilities": [
-        "Multijugador en línea  (2-2)",
-        "Un jugador",
-        "Controlador para juegos para PC",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "GeForce 8800 GT 512 MB, Radeon HD 4870 512 MB",
-          "recommended": ""
-        },
-        {
-          "title": "Procesador",
-          "minimum": "Dual-Core, 2.0 GHz",
-          "recommended": ""
-        },
-        {
-          "title": "Teclado",
-          "minimum": "Teclado integrado",
-          "recommended": ""
-        },
-        {
-          "title": "Mouse",
-          "minimum": "Mouse integrado",
-          "recommended": ""
-        },
-        {
-          "title": "DirectX",
-          "minimum": "Versión 10",
-          "recommended": ""
-        },
-        {
-          "title": "Memoria",
-          "minimum": "2 GB",
-          "recommended": ""
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 822587392,
-      "hasAddOns": false,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/monster-sanctuary-windows-version/9PBWWQGXVMKC"
     },
     {
       "id": "9NJC29JG70LM",
@@ -36862,7 +36316,7 @@
           "recommended": "Mouse integrado"
         }
       ],
-      "maxInstallSize": 122212950016,
+      "maxInstallSize": 123579895808,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/once-human/9N0QWXC09MPT"
     },
@@ -37587,7 +37041,7 @@
       "shortDescription": "¿Quieres vivir tranquilamente con estas misteriosas criaturas, los Pals, o prefieres lanzarte a la aventura y luchar contra cazadores furtivos?",
       "developer": "Pocketpair",
       "publisher": "Pocketpair",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.49778.13654268679289325.ececb946-5639-4e77-b347-9d188d4e7e02.9102215b-349a-4f6d-b9a3-2c14908481f1",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.58763.13654268679289325.11de7be6-9f28-483c-94f9-43dfd64175dc.b3518f3c-e903-482c-9b18-7bee604b1b02",
       "heroImage": "https://store-images.s-microsoft.com/image/apps.54359.13654268679289325.ececb946-5639-4e77-b347-9d188d4e7e02.58b7fb42-a33a-48ea-a6c9-c990b4653b2f",
       "screenshots": [
         "https://store-images.s-microsoft.com/image/apps.42368.13654268679289325.6a83727c-1a87-4c27-abef-2ebbcbacef16.8d70e6c3-3f80-4433-9720-1cbabc621ec6",
@@ -38691,8 +38145,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 1.7,
-      "ratingCount": 10,
+      "rating": 1.6,
+      "ratingCount": 11,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -43958,7 +43412,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 66163777536,
+      "maxInstallSize": 66163585024,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/sea-of-thieves-2026-edition/9P2N57MC619K"
     },
@@ -45072,7 +44526,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 32634679296,
+      "maxInstallSize": 32635035648,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/smite-2/9NV8W1KJSQLL"
     },
@@ -45816,7 +45270,7 @@
       "hasDiscount": true,
       "discountPercent": 75,
       "rating": 4.3,
-      "ratingCount": 45,
+      "ratingCount": 46,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -46453,7 +45907,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 26748452864,
+      "maxInstallSize": 25196392448,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/star-wars-squadrons/BV9CWVQWNS4P"
     },
@@ -48151,69 +47605,6 @@
       "maxInstallSize": 1597116416,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/supermarket-simulator/9NR0GCBSLDW4"
-    },
-    {
-      "id": "9NBLHDB0WLHZ",
-      "title": "Symphonia 𝄞",
-      "description": "En el reino de Symphonia, la música actúa como fuente de vida y energía. Sin embargo, desde la desaparición de los fundadores y su orquesta, los habitantes están divididos y el mundo se sume poco a poco en el silencio. ¿Y si hubiera alguna forma de reunir una nueva orquesta? Esa es la pregunta a la que tendrá que responder Philemon, el misterioso músico de Symphonia.\n \nEncarna a un misterioso violinista que ha vuelto a la vida en un mundo en decadencia.\nTu violín y tu arco hacen las veces de instrumento y medio de transporte. Catapúltate por el mundo y completa los niveles resolviendo emocionantes desafíos de plataformas mientras reactivas la maquinaria que devuelve la vida y la energía a este mundo.\n \nDescubre un mundo musical basado en la orquesta sinfónica y repleto de personajes variopintos.\nCada zona de Symphonia tiene su propia ambientación y sus propios personajes, y cada sala está diseñada a mano. Conoce a músicos prodigiosos e intenta convencerlos para que se unan a la orquesta.\n \nUna banda sonora única con base en el periodo musical romántico e ideada por el compositor Olivier Esman.\nDisfruta de la actuación de la Scoring Orchestra Paris, grabada específicamente para Symphonia y escrita por el compositor Olivier Esman y su equipo. Interpreta conciertos apasionantes centrados en cada una de las familias de instrumentos: cuerda, viento metal y viento madera.\n \nExplora, navega, toca el violín y reúne a músicos. Haz que Symphonia despierte.\n\nCaracterísticas:\n•\tVive y supera grandes desafíos de plataformas con todas las habilidades de Philemon\n•\tDescubre varios entornos en los que se combinan música y maquinaria\n•\tToca el violín para activar elementos dentro del nivel y dar vida al reino\n•\tReúne a prodigios de la música e interpreta conciertos impresionantes para devolver la música, la alegría y la gloria al mundo\n",
-      "shortDescription": "Despierta un extenso reino musical en este juego de plataformas poético y pacífico. En Symphonia, usarás el poder de tu violín junto a tus habilidades de plataformas para reunir una orquesta que devuelva la vida a la maquinaria musical del mundo.",
-      "developer": "Sunny Peak",
-      "publisher": "Headup",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.1651.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.d9b56173-9197-4b3b-8202-8d7da7528278",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.38776.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.e2dcabbf-42bc-49d8-a9a7-c3a0a8e61f75",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.9466.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.62210654-873b-44a0-b949-d6270a8c1b51",
-        "https://store-images.s-microsoft.com/image/apps.17119.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.f095899d-ebea-4996-851b-c8c19b2314b4",
-        "https://store-images.s-microsoft.com/image/apps.4831.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.97f5df4e-0353-4a74-9696-c86674385f0b",
-        "https://store-images.s-microsoft.com/image/apps.7751.13510847361693800.60401b82-c495-4eb5-9aae-6b84c459941e.41f94783-adbb-4405-b35a-dc8010c90a0d"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/5f5911a8-be38-4617-b598-3b9d131f505c-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Symphonia Release trailer",
-      "releaseDate": "2024-12-05",
-      "categories": [
-        "Plataformas",
-        "Acción y aventura"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 19.99,
-      "msrp": 19.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 3,
-      "ratingCount": 32,
-      "ageRating": 3,
-      "pegiRating": "PEGI 3",
-      "pegiDescription": "Apropiado a partir de 3 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Un jugador",
-        "Optimizado para Xbox Series X|S",
-        "Entrega inteligente",
-        "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        }
-      ],
-      "maxInstallSize": 4360753152,
-      "hasAddOns": false,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/symphonia/9NBLHDB0WLHZ"
     },
     {
       "id": "9NNNMBXFFG4W",
@@ -50583,7 +49974,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.4,
-      "ratingCount": 272,
+      "ratingCount": 273,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -50732,7 +50123,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 193,
+      "ratingCount": 194,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -51828,7 +51219,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 5160841216,
+      "maxInstallSize": 5163700224,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-planet-crafter/9N072VV7MFK7"
     },
@@ -51867,7 +51258,7 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.9,
+      "rating": 3.8,
       "ratingCount": 21,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
@@ -53019,7 +52410,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.9,
-      "ratingCount": 15,
+      "ratingCount": 16,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -56970,7 +56361,7 @@
           "recommended": "Mouse integrado"
         }
       ],
-      "maxInstallSize": 81454596096,
+      "maxInstallSize": 83823968256,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/war-thunder/BX1DTCBD1HXJ"
     },
@@ -60069,7 +59460,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 31306399744,
+      "maxInstallSize": 31319392256,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/world-of-tanks-heat/9N11JM7F5CXK"
     },
@@ -60291,7 +59682,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 60511166464,
+      "maxInstallSize": 60512595968,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/world-of-warships-legends/C1ZT6N30L1WH"
     },
