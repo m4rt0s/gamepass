@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17T14:43:21.212Z",
+  "updatedAt": "2026-12-18T14:30:14.291Z",
   "market": "ES",
   "language": "es-ES",
-  "totalGames": 822,
+  "totalGames": 823,
   "counts": {
     "essential": 135,
-    "premium": 572,
-    "pc": 484,
-    "ultimate": 725,
-    "total": 822
+    "premium": 573,
+    "pc": 485,
+    "ultimate": 726,
+    "total": 823
   },
   "categories": [
     "Acción y aventura",
@@ -315,7 +315,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 1265778688,
+      "maxInstallSize": 1266163712,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/a-game-about-digging-a-hole-together/9NB9DVK9HXVF"
     },
@@ -872,11 +872,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 34.99,
+      "price": 27.99,
       "msrp": 34.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 20,
       "rating": 4.4,
       "ratingCount": 908,
       "ageRating": 16,
@@ -1490,7 +1490,7 @@
       ],
       "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/93a2ce6f-a4f0-45ee-9eb7-5522287711b5-AVS.m3u8?packagedStreaming=true",
       "videoCaption": "Second Closed Beta Test - Sign Up Now!",
-      "releaseDate": "9998-12-30",
+      "releaseDate": "2026-09-16",
       "categories": [
         "Acción y aventura",
         "Juegos de rol"
@@ -2091,8 +2091,8 @@
       "currency": "EUR",
       "hasDiscount": true,
       "discountPercent": 75,
-      "rating": 2.2,
-      "ratingCount": 415,
+      "rating": 2.3,
+      "ratingCount": 416,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -2747,7 +2747,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21209,
+      "ratingCount": 21210,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -3728,8 +3728,7 @@
         "Multijugador en línea  (2-4)",
         "Un jugador",
         "60 fps +",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -4056,8 +4055,7 @@
         "HDR10",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -4361,8 +4359,7 @@
         "4K Ultra HD",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -4413,8 +4410,7 @@
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -5358,8 +5354,7 @@
         "Compras en del juego (incluye artículos aleatorios)"
       ],
       "capabilities": [
-        "Multijugador en línea  (4-64)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (4-64)"
       ],
       "systemRequirements": [
         {
@@ -6331,7 +6326,7 @@
     {
       "id": "9N4ZMKC3GX4M",
       "title": "Beyond These Stars",
-      "description": "Tu gente por fin puede tomarse un respiro después de tanta incertidumbre; ahora habitan en Kewa, una ballena cósmica que se pasea por la inmensidad del universo. Erigir una ciudad en el dorso de una criatura viva supone todo un desafío, pero a medida que vayas viajando por la galaxia tu relación con ella se irá fortaleciendo y las posibilidades de expansión y exploración irán en aumento. Conoce a miembros de otras especies, satisface las necesidades y deseos de tus humis, y ve en busca de la verdad acerca del origen de sus ancestros y de la ballena cósmica.\n\nUNA BALLENA Y UNA CIUDAD\nLa inmensidad del espacio está repleta de misterios sin descubrir, por lo que tus humis no tardarán mucho en entender la importancia de trabajar codo con codo una vez que se asienten en Kewa, la ballena cósmica y el nuevo hogar al que también tendrán que cuidar.\n• Un hogar entre las estrellas: erige una ciudad llena de vida sobre el dorso de una ballena cósmica que viaja por el espacio mientras los tuyos buscan destinos donde vivir y metas que cumplir. Construye en un paraje que te recibe de la forma más inhóspita posible, salvo por una mota verde que surge en torno a una charca. Planifica con cuidado tu asentamiento, pues la producción podrá verse afectada por el entorno natural. ¿Distribuirás tus construcciones respetando el entorno natural? ¿O acaso optarás por modificar el paisaje para poder sacar el mejor beneficio posible de las bonificaciones de adyacencia?\n• Expansión por doquier: modifica tu entorno para que se adapte a tus necesidades. Desarrolla todo un ecosistema cavando canales y agregando sustrato con el fin de promover las condiciones idóneas para el crecimiento de los cultivos. Querrás disponer de un influjo constante materiales, por lo que deberás plantar árboles para que los bosques incrementen el oxígeno en la atmósfera y expandir, así, los límites de tu asentamiento. \n• Un equilibrio que mantener: prepárate para requerir de más cantidad de recursos a causa de los progresos tecnológicos. Las necesidades de tus humis no harán más que aumentar, por lo que cada vez será más importante disponer de más avances en las infraestructuras de minado y en los sistemas logísticos. Sin embargo, habrás de tener cuidado de no romper el equilibrio entre la necesidad y los deseos. La producción sin límites puede tener consecuencias devastadoras, nada equiparables con las de la escasez, y las tierras de Kewa son frágiles, tu hábitat podría resentirse si no le das los cuidados que precisa. ¿Pondrás en riesgo la sostenibilidad y el ecosistema que te rodea? ¿O llegarás a buscar recursos en otros mundos que te ayuden a conservar el bienestar de la ballena?\n\nVIAJE POR LAS ESTRELLAS\nAprende la historia de toda una galaxia mientras viajas a lomos de Kewa: busca respuestas sobre tu procedencia, halla el origen de las ballenas cósmicas y descubre la naturaleza del complejo entramado que nos une.\n• Puestos remotos: Kewa te ofrece todo cuanto necesitas, pero esto no quiere decir que puedas explotar sus recursos sin límite alguno. Parte en busca de nuevos planetas y estaciones espaciales en los que descubrir más fuentes de materiales y recursos nuevos. Es probable que llegue un punto en el que empieces a carecer de ciertos recursos o que el espacio sea insuficiente, por lo que deberás crear puestos remotos en otros planetas donde buscar materiales. Eso sí, a menos que haya una comprensión mutua entre Kewa y tu pueblo, te costará predecir cuándo decidirá abandonar un sistema, y no podrás calcular cuánto tiempo te queda antes de partir.\n• Compañera de viajes: Kewa no es una mascota que vaya a amoldarse a tu estilo de vida. Es un ser independiente que añora una especie de conexión emocional. Tu hogar está vivo, tiene sus propios sueños y aspiraciones que irán surgiendo en el transcurso de la travesía espacial. Si consigues entenderla, podréis crear una relación simbiótica entre ambas especies. Podríais llegar a un punto en común y viajar hacia un mismo objetivo a lo largo y ancho del universo.\n• Amistades siderales: A lo largo de la travesía te toparás con alienígenas que te brindarán oportunidades únicas: misiones adicionales con sus debidas recompensas, tratos comerciales y nuevas tecnologías.\n\nMantén la balanza en perfecto equilibrio, sin olvidarte de que Kewa y los tuyos deberán coexistir en pos de la supervivencia y la prosperidad. Beyond These Stars te presenta un mundo que respira bajo tus pies y que decide acoger a tu civilización, que deberá ajustar su sistema logístico a tan especiales circunstancias.",
+      "description": "Tu gente por fin puede tomarse un respiro después de tanta incertidumbre; ahora habitan en Kewa, una ballena cósmica que se pasea por la inmensidad del universo. Erigir una ciudad en el dorso de una criatura viva supone todo un desafío, pero a medida que vayas viajando por la galaxia tu relación con ella se irá fortaleciendo y las posibilidades de expansión y exploración irán en aumento. Conoce a miembros de otras especies, satisface las necesidades y deseos de tus humis, y ve en busca de la verdad acerca del origen de sus ancestros y de la ballena cósmica.\n\nUNA BALLENA Y UNA CIUDAD\nLa inmensidad del espacio está repleta de misterios sin descubrir, por lo que tus humis no tardarán mucho en entender la importancia de trabajar codo con codo una vez que se asienten en Kewa, la ballena cósmica y el nuevo hogar al que también tendrán que cuidar.\n• Un hogar entre las estrellas: erige una ciudad llena de vida sobre el dorso de una ballena cósmica que viaja por el espacio mientras los tuyos buscan destinos donde vivir y metas que cumplir. Construye en un paraje que te recibe de la forma más inhóspita posible, salvo por una mota verde que surge en torno a una charca. Planifica con cuidado tu asentamiento, pues la producción podrá verse afectada por el entorno natural. ¿Distribuirás tus construcciones respetando el entorno natural? ¿O acaso optarás por modificar el paisaje para poder sacar el mejor beneficio posible de las bonificaciones de adyacencia?\n• Expansión por doquier: modifica tu entorno para que se adapte a tus necesidades. Desarrolla todo un ecosistema cavando canales y agregando sustrato con el fin de promover las condiciones idóneas para el crecimiento de los cultivos. Querrás disponer de un influjo constante materiales, por lo que deberás plantar árboles para que los bosques incrementen el oxígeno en la atmósfera y expandir, así, los límites de tu asentamiento. \n• Un equilibrio que mantener: halla distintas formas de utilizar los recursos que ya tienes a tu alcance y busca otros nuevos para avanzar en materia de investigación tecnológica y acceder a productos avanzados y derivados. Las necesidades de tus humis no harán más que aumentar, por lo que cada vez será más importante disponer de avances en las infraestructuras de minado y los sistemas logísticos. No solo habrás de tener cuidado de no romper el equilibrio entre la necesidad y los deseos, sino que tendrás que explorar y descubrir nuevas formas de utilizar, manipular y aprovechar los recursos a tu alrededor. La producción sin límites puede tener consecuencias devastadoras, nada equiparables con las de la escasez, y las tierras de Kewa son frágiles, tu hábitat podría resentirse si no le das los cuidados que precisa. ¿Pondrás en riesgo la sostenibilidad y el ecosistema que te rodea? ¿O llegarás a buscar recursos en otros mundos que te ayuden a conservar el bienestar de la ballena?\n\nVIAJE POR LAS ESTRELLAS\nAprende la historia de toda una galaxia mientras viajas a lomos de Kewa: busca respuestas sobre tu procedencia, halla el origen de las ballenas cósmicas y descubre la naturaleza del complejo entramado que nos une.\n• Puestos remotos: crea puestos de avanzada en planetas repartidos por toda la galaxia para encontrar más fuentes de recursos de vital importancia, ya que las del dorso de Kewa podrían agotarse.\n• Compañera de viajes: Kewa no es una mascota que vaya a amoldarse a tu estilo de vida. Es un ser independiente que añora una especie de conexión emocional. Tu hogar está vivo, tiene sus propios sueños y aspiraciones que irán surgiendo en el transcurso de la travesía espacial. Si consigues entenderla, podréis crear una relación simbiótica entre ambas especies. Podríais llegar a un punto en común y viajar hacia un mismo objetivo a lo largo y ancho del universo.\n• Amistades siderales: A lo largo de la travesía te toparás con alienígenas que te brindarán oportunidades únicas: misiones adicionales con sus debidas recompensas, tratos comerciales y nuevas tecnologías.\n\nMantén la balanza en perfecto equilibrio, sin olvidarte de que Kewa y los tuyos deberán coexistir en pos de la supervivencia y la prosperidad. Beyond These Stars te presenta un mundo que respira bajo tus pies y que decide acoger a tu civilización, que deberá ajustar su sistema logístico a tan especiales circunstancias.",
       "shortDescription": "Crea una ciudad sobre una ballena cósmica con la que deberás aprender a coexistir en sus viajes estelares. Gestiona un sistema logístico complejo y atiende las necesidades de tu pueblo mientras creas puestos remotos, conoces alienígenas y descubres los secretos del universo.",
       "developer": "Balancing Monkey Games",
       "publisher": "Hooded Horse",
@@ -6418,7 +6413,7 @@
           "recommended": "Mouse integrado"
         }
       ],
-      "maxInstallSize": 6237679616,
+      "maxInstallSize": 6221688832,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/beyond-these-stars/9N4ZMKC3GX4M"
     },
@@ -7192,7 +7187,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 539308032,
+      "maxInstallSize": 539652096,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/blood-dungeon/9MSVBF0KZFVW"
     },
@@ -9773,7 +9768,7 @@
           "recommended": "x64"
         },
         {
-          "title": "Gráficos",
+          "title": "Gr��ficos",
           "minimum": "GTX 1060",
           "recommended": ""
         },
@@ -10062,7 +10057,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.7,
-      "ratingCount": 31,
+      "ratingCount": 30,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -12674,9 +12669,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -12722,9 +12715,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -13214,7 +13205,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 10470187008,
+      "maxInstallSize": 10518503424,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/denshattack/9N18L56XHK8Z"
     },
@@ -13348,8 +13339,8 @@
         "https://store-images.s-microsoft.com/image/apps.2120.14024037955784685.c0b90c54-2934-4126-84a4-7f6ab04f56cf.adc81bba-7e17-412d-8510-25d0e1a43585",
         "https://store-images.s-microsoft.com/image/apps.35984.14024037955784685.c0b90c54-2934-4126-84a4-7f6ab04f56cf.b1c538f9-d079-4219-98eb-d29b59127666"
       ],
-      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/14024037955784685/3a9a66f2-6964-4f60-9b7f-e7affca7dc0f/manifest.m3u8",
-      "videoCaption": "Descenders Next Skiing Update",
+      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/36c7bd08-b3c3-42e0-8653-eec04b86e59e-AVS.m3u8?packagedStreaming=true",
+      "videoCaption": "A group of snowboarders jump through the air at sunset, surrounded by trees",
       "releaseDate": "9998-12-30",
       "categories": [
         "Deportes",
@@ -13433,7 +13424,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 38852845568,
+      "maxInstallSize": 38869680128,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/descenders-next-versi-n-preliminar-del-juego/9N66JJQFX3RX"
     },
@@ -14408,8 +14399,7 @@
       "capabilities": [
         "Un jugador",
         "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -14550,8 +14540,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "4K Ultra HD",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -15041,7 +15030,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 1781903360,
+      "maxInstallSize": 1781919744,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/doki-doki-literature-club-plus/9MWQ4NQ5WX37"
     },
@@ -16081,9 +16070,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -16130,9 +16117,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -18444,8 +18429,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "4K Ultra HD",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -18555,8 +18539,7 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador local de Xbox (2-2)",
         "4K Ultra HD",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -18751,8 +18734,7 @@
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -19229,9 +19211,7 @@
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -19691,8 +19671,7 @@
       "capabilities": [
         "Un jugador",
         "Optimizado para Xbox Series X|S",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -21289,7 +21268,7 @@
       "hasDiscount": true,
       "discountPercent": 80,
       "rating": 4.3,
-      "ratingCount": 75,
+      "ratingCount": 76,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -21649,7 +21628,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 1402916864,
+      "maxInstallSize": 1399316480,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/fogpiercer/9P2PP895LSBJ"
     },
@@ -21680,11 +21659,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 59.99,
+      "price": 47.99,
       "msrp": 59.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 20,
       "rating": 3.7,
       "ratingCount": 6,
       "ageRating": 3,
@@ -21762,11 +21741,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 59.99,
+      "price": 47.99,
       "msrp": 59.99,
       "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
+      "hasDiscount": true,
+      "discountPercent": 20,
       "rating": 2.4,
       "ratingCount": 5,
       "ageRating": 3,
@@ -22135,8 +22114,8 @@
         "https://store-images.s-microsoft.com/image/apps.60584.70702278257994163.c945029a-4946-44ef-b5c7-b072f07eb636.30903f94-131c-4a06-b912-93a3f847a74e",
         "https://store-images.s-microsoft.com/image/apps.45321.70702278257994163.82153f73-d018-4d23-bb4f-14433178e3a6.4199f993-ace7-4a87-8ca0-a18d07e6d9cc"
       ],
-      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/70702278257994163/b5f67b52-f0c9-437e-81c9-f27f18a25589/manifest.m3u8",
-      "videoCaption": "Fortnite Infinite",
+      "videoUrl": "https://cdn.trailers.xboxservices.com/trailers/00000000-0000-0000-0000-000000000000/xbox/prod/videos/mainprofile/70702278257994163/51d69ac5-3795-4b0d-997d-6a305e15745a/manifest.m3u8",
+      "videoCaption": "Winterfest Trailer",
       "releaseDate": "2017-07-25",
       "categories": [
         "Acción y aventura",
@@ -22157,7 +22136,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4682,
+      "ratingCount": 4683,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -23069,8 +23048,7 @@
         "Multijugador multiplataforma de Xbox",
         "Un jugador",
         "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox",
-        "FPS Boost Series X | S"
+        "Cooperación multiplataforma de Xbox"
       ],
       "systemRequirements": [
         {
@@ -23129,8 +23107,7 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -23189,8 +23166,7 @@
         "Un jugador",
         "Pantalla dividida o compartida",
         "Cooperación multiplataforma de Xbox",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -23257,8 +23233,7 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -23482,8 +23457,7 @@
         "Multijugador multiplataforma de Xbox",
         "Un jugador",
         "Pantalla dividida o compartida",
-        "Cooperación multiplataforma de Xbox",
-        "FPS Boost Series X | S"
+        "Cooperación multiplataforma de Xbox"
       ],
       "systemRequirements": [
         {
@@ -23663,8 +23637,7 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador local de Xbox (2-2)",
         "Multijugador en línea  (2-8)",
-        "Pantalla dividida o compartida",
-        "FPS Boost Series X | S"
+        "Pantalla dividida o compartida"
       ],
       "systemRequirements": [
         {
@@ -23782,7 +23755,7 @@
       "hasDiscount": true,
       "discountPercent": 75,
       "rating": 4.7,
-      "ratingCount": 2912,
+      "ratingCount": 2913,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -24746,7 +24719,7 @@
           "recommended": "Micrófono integrado"
         }
       ],
-      "maxInstallSize": 6912634880,
+      "maxInstallSize": 7032492032,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/gravhounds-versi-n-preliminar-del-juego/9PBG4MTM3JJC"
     },
@@ -25050,7 +25023,7 @@
       "hasDiscount": true,
       "discountPercent": 20,
       "rating": 3.9,
-      "ratingCount": 128,
+      "ratingCount": 129,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -25476,7 +25449,7 @@
       "hasDiscount": true,
       "discountPercent": 67,
       "rating": 4,
-      "ratingCount": 1190,
+      "ratingCount": 1191,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -25549,8 +25522,7 @@
         "HDR10",
         "Cooperación multiplataforma de Xbox",
         "Xbox One X mejorado",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -26062,8 +26034,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "Cooperativo en línea  (2-2)",
-        "Multijugador en línea  (2-2)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (2-2)"
       ],
       "systemRequirements": [
         {
@@ -27549,8 +27520,7 @@
         "Controlador para juegos para PC",
         "Logros de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -29893,7 +29863,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 266,
+      "ratingCount": 267,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -30047,7 +30017,7 @@
       "hasDiscount": true,
       "discountPercent": 65,
       "rating": 4.5,
-      "ratingCount": 297,
+      "ratingCount": 298,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -32150,9 +32120,7 @@
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -32696,7 +32664,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 34,
+      "ratingCount": 36,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32753,7 +32721,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 11368,
+      "ratingCount": 11369,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -32815,7 +32783,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52182,
+      "ratingCount": 52188,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -33334,7 +33302,7 @@
       "hasDiscount": true,
       "discountPercent": 60,
       "rating": 4,
-      "ratingCount": 16094,
+      "ratingCount": 16095,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33529,7 +33497,7 @@
       "hasDiscount": true,
       "discountPercent": 25,
       "rating": 4.5,
-      "ratingCount": 61835,
+      "ratingCount": 61839,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33734,8 +33702,7 @@
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -33782,9 +33749,7 @@
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -34644,7 +34609,7 @@
       "hasDiscount": true,
       "discountPercent": 20,
       "rating": 4.1,
-      "ratingCount": 33,
+      "ratingCount": 34,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -34863,7 +34828,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 111955910656,
+      "maxInstallSize": 95278489600,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/naraka-bladepoint/9P8SQQJ5T94B"
     },
@@ -35434,8 +35399,7 @@
         "Xbox One X mejorado",
         "Logros de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -36411,8 +36375,7 @@
       "pegiDescription": "Apropiado a partir de 16 años",
       "interactiveDescriptions": [],
       "capabilities": [
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -36695,7 +36658,7 @@
       "hasDiscount": true,
       "discountPercent": 75,
       "rating": 4.8,
-      "ratingCount": 391,
+      "ratingCount": 392,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -37055,8 +37018,7 @@
         "Un jugador",
         "Logros de Xbox",
         "Presencia de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -37459,7 +37421,7 @@
           "recommended": "32 GB"
         }
       ],
-      "maxInstallSize": 35348525056,
+      "maxInstallSize": 35348484096,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/palworld/9NKV34XDW014"
     },
@@ -37490,8 +37452,8 @@
       "currency": "EUR",
       "hasDiscount": false,
       "discountPercent": 0,
-      "rating": 3.5,
-      "ratingCount": 17,
+      "rating": 3.6,
+      "ratingCount": 18,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -38692,11 +38654,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 12.99,
+      "price": 19.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 35,
+      "hasDiscount": false,
+      "discountPercent": 0,
       "rating": 4.7,
       "ratingCount": 39,
       "ageRating": 12,
@@ -38817,8 +38779,7 @@
         "Cooperación local de Xbox (2-4)",
         "Cooperativo en línea  (2-4)",
         "Multijugador local de Xbox (2-2)",
-        "Multijugador en línea  (2-26)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (2-26)"
       ],
       "systemRequirements": [
         {
@@ -38871,8 +38832,7 @@
         "Cooperación local de Xbox (2-4)",
         "Cooperativo en línea  (2-4)",
         "Multijugador local de Xbox (2-2)",
-        "Multijugador en línea  (2-24)",
-        "FPS Boost Series X | S"
+        "Multijugador en línea  (2-24)"
       ],
       "systemRequirements": [
         {
@@ -38927,8 +38887,7 @@
         "Multijugador en línea  (2-24)",
         "4K Ultra HD",
         "HDR10",
-        "Pantalla dividida o compartida",
-        "FPS Boost Series X | S"
+        "Pantalla dividida o compartida"
       ],
       "systemRequirements": [
         {
@@ -39238,8 +39197,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -40966,8 +40924,7 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -41648,7 +41605,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 147,
+      "ratingCount": 148,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -42833,7 +42790,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 1451,
+      "ratingCount": 1453,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -42863,7 +42820,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 54463987712,
+      "maxInstallSize": 54369992704,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/rocket-league/C125W9BG2K0V"
     },
@@ -43042,7 +42999,7 @@
           "recommended": "Controladora de Xbox"
         }
       ],
-      "maxInstallSize": 57101758464,
+      "maxInstallSize": 57101697024,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/runescape-dragonwilds/9P402RWR63H4"
     },
@@ -43513,7 +43470,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 19,
+      "ratingCount": 20,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -43758,9 +43715,7 @@
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
       "interactiveDescriptions": [],
-      "capabilities": [
-        "FPS Boost Series X | S"
-      ],
+      "capabilities": [],
       "systemRequirements": [
         {
           "title": "Arquitectura",
@@ -46306,8 +46261,7 @@
         "Multijugador en línea  (8-40)",
         "HDR10",
         "Pantalla dividida o compartida",
-        "Xbox One X mejorado",
-        "FPS Boost Series X"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -46717,6 +46671,78 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/starfield/9NCJSXWZTP88"
     },
     {
+      "id": "9N77PDNB7CWZ",
+      "title": "Starfield: Shattered Space",
+      "description": "Shattered Space es una nueva expansión de la historia de Starfield, el épico RPG espacial de Bethesda Game Studios y su primer universo nuevo en más de veinticinco años. Un misterioso poder despierta en la ciudad de Dazra, capital del recóndito mundo natal de la casa Va'ruun. Investiga una amenaza cósmica sobrecogedora, explora un planeta nuevo y descubre armas, trajes espaciales y demás equipo inédito en esta novedosa aventura.  \n\nAl recibir una señal de socorro de una estación estelar a la deriva, emprendes sin pretenderlo el viaje a Va'ruun'kai, y se descorre al fin el tupido velo de secretismo que envolvía a los feligreses de la Gran Serpiente, una temible deidad. Métete de lleno en el mundo oscuro y complejo de la casa Va'ruun para tratar de mediar en su tensionada política, descubrir la historia del pueblo Va'ruun e inclinar la balanza a favor de la facción que mejor pueda contribuir a la recuperación tras el cataclismo que ha asolado el planeta. ",
+      "shortDescription": "Shattered Space es una nueva expansión de la historia de Starfield, el épico RPG espacial de Bethesda Game Studios y su primer universo nuevo en más de veinticinco años. Un misterioso poder despierta en la ciudad de Dazra, capital del recóndito mundo natal de la casa Va'ruun. Investiga una amenaza cósmica sobrecogedora, explora un planeta nuevo y descubre armas, trajes espaciales y demás equipo inédito en esta novedosa aventura.  ",
+      "developer": "Bethesda Game Studios",
+      "publisher": "Bethesda Softworks",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.4818.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.671f16a7-fee8-49fc-b70c-69f7bdc03feb",
+      "heroImage": "https://store-images.s-microsoft.com/image/apps.2362.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.85fa53b6-25f9-4520-837d-82d24d3d3519",
+      "screenshots": [
+        "https://store-images.s-microsoft.com/image/apps.45107.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.864a6fe0-2de7-4a9d-a9ec-5ac3f5cf08fb",
+        "https://store-images.s-microsoft.com/image/apps.48929.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.1e198bc3-9e65-43db-8240-ae41cbbb628f",
+        "https://store-images.s-microsoft.com/image/apps.65189.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.cedbd31b-7942-40b3-9b12-ec8498148397",
+        "https://store-images.s-microsoft.com/image/apps.41802.14069770394742460.90daf063-a757-4c01-a3ba-5052c89e38bb.121b22c0-50ce-4a7c-b6e5-2befe9966562"
+      ],
+      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/562280eb-ecb8-4933-ad7c-3e463b2eec73-AVS.m3u8?packagedStreaming=true",
+      "videoCaption": "Shattered Space Official Trailer",
+      "releaseDate": "2024-09-30",
+      "categories": [
+        "Juegos de rol"
+      ],
+      "tiers": [
+        "pc",
+        "premium",
+        "ultimate"
+      ],
+      "platform": "both",
+      "price": 19.99,
+      "msrp": 19.99,
+      "currency": "EUR",
+      "hasDiscount": false,
+      "discountPercent": 0,
+      "rating": 3.3,
+      "ratingCount": 49,
+      "ageRating": 18,
+      "pegiRating": "PEGI 18",
+      "pegiDescription": "Apropiado a partir de 18 años",
+      "interactiveDescriptions": [
+        "Incluye compras"
+      ],
+      "capabilities": [],
+      "systemRequirements": [
+        {
+          "title": "SO",
+          "minimum": "Windows 10 version 19043.0 or higher",
+          "recommended": "Windows 10 version 19043.0 or higher"
+        },
+        {
+          "title": "Arquitectura",
+          "minimum": "x64",
+          "recommended": "x64"
+        },
+        {
+          "title": "Teclado",
+          "minimum": "",
+          "recommended": "Teclado integrado"
+        },
+        {
+          "title": "Mouse",
+          "minimum": "",
+          "recommended": "Mouse integrado"
+        },
+        {
+          "title": "Controladora",
+          "minimum": "",
+          "recommended": "Controladora de Xbox"
+        }
+      ],
+      "maxInstallSize": 16119312384,
+      "hasAddOns": false,
+      "storeUrl": "https://www.xbox.com/es-es/games/store/starfield-shattered-space/9N77PDNB7CWZ"
+    },
+    {
       "id": "BT3KQ8HLLZ6K",
       "title": "Starlink: Battle for Atlas™",
       "description": "¡Juega gratis del 2 al 21 de abril! Se guardará tu progreso si decides comprar el juego.\r\n\r\nEn Starlink: Battle for Atlas, lidera a un grupo de pilotos mientras construyes tu nave, explora el sistema Atlas, y lucha contra el malvado Grax y su Legión Olvidada.\r\n\r\nIncluye: \r\n* 4 naves: Zenith, Neptune, Apex, Vanguardia.\r\n* 6 pilotos: Mason, Judge, Chase, Hunter, Levi, Razor.\r\n* 12 armas: Lanzallamas, Andanada de hielo, Despedazadora, Levitadora, Volcán, Implosionador, Puño de hierro, Rayo congelante, Aplastadora, Superametralladora, Atronadora, Cañón de Gauss.\r\n\r\nUN SISTEMA ESTELAR QUE EXPLORAR\r\nRecorre con fluidez los exóticos mundos alienígenas del sistema Atlas, y descubre sus siete planetas, con sus ecosistemas y vida salvaje.\r\n\r\nUNA EXPERIENCIA DE JUEGO TOTALMENTE NUEVA\r\nMezcla y empareja pilotos, naves y armas para crear la nave de tus sueños, y personalízala para adaptarla y vencer con ella al enemigo.\r\n\r\nPOTENTE ESTILO DE JUEGO RPG\r\nExperimenta una jugabilidad potente, de estilo RPG, equipa los distintos modificadores en tus armas y naves, desbloquea habilidades de pilotos y forja alianzas con otras facciones.\r\n\r\n",
@@ -46962,11 +46988,11 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 14.99,
+      "price": 29.99,
       "msrp": 29.99,
       "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 50,
+      "hasDiscount": false,
+      "discountPercent": 0,
       "rating": 4,
       "ratingCount": 3,
       "ageRating": 7,
@@ -47245,8 +47271,7 @@
         "Cooperativo en línea  (2-4)",
         "Multijugador en línea  (2-4)",
         "HDR10",
-        "Xbox One X mejorado",
-        "FPS Boost Series S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -47499,7 +47524,7 @@
       "hasDiscount": true,
       "discountPercent": 75,
       "rating": 4.6,
-      "ratingCount": 488,
+      "ratingCount": 489,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -47613,8 +47638,7 @@
         "Presencia de Xbox",
         "Clubs de Xbox",
         "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere",
-        "FPS Boost Series X | S"
+        "Xbox Play Anywhere"
       ],
       "systemRequirements": [
         {
@@ -48457,7 +48481,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 3988979712,
+      "maxInstallSize": 3988992000,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/tears-of-metal-versi-n-preliminar-del-juego/9PN8M16GG8M4"
     },
@@ -50098,7 +50122,7 @@
       "hasDiscount": true,
       "discountPercent": 40,
       "rating": 3.7,
-      "ratingCount": 467,
+      "ratingCount": 468,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -50653,8 +50677,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -50944,7 +50967,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 84305584128,
+      "maxInstallSize": 84307746816,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-first-descendant/9P8FBXKMCLWC"
     },
@@ -51645,7 +51668,7 @@
           "recommended": "x64"
         }
       ],
-      "maxInstallSize": 64951615488,
+      "maxInstallSize": 62772236288,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-outlast-trials/9NR13RF1V2WV"
     },
@@ -51737,7 +51760,7 @@
           "recommended": "8 GB"
         }
       ],
-      "maxInstallSize": 5163700224,
+      "maxInstallSize": 5164007424,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/the-planet-crafter/9N072VV7MFK7"
     },
@@ -52126,7 +52149,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.1,
-      "ratingCount": 38,
+      "ratingCount": 39,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -53127,8 +53150,7 @@
       "interactiveDescriptions": [],
       "capabilities": [
         "Multijugador en línea  (2-16)",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -53787,8 +53809,7 @@
         "4K Ultra HD",
         "Un jugador",
         "Xbox One X mejorado",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -55240,8 +55261,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -55677,8 +55697,7 @@
         "Multijugador local de Xbox (2-2)",
         "4K Ultra HD",
         "Pantalla dividida o compartida",
-        "Xbox One X mejorado",
-        "FPS Boost Series X | S"
+        "Xbox One X mejorado"
       ],
       "systemRequirements": [
         {
@@ -55866,7 +55885,7 @@
           "recommended": "16 GB"
         }
       ],
-      "maxInstallSize": 44514529280,
+      "maxInstallSize": 44871352320,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/valor-mortis/9P861V1542BL"
     },
@@ -56924,7 +56943,7 @@
           "recommended": "Mouse integrado"
         }
       ],
-      "maxInstallSize": 83839447040,
+      "maxInstallSize": 83854090240,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/war-thunder/BX1DTCBD1HXJ"
     },
@@ -57694,8 +57713,7 @@
         "Logros de Xbox",
         "Presencia de Xbox",
         "Clubs de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "FPS Boost Series X | S"
+        "Cosas guardadas en la nube de Xbox"
       ],
       "systemRequirements": [
         {
@@ -58096,8 +58114,7 @@
         "Cooperativo en línea  (2-2)",
         "Multijugador en línea  (2-4)",
         "Un jugador",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
@@ -58278,7 +58295,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 438,
+      "ratingCount": 439,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -58287,8 +58304,7 @@
         "Cooperativo en línea  (2-8)",
         "Multijugador en línea  (2-8)",
         "Un jugador",
-        "Logros de Xbox",
-        "FPS Boost Series X | S"
+        "Logros de Xbox"
       ],
       "systemRequirements": [
         {
