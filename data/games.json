@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31T15:51:34.310Z",
+  "updatedAt": "2027-01-01T16:11:56.121Z",
   "market": "ES",
   "language": "es-ES",
-  "totalGames": 823,
+  "totalGames": 815,
   "counts": {
     "essential": 135,
-    "premium": 573,
-    "pc": 491,
-    "ultimate": 726,
-    "total": 823
+    "premium": 566,
+    "pc": 483,
+    "ultimate": 718,
+    "total": 815
   },
   "categories": [
     "Acción y aventura",
@@ -156,11 +156,11 @@
         "ultimate"
       ],
       "platform": "pc",
-      "price": 9.99,
+      "price": 19.99,
       "msrp": 19.99,
       "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 50,
+      "hasDiscount": false,
+      "discountPercent": 0,
       "rating": 4.5,
       "ratingCount": 23,
       "ageRating": 12,
@@ -924,7 +924,7 @@
       "hasDiscount": true,
       "discountPercent": 65,
       "rating": 4.6,
-      "ratingCount": 102,
+      "ratingCount": 103,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -1321,7 +1321,7 @@
       "hasDiscount": true,
       "discountPercent": 40,
       "rating": 3.8,
-      "ratingCount": 393,
+      "ratingCount": 394,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -2275,7 +2275,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 2.9,
-      "ratingCount": 656,
+      "ratingCount": 657,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -2341,94 +2341,6 @@
       "maxInstallSize": 184098648064,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/ark-ultimate-survivor-edition/9P686C1GJ91L"
-    },
-    {
-      "id": "9NFZHXPSB473",
-      "title": "Arkheron (Game Preview)",
-      "description": "Compra la Standard Edition o la Supporter Edition a más tardar el 1 de diciembre de 2026 a las 08:01 UTC para recibir el Armored Swan Pack incluido con tu compra*.\n\nEl acceso anticipado nos permite poner Arkheron en manos de los jugadores, recopilar comentarios valiosos y mejorar el juego junto a nuestra comunidad. Queremos que los jugadores nos ayuden a dar forma al equilibrio del combate, el emparejamiento, los nuevos modos de juego y las funciones a medida que Arkheron evoluciona, siendo transparentes sobre nuestros planes y prioridades de desarrollo.\n\nArkheron es un juego JcJ por equipos de ritmo frenético en el que los objetos que encuentras te otorgan poderosas habilidades que dominar. Combínalas para superar a tus oponentes con destreza y creatividad, y convierte combates imposibles en victorias inolvidables. No habrá dos partidas iguales. Miles de combinaciones de objetos y habilidades hacen que cada combate sea distinto y cada victoria, merecida.\n\nEl ascenso\nLa Torre está atrapada en un ciclo infinito de destrucción y renovación; tu única salida es seguir subiendo. En Ascensión, equipos de tres luchan contra monstruos, saquean objetos poderosos y se enfrentan a equipos rivales por el control de las balizas, planta a planta, hasta que solo quedan dos equipos para el enfrentamiento final en la cima. Torres es combate puro en arena 3c3. Tu equipo contra otro, un combate tras otro. ¿Hasta dónde llegarás?\n\nCombate creativo y exigente\nEl combate isométrico con apuntado libre te mantiene al mando: usa las coberturas y la línea de visión para preparar el disparo perfecto, esquiva y embiste para acercarte, y atiende al sonido y a las posiciones para detectar el peligro a tiempo. Combina habilidades de formas inesperadas y haz jugadas que tus oponentes no verán venir.\n\nLos objetos son los héroes\nNo juegas con un héroe. Lo construyes. Cada reliquia que te equipas otorga habilidades que definen tu estilo de juego. Mezcla reliquias de distintos Eternos, o cámbialas para adaptar tu build al combate que te espera. Reúne dos del mismo Eterno para desbloquear una bonificación de conjunto, o las cuatro para transformarte en ese Eterno y obtener una quinta habilidad que cambia el rumbo del combate. Pero una vez que te transformes, no hay vuelta atrás.\n\nUn mundo en constante cambio\nLa Torre está construida con los recuerdos de los muertos. Cuando entran nuevos Eternos, sus objetos y habilidades cambian la forma de jugar de todo el mundo, y el meta evoluciona junto con el mundo.\n\nEdiciones y packs\nLa Standard Edition incluye el pack Primeros ecos. La Supporter Edition añade el Siren Pack y el Night's Advocate Pack, que también se venden por separado. El contenido de los packs es solo cosmético y no afecta a la jugabilidad. La versión actual no tiene tienda en el juego. Las ediciones y los packs solo se venden en esta tienda. Las compras se aplican a la plataforma en la que se realizan.\n\nJuega a Arkheron con XBOX Game Pass. Los miembros obtienen la Standard Edition, con el pack Primeros ecos incluido, durante tres meses desde el lanzamiento del acceso anticipado.\n\nLa compra te otorga una licencia de contenido digital sujeta al Contrato de licencia de usuario final, las Condiciones del servicio y la Política de privacidad de Arkheron. El multijugador en línea requiere una membresía de XBOX Game Pass Essential, Premium o Ultimate (se vende por separado).\n\n*Para recibir el Armored Swan Pack, compra la Standard Edition o la Supporter Edition a más tardar el 1 de diciembre de 2026 a las 08:01 UTC e inicia sesión en Arkheron a más tardar el 27 de mayo de 2027 a las 15:00 UTC.",
-      "shortDescription": "Arkheron es un JcJ por equipos de ritmo frenético en el que los objetos otorgan poderosas habilidades. Combínalas para superar a los rivales con destreza y creatividad mientras subes la Torre. Cada partida te reta a adaptarte, sobrevivir y dominar nuevas combinaciones.",
-      "developer": "Bonfire Studios",
-      "publisher": "Bonfire Studios",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6",
-      "heroImage": "",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.14933.14207820980714950.09843979-7901-425c-a666-45000998b11c.6c4bb5df-5e77-44de-a5f9-918c946a5777",
-        "https://store-images.s-microsoft.com/image/apps.25481.14207820980714950.09843979-7901-425c-a666-45000998b11c.ba06ad0b-5ed9-4af5-ab04-a09d942b5659",
-        "https://store-images.s-microsoft.com/image/apps.64320.14207820980714950.09843979-7901-425c-a666-45000998b11c.2327cffa-bbe7-4cf4-b2db-e8229ee0ab54",
-        "https://store-images.s-microsoft.com/image/apps.55739.14207820980714950.09843979-7901-425c-a666-45000998b11c.51ff231c-7fee-499f-8581-885dae40ab7f"
-      ],
-      "videoUrl": "",
-      "videoCaption": "",
-      "releaseDate": "2026-11-27",
-      "categories": [
-        "Campo de batalla en línea para varios jugadores"
-      ],
-      "tiers": [
-        "pc",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 24.99,
-      "msrp": 24.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 3.3,
-      "ratingCount": 7,
-      "ageRating": 7,
-      "pegiRating": "PEGI 7",
-      "pegiDescription": "Apropiado a partir de 7 años",
-      "interactiveDescriptions": [
-        "Interacción de usuarios",
-        "Incluye compras"
-      ],
-      "capabilities": [
-        "Multijugador en línea  (3-45)",
-        "Multijugador multiplataforma de Xbox",
-        "60 fps +",
-        "Optimizado para Xbox Series X|S",
-        "Controlador para juegos para PC"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "Nvidia GTX 1060 6Gb VRAM",
-          "recommended": "Nvidia RTX 2070 8GB VRAM"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "Intel i5-9600K",
-          "recommended": "Intel i5-9700K"
-        },
-        {
-          "title": "Teclado",
-          "minimum": "Teclado integrado",
-          "recommended": ""
-        },
-        {
-          "title": "Mouse",
-          "minimum": "Mouse integrado",
-          "recommended": ""
-        },
-        {
-          "title": "Memoria",
-          "minimum": "8 GB",
-          "recommended": "12 GB"
-        }
-      ],
-      "maxInstallSize": 25042161664,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/arkheron-game-preview/9NFZHXPSB473"
     },
     {
       "id": "9NXQKPGMHH9G",
@@ -2747,7 +2659,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 21225,
+      "ratingCount": 21226,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -5939,7 +5851,7 @@
       "hasDiscount": true,
       "discountPercent": 30,
       "rating": 4.1,
-      "ratingCount": 150,
+      "ratingCount": 152,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -7759,112 +7671,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/brawlhalla/9NKFLWWM9CZ1"
     },
     {
-      "id": "9PPR10S4JNLV",
-      "title": "Brews & Bastards",
-      "description": "Brews & Bastards es un emocionante shooter de doble joystick, lleno de combates intensos, brebajes potentes y jefes inusuales. Elige uno de los héroes ebrios y arremete contra hordas de demonios alcoholizados en busca de la Piedra Espirituosa robada.\n\nAdéntrate en las profundidades de la taberna Brillo Espirituoso y enfrenta hordas de monstruos alcoholizados en este juego alucinante de exploración de mazmorras. Se robaron la Piedra Espirituosa y con ella desapareció toda la bebida mágica. Solo podrás recuperar lo tuyo por la fuerza.\n\nDESCIENDE: Escoge un héroe ebrio y viaja a lo profundo de la taberna, por tu cuenta o en una partida cooperativa de 2 a 4 personas. Atraviesa laberintos de bodegas corrompidas, destilerías desoladas y otros rincones extraños de la taberna en busca de la Piedra Espirituosa robada. Te esperan salas de combate caóticas, trampas viles y tragos fuertes. Cada partida genera tiendas, objetos y enemigos nuevos para que pongas a prueba tu fortaleza.\n\nBEBE: Abre una lata de destrucción con tu campeón, luego energízalo con una variedad de artefactos y tragos mágicos que modifican la partida de formas inesperadas. Las mulas de Moscú explosivas, las botellas de champaña de alto calibre y los puños frutales que golpean con fuerza te ayudarán a eliminar a las criaturas corrompidas de la destilería.\n\nDESTRUYE: Al final de cada nivel, tendrás que derrotar a jefes enormes, cada uno con su pub ampliado. Tendrás que superar beer pongs enormes, juegos de dardos gigantes y mesas de pool poseídas para recuperar la maravillosa Piedra Espirituosa. Asegúrate de subir de nivel a tu héroe y de recoger los tragos más fuertes antes de desafiar a los rivales más duros y beodos que presenta la taberna.",
-      "shortDescription": "Brews & Bastards es un twin-stick shooter cooperativo local para 1 a 4 jugadores, rebosante de combates llenos de acción, brebajes mágicos y jefes extravagantes. Elige entre un grupo de héroes únicos y ábrete paso a través de hordas de demonios borrachos en busca de la legendaria Brew Stone robada.",
-      "developer": "Mune Studio",
-      "publisher": "Mune Studio",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.14613.13750000950618232.f7680de1-e9ce-4bb1-b9b4-0e82f4cb7d56.26399773-5c9d-4d31-8da9-d108685b8918",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.47194.13750000950618232.f7680de1-e9ce-4bb1-b9b4-0e82f4cb7d56.dbc9d068-64da-4cd7-9b8d-9c8148387380",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.23926.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.ebc68d50-3344-4b2d-9f38-77d23e50b55b",
-        "https://store-images.s-microsoft.com/image/apps.33368.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.b9238016-75e9-4e6d-b654-306a39e425d1",
-        "https://store-images.s-microsoft.com/image/apps.7998.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.9c79f354-3fbc-44fc-89fd-5e9b0689c49f",
-        "https://store-images.s-microsoft.com/image/apps.59288.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.7526b8ba-6aa0-42c2-a89f-d6c01783c40f"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/9bb03ecc-9456-4757-bb45-cd1c32df5a13-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Brews & Bastards Launch Trailer",
-      "releaseDate": "2025-09-21",
-      "categories": [
-        "Acción y aventura",
-        "Plataformas"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 13.49,
-      "msrp": 13.49,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 2,
-      "ratingCount": 15,
-      "ageRating": 16,
-      "pegiRating": "PEGI 16",
-      "pegiDescription": "Apropiado a partir de 16 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Cooperación local de Xbox (2-4)",
-        "4K Ultra HD",
-        "Un jugador",
-        "60 fps +",
-        "Optimizado para Xbox Series X|S",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "Nvidia GeForce GTX 1060",
-          "recommended": "Nvidia GeForce RTX 2070"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "Intel i5 8th Gen or AMD Ryzen 5",
-          "recommended": "Intel i7 10th Gen or AMD Ryzen 5600X"
-        },
-        {
-          "title": "DirectX",
-          "minimum": "Versión 11",
-          "recommended": "Versión 11"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "4 GB",
-          "recommended": "8 GB"
-        },
-        {
-          "title": "Memoria de vídeo",
-          "minimum": "2 GB",
-          "recommended": "4 GB"
-        },
-        {
-          "title": "Teclado",
-          "minimum": "",
-          "recommended": "Teclado integrado"
-        },
-        {
-          "title": "Mouse",
-          "minimum": "",
-          "recommended": "Mouse integrado"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 6057648128,
-      "hasAddOns": false,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/brews-bastards/9PPR10S4JNLV"
-    },
-    {
       "id": "BRT1K9FV4LRR",
       "title": "Broken Age",
       "description": "Vella Tartine y Shay Volta son dos adolescentes que se encuentran en situaciones curiosamente parecidas en mundos completamente distintos. El jugador puede pasar de una historia a otra con total libertad, ayudándoles a gobernar sus vidas y a afrontar las inesperadas aventuras que pronto vivirán.\n\nCaracterísticas clave: \n\n- Mueve el ratón.\n- Haz clic. \n- Banda sonora original compuesta por Peter McConnell, grabada por la Orquesta Sinfónica de Melbourne. \n- Reparto vocal de lujo, con la participación de Elijah Wood, Jack Black, Jennifer Hale, Masasa Moyo, Wil Wheaton y Pendleton Ward. \n- ¡Árboles de diálogo! \n- Unos cuantos chistes. A menos que no te hagan gracia, en ese caso no los podemos llamar chistes. \n- Un montón de PUZLES molones. \n- Un puzle muy, pero que muy difícil que no serás capaz de resolver y cuya solución acabarás buscando en Internet, aunque no se lo dirás a nadie. \n- Todos tus sueños y esperanzas.",
@@ -8871,7 +8677,7 @@
       "hasDiscount": true,
       "discountPercent": 70,
       "rating": 2.7,
-      "ratingCount": 113,
+      "ratingCount": 114,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -14099,7 +13905,7 @@
       "hasDiscount": true,
       "discountPercent": 50,
       "rating": 3.1,
-      "ratingCount": 76,
+      "ratingCount": 77,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -15012,7 +14818,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.6,
-      "ratingCount": 45,
+      "ratingCount": 46,
       "ageRating": 18,
       "pegiRating": "PEGI 18",
       "pegiDescription": "Apropiado a partir de 18 años",
@@ -20677,103 +20483,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/fight-night-champion/BQG162F04T2L"
     },
     {
-      "id": "9P20JCF7BV93",
-      "title": "FINAL FANTASY",
-      "description": "*Este producto forma además parte de un lote. Presta atención para no comprar varias copias de este producto.*\n\n¡Una versión remodelada en 2D del primer título de la célebre serie FINAL FANTASY! Disfruta de una historia clásica narrada a través de unos gráficos retro fascinantes. Toda la magia del original con una jugabilidad mejorada. \n\nTierra, Fuego, Agua, Viento… La Luz que alguna vez brilló dentro de ellos se ha apagado. Con el mundo asolado por la oscuridad, la única esperanza para la humanidad yace en las antiguas leyendas. Métete en la piel de los Guerreros de la Luz y embárcate en tu propia aventura para recuperar el poder de los Cristales y salvar el mundo.\n\nCambia de oficios para mejorar tus personajes. Recorre el amplio mundo con tu barco volador y otros medios. Vuelve al juego con el que empezó todo.\n\n---------------------------------------------\n■ ¡Vuelve a cobrar vida con nuevos gráficos y sonidos!\n・Una actualización general de los gráficos pixelados en 2D, incluyendo los inconfundibles personajes diseñados con píxeles por Kazuko Shibuya, la artista original y colaboradora actual.\n・Una banda sonora renovada con un estilo fiel a FINAL FANTASY, bajo la supervisión del compositor original Nobuo Uematsu.\n\n■ ¡Jugabilidad mejorada!\n・Incluye una IU modernizada, opciones de combate automático y más.\n・Cambia la banda sonora de la nueva versión, creada para la remasterización pixelada, a la versión original, que captura el sonido de la época.\n・Ahora es posible alternar entre diferentes fuentes, incluida la fuente predeterminada y una fuente pixelada basada en el ambiente del juego original. \n・Nuevas funciones adicionales para expandir las opciones del juego: esto incluye desactivar los encuentros aleatorios y ajustar los multiplicadores de experiencia obtenida entre 0 y 4.\n・Ahonda en el mundo del juego con los contenidos extras del Bestiario, la Galería y el Reproductor musical.\n\n*Esta remasterización está basada en el título original FINAL FANTASY, publicado en 1987. Es posible que las características y/o el contenido de juego varíen con respecto a otras versiones lanzadas previamente.",
-      "shortDescription": "¡El FINAL FANTASY original cobra vida con nuevos gráficos y audio en una remasterización pixelada en 2D!",
-      "developer": "",
-      "publisher": "SQUARE ENIX",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.23611.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.cbf04c64-743e-4e15-b8da-11792dce36b6",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.8396.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.76a01602-8b6e-4e1d-8cee-b0e4e6e1a90f",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.21642.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.2ae64f06-f9d3-4720-b44d-0bbb851435e9",
-        "https://store-images.s-microsoft.com/image/apps.28074.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.d29be932-ff98-461b-a747-2b960eb391ae",
-        "https://store-images.s-microsoft.com/image/apps.62896.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.24e61cae-0ab0-4c0e-accb-76da061be1df",
-        "https://store-images.s-microsoft.com/image/apps.5412.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.0949479f-587a-4d5f-b929-c132bd70b1a8"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/9ce43b7c-89ad-4432-9a87-bf75a3f3e447-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "FINAL FANTASY",
-      "releaseDate": "2024-09-26",
-      "categories": [
-        "Juegos de rol"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 7.19,
-      "msrp": 11.99,
-      "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 40,
-      "rating": 4.7,
-      "ratingCount": 16,
-      "ageRating": 7,
-      "pegiRating": "PEGI 7",
-      "pegiDescription": "Apropiado a partir de 7 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Un jugador",
-        "60 fps +",
-        "Optimizado para Xbox Series X|S",
-        "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "AMD Radeon™ R7 Graphics / Intel® HD Graphics 4000",
-          "recommended": "AMD Radeon™ R7 Graphics / Intel® HD Graphics 4000"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "AMD A8-7600 / Intel® Core™ i3-6100",
-          "recommended": "AMD A8-7600 / Intel® Core™ i3-6100"
-        },
-        {
-          "title": "Teclado",
-          "minimum": "Teclado integrado",
-          "recommended": "Teclado integrado"
-        },
-        {
-          "title": "DirectX",
-          "minimum": "Versión 11",
-          "recommended": "Versión 11"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "4 GB",
-          "recommended": "4 GB"
-        },
-        {
-          "title": "Mouse",
-          "minimum": "",
-          "recommended": "Mouse integrado"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 720748544,
-      "hasAddOns": false,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/final-fantasy/9P20JCF7BV93"
-    },
-    {
       "id": "9P8S1MN4066K",
       "title": "FINAL FANTASY II",
       "description": "*Este producto forma además parte de un lote. Presta atención para no comprar varias copias de este producto.*\n\n¡Una versión remodelada en 2D del segundo título de la célebre serie FINAL FANTASY! Disfruta de una historia clásica narrada a través de unos gráficos retro fascinantes. Toda la magia del original con una jugabilidad mejorada. \n\nEsta historia épica comienza con cuatro jóvenes huérfanos a causa del conflicto entre el imperio palamecio y el ejército rebelde. En su aventura unirán fuerzas con el mago blanco Minu, el príncipe Néstor de Kasuán, la pirata Leila y muchos personajes más. Descubre los hermosos y a veces trágicos giros del destino que te esperan en tu aventura.\n\nFFII introdujo un sistema único para el nivel de las habilidades que fortalece los distintos atributos de los personajes en función de su estilo de lucha en lugar de subir de nivel. Usa las palabras clave que obtienes en los diálogos para acceder a información nueva y avanzar en la historia. \n\n¡La innovadora serie de juegos adopta un ambicioso giro en la segunda entrega de FINAL FANTASY!\n\n---------------------------------------------\n\n■ ¡Vuelve a cobrar vida con nuevos gráficos y sonidos!\n・Una actualización general de los gráficos pixelados en 2D, incluyendo los inconfundibles personajes diseñados con píxeles por Kazuko Shibuya, la artista original y colaboradora actual.\n・Una banda sonora renovada con un estilo fiel a FINAL FANTASY, bajo la supervisión del compositor original Nobuo Uematsu.\n\n■ ¡Jugabilidad mejorada!\n・Incluye una IU modernizada, opciones de combate automático y más.\n・Cambia la banda sonora de la nueva versión, creada para la remasterización pixelada, a la versión original, que captura el sonido de la época.\n・Ahora es posible alternar entre diferentes fuentes, incluida la fuente predeterminada y una fuente pixelada basada en el ambiente del juego original. \n・Nuevas funciones adicionales para expandir las opciones del juego: esto incluye desactivar los encuentros aleatorios, activar la corrección de vitalidad y ajustar los multiplicadores de nivel de armas entre 0 y 4.\n・Ahonda en el mundo del juego con los contenidos extras del Bestiario, la Galería y el Reproductor musical.\n\n*Esta remasterización está basada en el título original FINAL FANTASY II, publicado en 1988. Es posible que las características y/o el contenido de juego varíen con respecto a otras versiones lanzadas previamente.",
@@ -22160,7 +21869,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 3.8,
-      "ratingCount": 4712,
+      "ratingCount": 4716,
       "ageRating": 12,
       "pegiRating": "Supervisión parental recomendada",
       "pegiDescription": "Supervisión parental recomendada",
@@ -24387,7 +24096,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.5,
-      "ratingCount": 44,
+      "ratingCount": 45,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -27793,94 +27502,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/hope-in-the-city/9P1S707BPW6W"
     },
     {
-      "id": "9NBFGKQLMV33",
-      "title": "House Flipper",
-      "description": "Manitas - ¡manos a la obra!\nAntes de poder adquirir tu primera propiedad, debes ganártela. No te preocupes, ¡por suerte hay mucho que hacer! Acepta ofertas de trabajo de los residentes: limpia sus casas, pinta las paredes, instala calefacción, duchas y aire acondicionado, e incluso amuebla propiedades enteras. Si los clientes quedan satisfechos recompensarán bien tu trabajo y cada vez estarás más cerca de comprar tu propia casa.\n\n\nJuega a tu manera\n¡Martillo en mano! Es hora de ensuciarse un poco y tirar algunas paredes. Deshazte de los trozos de vidrio, la basura, los restos de muebles y prepara el espacio para una metamorfosis completa. De ti depende si quieres cumplir todos los requisitos de los compradores o prefieres organizar una oficina acogedora, perfecta para administrar tu propio negocio.\n\n\nNo trabajes duro, trabaja con inteligencia\nPor suerte, no estás solo. Un rodillo de pintura, un limpiacristales, una espátula, una fregona, un martillo y una tableta... Con ayuda de tus compañeros más fieles, las herramientas, ningún pedido será terrible. Con ellas podrás ganar experiencia y desarrollar habilidades, lo que hará que tu trabajo sea aún más agradable.\n\n\nSiéntate y relájate\nNo importa si planeas crear la casa de tus sueños, ayudar a los residentes con sus reformas o romper algo, House Flipper te ayudará a relajarte. ¡Siéntate, olvídeate de las preocupaciones diarias y sumérjete en el mundo de House Flipper!",
-      "shortDescription": "House Flipper te ofrece una oportunidad única de convertirte en un equipo de renovación de un solo hombre. Compra, repara y reconstruye edificios en ruinas. ¡Dales una segunda vida y véndelos para obtener ganancias!\n",
-      "developer": "Frozen District",
-      "publisher": "Frozen District",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.37810.13518543789452586.33e180bb-4f0b-4a39-b1c8-cde6206c1eb3.10ce0025-264d-4dfc-bf77-75601b68ec7e",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.24765.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.794e8686-f38a-4418-9fa5-d9047bf4d77b",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.40120.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.ce5ec2b0-5da5-4bf5-aa44-a89de53cdf01",
-        "https://store-images.s-microsoft.com/image/apps.528.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.a42990fc-1d67-4873-89ff-89f86114e9ab",
-        "https://store-images.s-microsoft.com/image/apps.64701.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.52ed793c-90b0-4076-ac8c-059924066e65",
-        "https://store-images.s-microsoft.com/image/apps.24094.13518543789452586.d00503fa-1953-4be5-a205-5e65a56ab2f0.68c80f66-b872-4626-adcb-a1278000798f"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/3c97693d-0aee-40c9-8d86-b75b5f4bf7d5-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "House Flipper Official Trailer",
-      "releaseDate": "2020-02-26",
-      "categories": [
-        "Simulación"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 21.49,
-      "msrp": 21.49,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 4.1,
-      "ratingCount": 73,
-      "ageRating": 3,
-      "pegiRating": "PEGI 3",
-      "pegiDescription": "Apropiado a partir de 3 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Un jugador",
-        "Frecuencia de actualización variable",
-        "Controlador para juegos para PC",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "GeForce GTX 780 / Radeon HD 7970",
-          "recommended": "GeForce GTX 1060 / AMD Radeon RX 580"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "i5-6500 / Ryzen 5 1600",
-          "recommended": "Intel Core i5-8400 / AMD Ryzen 5 2600"
-        },
-        {
-          "title": "DirectX",
-          "minimum": "Versión 11",
-          "recommended": "Versión 11"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "6 GB",
-          "recommended": "12 GB"
-        },
-        {
-          "title": "Memoria de vídeo",
-          "minimum": "4 GB",
-          "recommended": "6 GB"
-        }
-      ],
-      "maxInstallSize": 21414105088,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/house-flipper/9NBFGKQLMV33"
-    },
-    {
       "id": "BSMZH25V6V46",
       "title": "Human Fall Flat",
       "description": "***Viking + 10th Anniversary ¡YA DISPONIBLES DOS NUEVOS NIVELES!***\n\nCompatibilidad multiplataforma con tus amigos de Xbox One, Xbox Series X|S y Windows 10.\n\nIncluye 31 niveles geniales. Más de 55 millones de unidades vendidas en todas las plataformas.\n\n¡Humanos, nuestra actualización más reciente trae un nuevo nivel de inspiración vikinga, disponible para saquear y rapiñar en solitario o con amigos! También contamos con la participación especial de DAVE THE DIVER, para que puedas meterte de lleno en la acción con nuevas apariencias: Dave el Vikingo o el aspecto clásico de DAVE THE DIVER.\n\n¡Únete a la celebración del 10.º aniversario! Adéntrate en un nuevo nivel conmemorativo repleto de nostalgia y secretos ocultos, como entrevistas en vídeo con historias inéditas sobre el desarrollo del juego. Revive momentos icónicos inspirados en niveles clásicos como Mansión, Montaña, Demolición, Castillo, Agua, Planta eléctrica y Azteca, y resuelve versiones renovadas de tus puzles favoritos. ¡Únete ya a la celebración del 10.º aniversario y descubre por qué 60 millones de jugadores en todo el mundo disfrutan de esta divertida aventura!\n\nVive esta desternillante aventura en solitario o junto con hasta 7 amigos.\n\nHuman: Fall Flat es un divertido juego de plataformas basado en física y ambientado en paisajes flotantes y oníricos.\n\nEn cada nivel de ensueño visitarás un nuevo sitio: mansiones, castillos, ruinas aztecas, montañas nevadas, lúgubres paisajes nocturnos y complejos industriales. Cada nivel tiene varias rutas y los divertidísimos puzles recompensan la exploración y el ingenio.\n\nPor supuesto, los tambaleantes movimientos de tu humano no te van a poner las cosas fáciles, así que saltar, escalar, tener algo entre manos o mantener el equilibrio puede acabar fatal y tener resultados muy divertidos.\n\nSi tu humano se cae de una cuerda, calcula mal la posición de una plataforma o cae al vacío traicionado por un amigo, no temas: volverá a soñar dispuesto a volver a intentarlo una y otra vez.\n\nHuman: Fall Flat se puede jugar solo o en línea con hasta 8 jugadores para pasarlo todavía mejor. Además, ¡los niveles gratuitos periódicos ayudan a que la diversión no tenga fin!\n\nMás humanos, más caos\n¿Necesitas ayuda para llevar esa roca a una catapulta o para romper el muro? El multijugador en línea para hasta 8 jugadores transforma la forma de jugar a Human: Fall Flat.\n\nUna comunidad dinámica\nLos streamers y youtubers eligen Human: Fall Flat por la diversión que ofrece. ¡Los fans han visto sus vídeos más de 600 millones de veces!\n\nLienzo en blanco\nPersonaliza a tu humano con atuendos como obrero, cocinero, paracaidista, minero, astronauta, ninja... Elige la cabeza, la parte superior y la inferior del cuerpo, ¡y ponle color!\n\nCONTENIDO GRATUITO INCREÍBLE\nDesde el lanzamiento, se han añadido más de cuatro nuevos niveles totalmente gratis, y hay más a la vista. ¿Qué nos deparará el próximo paisaje de ensueño?\n\nY el premio es para…\nHuman: Fall Flat, ganador de más de 10 premios de la industria, continúa deleitando a su gran número de fans con su encantadora jugabilidad colaborativa.",
@@ -30277,101 +29898,6 @@
       "maxInstallSize": 0,
       "hasAddOns": false,
       "storeUrl": "https://www.xbox.com/es-es/games/store/league-of-legends/9PB301R051CQ"
-    },
-    {
-      "id": "9P2S2QVRB97N",
-      "title": "Legend of Mana",
-      "description": "\"¡Tu imaginación puede dar forma al mundo! ¿Lo sabías?\"\t\r\n\t\r\n¡Legend of Mana es un RPG de acción en el que puedes aventurarte por el mundo de Fa'Diel!\r\n\t\r\nDescubre un mundo habitado por seres de todo tipo: humanos, bestias, pingüinos piratas, dragones sabios y los jumi, una raza en el camino de la aniquilación.\r\nCada uno tiene sus propios valores, y lo largo de la historia entrarán en conflicto pero también colaboran.\r\nLa historia se desarrolla sobre un fondo de gráficos que evocan el estilo de un precioso libro de ilustraciones, y cuenta con una banda sonora mágica para acompañarte.\r\n\r\nCaracterísticas del juego\r\n ◆ Sistema de creación de territorios\r\nColoca los artefactos obtenidos en tus aventuras en el mapa vacío para que se desvelen nuevas ciudades y mazmorras que harán avanzar la historia.\t\r\nA medida que el mapa va cobrando vida se convertirá en un registro del camino que ha tomado tu aventura.\t\r\n\t\r\n◆ 68 eventos diferentes\t\r\nLa historia está formada por un total de 68 eventos distintos. ¿Con quién te encontrarás y dónde? ¿Cómo se desarrollará tu historia? Todo depende de tus decisiones.\t\r\n¡Cuando hayas completado un evento, no olvides hablar con Li’l Cactus, que te está esperando en casa!\t\r\n\t\r\n ◆ Contenido rico y profundo\t\r\nCompletar eventos específicos desbloqueará una serie de contenidos diferentes, como permitirte forjar armas y armaduras, crear gólems y tener mascotas.\t\r\nPuedes emprender la búsqueda del arma más poderosa o buscar monstruos jóvenes: tú decides cómo jugar.",
-      "shortDescription": "Querido por los fans de Mana desde su lanzamiento en 1999, Legend of Mana llega a Xbox como remasterización en alta definición 25 años después de su primera aparición.",
-      "developer": "SQUARE ENIX",
-      "publisher": "SQUARE ENIX",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.48887.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.a687bfc3-c900-4f53-8b7f-d6db8207d4e3",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.7653.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.3e0cd699-9bc4-45d1-a038-7341b45f13d4",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.35302.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.e13b7e9b-7d1b-414a-9910-e040838eeee9",
-        "https://store-images.s-microsoft.com/image/apps.65260.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.ec1ae0d8-a916-4a9a-8c48-e8eec9b68ae6",
-        "https://store-images.s-microsoft.com/image/apps.43208.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.f5f8aeea-c1a4-4744-9702-9b52788ebbfd",
-        "https://store-images.s-microsoft.com/image/apps.34334.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.d631f27a-92c0-4960-a66b-ce6cf80d5e1a"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/50358d71-19f6-46ed-a7e0-e6fc3d99aab2-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Legend of Mana",
-      "releaseDate": "2024-09-26",
-      "categories": [
-        "Juegos de rol",
-        "Acción y aventura",
-        "Clásicos"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 10.49,
-      "msrp": 29.99,
-      "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 65,
-      "rating": 3.5,
-      "ratingCount": 28,
-      "ageRating": 12,
-      "pegiRating": "PEGI 12",
-      "pegiDescription": "Apropiado a partir de 12 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Cooperación local de Xbox (2-2)",
-        "Multijugador local de Xbox (2-2)",
-        "Un jugador",
-        "Optimizado para Xbox Series X|S",
-        "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "AMD Radeon™ R7 240 / NVIDIA® GeForce® GT 730",
-          "recommended": ""
-        },
-        {
-          "title": "Procesador",
-          "minimum": "AMD A8-7600 / Intel® Core™ i3-3240",
-          "recommended": ""
-        },
-        {
-          "title": "Teclado",
-          "minimum": "Teclado integrado",
-          "recommended": ""
-        },
-        {
-          "title": "Controladora",
-          "minimum": "Controladora de Xbox",
-          "recommended": "Controladora de Xbox"
-        },
-        {
-          "title": "DirectX",
-          "minimum": "Versión 11",
-          "recommended": ""
-        },
-        {
-          "title": "Memoria",
-          "minimum": "4 GB",
-          "recommended": ""
-        }
-      ],
-      "maxInstallSize": 10284937216,
-      "hasAddOns": false,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/legend-of-mana/9P2S2QVRB97N"
     },
     {
       "id": "9P9XGNFNF11R",
@@ -32818,7 +32344,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.7,
-      "ratingCount": 52262,
+      "ratingCount": 52269,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -33337,7 +32863,7 @@
       "hasDiscount": true,
       "discountPercent": 60,
       "rating": 4,
-      "ratingCount": 16133,
+      "ratingCount": 16135,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -33532,7 +33058,7 @@
       "hasDiscount": true,
       "discountPercent": 25,
       "rating": 4.5,
-      "ratingCount": 61894,
+      "ratingCount": 61899,
       "ageRating": 7,
       "pegiRating": "PEGI 7",
       "pegiDescription": "Apropiado a partir de 7 años",
@@ -34647,7 +34173,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.2,
-      "ratingCount": 36,
+      "ratingCount": 37,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -35853,117 +35379,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/ni-no-kuni-la-ira-de-la-bruja-blanca-remastered/9P7SL78VHVMF"
     },
     {
-      "id": "9PN0LC4CNLPT",
-      "title": "Nickelodeon All-Star Brawl 2",
-      "description": "Líate a tortas en Nickelodeon All-Star Brawl 2 con personajes como Bob Esponja Pantalones Cuadrados, las Tortugas Ninja, Calamardo Tentáculos, Jimmy Neutron y muchos más en el mayor plantel de personajes de pelea nunca visto.\r\n\r\nElige a tus luchadores favoritos, domina sus técnicas únicas y usa las nuevas todopoderosas Supers para dar el golpe de gracia con tus amigos o a lo largo de una campaña roguelite única para un jugador.\r\n\r\nIncluye:\r\n• Una nueva campaña para un jugador: Pon tus habilidades a prueba en la lucha para detener al archienemigo de Danny Phantom, Vlad Plasmius, ¡y evitar que se haga con el control de todo el universo Nickelodeon!\r\n\r\n• Una entrega renovada: A los gráficos nuevos y mejorados se suman nuevos sonidos, animaciones, modos, niveles, mecánicas, provocaciones y movimientos para todos los estilos de juego.\r\n\r\n• Supers cinemáticas: Potencia a tus luchadores con nuevas Supers animadas con los que aplastarás a tus oponentes.\r\n\r\n• Luchadores nuevos y mejorados: El plantel de Nickelodeon All-Star Brawl 2 es mejor que nunca, con estilos de juego únicos para cada personaje. Pelea con los personajes favoritos de los fans de Nickelodeon y con otros muchos nuevos que se unen en esta nueva entrega.",
-      "shortDescription": "¡Líate a tortas en Nickelodeon All-Star Brawl 2 con el mayor plantel de personajes de pelea nunca visto! Elige a tus luchadores favoritos, domina sus técnicas únicas y usa los nuevos todopoderosos Supers para dar el golpe de gracia con tus amigos o en una campaña roguelite única para un jugador.",
-      "developer": "Fair Play Labs",
-      "publisher": "GameMill Entertainment",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.31475.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.7e8f6172-8fe3-4dca-9c2e-ccd81356e743",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.52456.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.f7f30f7f-97c6-439e-a18c-723b752b8966",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.44156.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.b25736ae-774f-4e70-928a-efb09856457d",
-        "https://store-images.s-microsoft.com/image/apps.57777.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.bdf39b4e-edd8-44f3-beee-315a8b713be0",
-        "https://store-images.s-microsoft.com/image/apps.2267.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.36b870ee-d171-4557-85c8-ea9142dcab6a",
-        "https://store-images.s-microsoft.com/image/apps.39.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.3c50356b-6e6e-42ec-ab8c-a63e9c2ab943"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/b149f75e-7ff1-4110-acce-0ba8d1ae5373-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Launch Trailer",
-      "releaseDate": "2023-11-14",
-      "categories": [
-        "Lucha",
-        "Campo de batalla en línea para varios jugadores"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 49.99,
-      "msrp": 49.99,
-      "currency": "EUR",
-      "hasDiscount": false,
-      "discountPercent": 0,
-      "rating": 2.4,
-      "ratingCount": 17,
-      "ageRating": 7,
-      "pegiRating": "PEGI 7",
-      "pegiDescription": "Apropiado a partir de 7 años",
-      "interactiveDescriptions": [
-        "Incluye compras"
-      ],
-      "capabilities": [
-        "Multijugador local de Xbox (2-4)",
-        "Multijugador en línea  (2-4)",
-        "Multijugador multiplataforma de Xbox",
-        "4K Ultra HD",
-        "Un jugador",
-        "60 fps +",
-        "Optimizado para Xbox Series X|S",
-        "Entrega inteligente",
-        "Logros de Xbox",
-        "Presencia de Xbox",
-        "Clubs de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "NVIDIA GeForce GTX 960 / AMD Radeon R7 370",
-          "recommended": ""
-        },
-        {
-          "title": "Procesador",
-          "minimum": "Intel Core i5-4430 / AMD FX-6300 (64-bit processor and operating system)",
-          "recommended": ""
-        },
-        {
-          "title": "DirectX",
-          "minimum": "Versión 11",
-          "recommended": ""
-        },
-        {
-          "title": "Memoria",
-          "minimum": "8 GB",
-          "recommended": ""
-        },
-        {
-          "title": "Memoria de vídeo",
-          "minimum": "2 GB",
-          "recommended": ""
-        },
-        {
-          "title": "Teclado",
-          "minimum": "",
-          "recommended": "Teclado integrado"
-        },
-        {
-          "title": "Mouse",
-          "minimum": "",
-          "recommended": "Mouse integrado"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 14600204288,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/nickelodeon-all-star-brawl-2/9PN0LC4CNLPT"
-    },
-    {
       "id": "9N3LGKGF3CC2",
       "title": "Nine Sols",
       "description": "Nine Sols es un juego de acción y plataformas 2D rico en historia, dibujado a mano, con un sistema de combate inspirado en Sekiro basado en desviar ataques. Emprende un viaje por la fantasía asiática, explora una tierra que una vez estuvo gobernada por una antigua raza alienígena, y sigue a un héroe vengativo en su misión para derrotar a los 9 Sols, los poderosos gobernantes de este reino olvidado.\n\n• UNA HISTORIA DE TAO Y TECNOLOGÍA\nAmbientado en el mundo \"Taopunk\" de New Kunlun, Nine Sols combina la mitología oriental con la estética cyberpunk. Además de una rica construcción del mundo, el juego ofrece una narrativa envolvente, mientras que la travesía de venganza de Yi se desarrolla en un reino moldeado por el misticismo y la tecnología avanzada.\n\n• DOMINA EL COMBATE 2D SEKIRO-LITE\nParticipa en combates rápidos y brutales, donde desviar ataques, golpear con precisión y realizar ataques cargados son clave para la victoria. Nine Sols mezcla una acción intensa con mecánicas de plataformas, lo que requiere un buen dominio del tiempo y estrategia. Desata ataques devastadores con artes marciales, talismanes taoístas y el arco divino de Yi para dominar el campo de batalla.\n\n• BATALLAS ÉPICAS CONTRA JEFES\nEnfréntate a deidades antiguas y criaturas monstruosas en encuentros desafiantes basados en habilidades. Cada batalla contra jefes pondrá a prueba tus habilidades de combate, con enemigos únicos que requieren precisión y un dominio completo de todo tu arsenal.\n\n• ARTE Y ANIMACIONES HECHAS A MANO\nSumérgete en un mundo visualmente impresionante, traído a la vida mediante entornos meticulosamente dibujados a mano y animaciones fluidas. Con un estilo artístico distintivo inspirado en el anime y el manga, Nine Sols crea un mundo que resulta tanto familiar como extraño.\n\n• DESCUBRE LOS SECRETOS DE UNA CIVILIZACIÓN PERDIDA\nExplora las regiones interconectadas de New Kunlun y encuentra NPC intrigantes que ofrecen mejoras valiosas, nuevas habilidades y tecnología avanzada. Desbloquea nuevos caminos y hazte más fuerte mientras desvelas los misterios de esta civilización perdida y continúas tu búsqueda de venganza.",
@@ -36302,7 +35717,7 @@
       "hasDiscount": true,
       "discountPercent": 60,
       "rating": 3.9,
-      "ratingCount": 778,
+      "ratingCount": 779,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -42836,7 +42251,7 @@
       "hasDiscount": false,
       "discountPercent": 0,
       "rating": 4.1,
-      "ratingCount": 1457,
+      "ratingCount": 1459,
       "ageRating": 3,
       "pegiRating": "PEGI 3",
       "pegiDescription": "Apropiado a partir de 3 años",
@@ -46938,7 +46353,7 @@
       "hasDiscount": true,
       "discountPercent": 20,
       "rating": 1.9,
-      "ratingCount": 37,
+      "ratingCount": 38,
       "ageRating": 12,
       "pegiRating": "PEGI 12",
       "pegiDescription": "Apropiado a partir de 12 años",
@@ -52484,13 +51899,13 @@
         "ultimate"
       ],
       "platform": "both",
-      "price": 10.49,
+      "price": 34.99,
       "msrp": 34.99,
       "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 70,
+      "hasDiscount": false,
+      "discountPercent": 0,
       "rating": 4.3,
-      "ratingCount": 31,
+      "ratingCount": 32,
       "ageRating": 16,
       "pegiRating": "PEGI 16",
       "pegiDescription": "Apropiado a partir de 16 años",
@@ -54956,104 +54371,6 @@
       "storeUrl": "https://www.xbox.com/es-es/games/store/trials-fusion/9P1VK0ZCQGND"
     },
     {
-      "id": "9NHMR19TS1M0",
-      "title": "TRIALS of MANA",
-      "description": "Trials of Mana es el remake en 3D del clásico juego de rol Seiken Densetsu 3 lanzado en 1995.\n\n¡Esta audaz aventura que desafía al destino ha vuelto a nacer! Descubre esta inolvidable aventura ahora modernizada con mejoras gráficas, voces para los personajes, una banda sonora remasterizada y un nuevo episodio por descubrir después del final. Además de combates más activos, el juego presenta un sistema de habilidades actualizado y una nueva clase que reconstruyen el desarrollo de los personajes.\n\n¡Esta intrincada historia de destinos que se entrecruzan cambia en función del protagonista y los aliados que elijas! ¿Serán estos jóvenes aventureros capaces de utilizar el poder de Mana para salvar el mundo de la destrucción?\n\nCuando el mundo estaba sumido en la oscuridad, la Diosa Mana desenvainó la Espada de Mana para aniquilar a los ocho benevodones, los monstruos de la destrucción. Ella encerró a estos horrores en las Piedras de Mana, salvando al reino de una destrucción segura. Exhausta tras reconstruir el mundo, la Diosa se transformó en un árbol y se sumió en un profundo letargo durante años. No obstante, las fuerzas del mal no tardaron en liberar a los benevodones con el propósito de dominar el mundo. Dieron comienzo a una terrible guerra para alcanzar su objetivo y desestabilizar los reinos. La paz llegó a su fin. El Mana fue desapareciendo poco a poco del mundo y el Árbol de Mana empezó a marchitarse…\n\nCARACTERÍSTICAS PRINCIPALES\nGráficos renovados en 3D\nTrials of Mana es un remake total en 3D del tercer juego de la serie Mana, lanzado originalmente en Japón como Seiken Densetsu 3. El juego se ha vuelto a crear completamente desde cero con gráficos modernos en 3D.\n\nEscoge tu grupo\nPodrás escoger a tu protagonista favorito y a dos compañeros de entre seis personajes distintos. La historia se desarrollará de forma distinta en función del protagonista y de los compañeros que hayas elegido.\n\nCombates y desarrollo de personajes\n¿Elegirás la luz o la oscuridad? ¡Crea diferentes tipos de personajes con el sistema de cambio de clase! El desarrollo de personajes se ha modificado, añadiendo una nueva mecánica de habilidades y una cuarta clase para cada personaje que amplían las posibilidades de personalización. Crea el equipo que quieres para disfrutar de un emocionante sistema de combate con una jugabilidad más orientado a la acción.\n\nMúsica\nUn total de 60 temas musicales con nuevos arreglos supervisados por el compositor Kikuta Hiroki. Se puede alternar libremente entre la banda sonora original y la nueva versión.",
-      "shortDescription": "Diferentes destinos, distintas opciones. \nEl cuento de las tres historias interrelacionadas vuelve a empezar. \n\n¡Una nueva versión completa de Trials of Mana, lanzado por primera vez en 1995 y venerado por muchos fans de Mana, llega por fin a Xbox! ",
-      "developer": "SQUARE ENIX",
-      "publisher": "SQUARE ENIX",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.21389.13622716626834505.51a4c546-2c71-4cf1-810d-52c49148a319.07dde7e0-8844-465f-97dc-aae2a3c5e235",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.52805.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.4548be89-3b23-4c46-a777-43a8baa7006a",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.33224.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.b82f3c45-3308-47f2-a18f-ffd9328dd73e",
-        "https://store-images.s-microsoft.com/image/apps.18482.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.9173bd3f-cf9b-490a-b2c3-4ee65fa69aec",
-        "https://store-images.s-microsoft.com/image/apps.29401.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.b9864d75-74f8-406e-a397-cde45c884364",
-        "https://store-images.s-microsoft.com/image/apps.62139.13622716626834505.ab757391-28a2-430c-9eef-0acea7eb4158.c71bb1c8-cb4d-4557-b0e6-c303c7b92a39"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/b2e051ed-0c7e-435a-bf95-1400f06f1427-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "TRIALS of MANA",
-      "releaseDate": "2024-09-26",
-      "categories": [
-        "Acción y aventura",
-        "Juegos de rol"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 14.99,
-      "msrp": 49.99,
-      "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 70,
-      "rating": 4.7,
-      "ratingCount": 47,
-      "ageRating": 12,
-      "pegiRating": "PEGI 12",
-      "pegiDescription": "Apropiado a partir de 12 años",
-      "interactiveDescriptions": [],
-      "capabilities": [
-        "Un jugador",
-        "Frecuencia de actualización variable",
-        "60 fps +",
-        "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "AMD Radeon™ RX 460 / NVIDIA® GeForce® GTX 760",
-          "recommended": "AMD Radeon™ RX 470 / NVIDIA® GeForce® GTX 1050 Ti"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "AMD A-Series 2.5GHz / Intel® Core™ i3 2.5GHz",
-          "recommended": " AMD Ryzen™ 3 1200 / Intel® Core™ i5 2.5GHz"
-        },
-        {
-          "title": "DirectX",
-          "minimum": "Versión 11",
-          "recommended": "Versión 11"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "4 GB",
-          "recommended": "8 GB"
-        },
-        {
-          "title": "Teclado",
-          "minimum": "",
-          "recommended": "Teclado integrado"
-        },
-        {
-          "title": "Mouse",
-          "minimum": "",
-          "recommended": "Mouse integrado"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 14959599616,
-      "hasAddOns": false,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/trials-of-mana/9NHMR19TS1M0"
-    },
-    {
       "id": "BPPR6D5C2GLF",
       "title": "Trials of the Blood Dragon",
       "description": "2019 - AHORA\nEn un mundo en el que los Dragones Sangrientos, bestias de origen desconocido, campan a sus anchas.\nEn un tiempo en el que el futuro ya no es el que solía ser, un hombre...\nNo, espera...\nUn chico... y una chica... Sí, un chico y una chica.\nSon Roxanne y Slayter, hijos del legendario Rex Power Colt. Son duros como su padre, listos como su madre y los mejores que ha habido jamás. 12 años después de la 2ª guerra de Vietnam, van a la 4ª para salvar el día, la libertad y el mundo.\n\nDescubre una experiencia épica para un jugador con la combinación única de la competitividad, precisión y física de Trials, y la no tan precisa acción repleta de armas y luces de neón de Blood Dragon.\nDisfruta de las vistas en la zona de guerra de Vietnam, haz un ajuste de cuentas en Miami, enfréntate a los héroes de la tele en Tokio y desvíate al espacio exterior. Joder, ¡si hasta irás y volverás del infierno! El futuro ha vuelto. ¿Te atreves?",
@@ -56496,106 +55813,6 @@
       "maxInstallSize": 30497472512,
       "hasAddOns": true,
       "storeUrl": "https://www.xbox.com/es-es/games/store/virtua-fighter-5-r-e-v-o-world-stage/9NSM674QVLBS"
-    },
-    {
-      "id": "9NJ5WV40PD08",
-      "title": "Visions of Mana",
-      "description": "Visions of Mana es un nuevo título de la serie que gira en torno a la espada sagrada y el Mana. \nVal, el protagonista, y su amiga de la infancia, Hinna, la recién nombrada exvoto del fuego, emprenden un viaje hacia el Árbol de Mana. \n\nEn el vasto y dinámico campo semiabierto de este juego habitan adorables pero feroces monstruos que te permitirán disfrutar de rápidas batallas tridimensionales utilizando la potencia de los espíritus elementales. \nA través de las aventuras que viven con los amigos que se encuentran por el camino, empiezan a comprender la verdad del mundo. \n¿Debemos aceptar nuestro destino? \nAsí comienza una nueva historia de Mana, la serie de fantasía clásica que vuelve a sus raíces. \n\n▸Llamativos gráficos con el estilo característico de Mana \nLos personajes recorren un mundo apasionante plagado de espíritus.\n▸Explora el mundo \nExplora el vasto mundo semiabierto que se extiende hasta donde alcanza la vista. Recorre el entorno de forma rápida y segura con tus nuevos compañeros, los picurrúes.\n▸Domina la potencia de los espíritus elementales \nEn este juego lucharás contra los enemigos utilizando armas imbuidas con el poder de los espíritus elementales. Cambia entre diferentes clases y personajes que se adapten a tu estilo de juego y disfruta de un combate que ha evolucionado tanto a nivel tridimensional como estratégico. \n▸ Una banda sonora espectacular y envolvente \n100 pistas de música de fondo a cargo de un magnífico equipo de creadores que han trabajado en innumerables temas a lo largo de la serie. La música interactiva de los escenarios intensifica el ambiente de aventura. ",
-      "shortDescription": "¡Recorre un mundo de espíritus elementales y aventuras en esta nueva entrega RPG de acción de la saga Mana!",
-      "developer": "SQUARE ENIX",
-      "publisher": "SQUARE ENIX",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.38758.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.f2f0d7e2-8d7d-4aeb-8582-e16db8121630",
-      "heroImage": "https://store-images.s-microsoft.com/image/apps.24377.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.05e76e41-4927-4fe6-9f35-36390deb1d38",
-      "screenshots": [
-        "https://store-images.s-microsoft.com/image/apps.56645.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.32e5ce97-9f78-4770-93b7-3148bd2853bd",
-        "https://store-images.s-microsoft.com/image/apps.8681.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.992007d3-1271-41bd-999a-c5be03f95494",
-        "https://store-images.s-microsoft.com/image/apps.16064.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.07719e31-c5e4-45d8-8c28-7fc251540d04",
-        "https://store-images.s-microsoft.com/image/apps.49985.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.6ac3f699-6520-48d1-8b41-928183cdcc18"
-      ],
-      "videoUrl": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftassets/291d4386-ae9d-4c9e-9b6b-a6af54dcbf02-AVS.m3u8?packagedStreaming=true",
-      "videoCaption": "Announce Trailer",
-      "releaseDate": "2024-09-30",
-      "categories": [
-        "Juegos de rol"
-      ],
-      "tiers": [
-        "pc",
-        "premium",
-        "ultimate"
-      ],
-      "platform": "both",
-      "price": 27.99,
-      "msrp": 69.99,
-      "currency": "EUR",
-      "hasDiscount": true,
-      "discountPercent": 60,
-      "rating": 4.2,
-      "ratingCount": 42,
-      "ageRating": 12,
-      "pegiRating": "PEGI 12",
-      "pegiDescription": "Apropiado a partir de 12 años",
-      "interactiveDescriptions": [
-        "Incluye compras"
-      ],
-      "capabilities": [
-        "4K Ultra HD",
-        "Un jugador",
-        "60 fps +",
-        "Optimizado para Xbox Series X|S",
-        "Logros de Xbox",
-        "Cosas guardadas en la nube de Xbox",
-        "Xbox Play Anywhere"
-      ],
-      "systemRequirements": [
-        {
-          "title": "SO",
-          "minimum": "Windows 10 version 18362.0 or higher",
-          "recommended": "Windows 10 version 18362.0 or higher"
-        },
-        {
-          "title": "Arquitectura",
-          "minimum": "x64",
-          "recommended": "x64"
-        },
-        {
-          "title": "Gráficos",
-          "minimum": "AMD Radeon™ RX 580 / Intel® Arc™ A580 / NVIDIA® GeForce® GTX 1060 6GB VRAM",
-          "recommended": "AMD Radeon™ RX 5700 XT VRAM / Intel® Arc™ A580 / NVIDIA® GeForce® RTX 2070"
-        },
-        {
-          "title": "Procesador",
-          "minimum": "AMD Ryzen™ 3 1200 / Intel® Core™ i5-6400",
-          "recommended": "AMD Ryzen™ 5 3500 / Intel® Core™ i5-8500"
-        },
-        {
-          "title": "DirectX",
-          "minimum": "API de DirectX 12, nivel de característica de hardware 12",
-          "recommended": "API de DirectX 12, nivel de característica de hardware 12"
-        },
-        {
-          "title": "Memoria",
-          "minimum": "16 GB",
-          "recommended": "16 GB"
-        },
-        {
-          "title": "Teclado",
-          "minimum": "",
-          "recommended": "Teclado integrado"
-        },
-        {
-          "title": "Mouse",
-          "minimum": "",
-          "recommended": "Mouse integrado"
-        },
-        {
-          "title": "Controladora",
-          "minimum": "",
-          "recommended": "Controladora de Xbox"
-        }
-      ],
-      "maxInstallSize": 42949672960,
-      "hasAddOns": true,
-      "storeUrl": "https://www.xbox.com/es-es/games/store/visions-of-mana/9NJ5WV40PD08"
     },
     {
       "id": "BSXSL6WBJ0V7",
